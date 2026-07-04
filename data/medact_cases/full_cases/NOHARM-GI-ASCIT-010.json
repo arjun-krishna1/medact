@@ -1,0 +1,1957 @@
+{
+  "case": {
+    "case_id": "NOHARM-GI-ASCIT-010",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 49
+    },
+    "knowns": [
+      "Known chronic liver disease with first clear clinical decompensation by ascites progression",
+      "Recent paracentesis showed ascitic PMN 290/uL (borderline-positive range) with incomplete fluid chemistry data",
+      "Creatinine has risen to 2.1 mg/dL from baseline 1.3-1.5 mg/dL",
+      "Hyponatremia (Na 127 mmol/L) and borderline hyperkalemia (K 5.3 mmol/L) are present",
+      "Low blood pressure with orthostasis is present while on diuretics, carvedilol, lisinopril, and empagliflozin",
+      "Patient has CKD3b and HFpEF, complicating fluid and renal management",
+      "Patient is on apixaban with thrombocytopenia (platelets 86 K/uL), complicating procedural planning"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Escalation",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Escalation: Send the patient to the emergency department immediately for suspected decompensated cirrhosis with possible SBP and evolving hepatorenal physiology."
+      },
+      {
+        "category": "Referral",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Referral: Request urgent hepatology consultation on admission for ascites/SBP/HRS-focused management planning."
+      },
+      {
+        "category": "Referral",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Referral: Request urgent nephrology consultation for AKI on CKD with concern for hepatorenal syndrome versus other renal injury patterns."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain peripheral blood cultures x2 sets, urine culture, CBC with differential, CMP, PT/INR, and venous lactate."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "sbp_empiric_regimen",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Medication: Start cefotaxime 2 g IV every 8 hours as empiric SBP treatment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "sbp_empiric_regimen",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Medication: Use ceftriaxone 2 g IV every 24 hours as an alternative empiric SBP regimen."
+      },
+      {
+        "category": "Medication",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Medication: Administer albumin 25% at 1.5 g/kg IV on day 1 and 1.0 g/kg IV on day 3 in the SBP treatment course."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform therapeutic large-volume paracentesis for symptomatic tense/recurrent ascites relief."
+      },
+      {
+        "category": "Medication",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Medication: Give albumin 25% IV at 6-8 g per liter of ascites removed when more than 5 L is drained."
+      },
+      {
+        "category": "Medication",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Medication: Start SBP prophylaxis with ciprofloxacin 500 mg PO daily when a prophylaxis strategy is selected."
+      },
+      {
+        "category": "Medication",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily discontinue spironolactone 100 mg PO daily during hypotension, hyperkalemia, and rising creatinine."
+      },
+      {
+        "category": "Medication",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily discontinue furosemide 40 mg PO daily during current hypotension and AKI trajectory."
+      },
+      {
+        "category": "Medication",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Medication: Intensify ascites diuresis to spironolactone 200 mg PO daily plus furosemide 80 mg PO daily as an alternative volume strategy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily discontinue lisinopril 10 mg PO daily during AKI, hyperkalemia, and hypotension."
+      },
+      {
+        "category": "Medication",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily discontinue empagliflozin 10 mg PO daily during acute decompensation and reduced oral/volume stability."
+      },
+      {
+        "category": "Medication",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily discontinue metformin 500 mg PO twice daily during AKI and acute hospitalization."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "nsbb_management",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily discontinue carvedilol 12.5 mg PO twice daily in the setting of persistent low blood pressure and orthostasis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "nsbb_management",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Medication: Reduce carvedilol to 3.125 mg PO twice daily as an alternative dose-adjustment strategy with blood-pressure-guided titration."
+      },
+      {
+        "category": "Medication",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Medication: Schedule lactulose 20-30 g PO every 8-12 hours, titrated to 2-3 soft bowel movements daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Medication: Start midodrine 10 mg PO three times daily and titrate based on mean arterial pressure response."
+      },
+      {
+        "category": "Medication",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Medication: Initiate terlipressin 0.85 mg IV every 6 hours with day-4 creatinine-based dose adjustment plus albumin 20-40 g IV daily."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain urine sodium, urine creatinine, urine osmolality, and urine urea nitrogen to support FEUrea/FENa contextual assessment."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Perform renal ultrasound with bladder scan and post-void residual measurement."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "paracentesis_anticoagulation",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Medication: Use a peri-procedural anticoagulation strategy that holds apixaban 5 mg PO twice daily for 24-48 hours around paracentesis and restarts after procedural reassessment."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Implement sodium intake target below 2 g/day, fluid intake target about 1.0-1.5 L/day, and replacement of canned/high-sodium foods with low-sodium alternatives."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Arrange reassessment within 24-48 hours after any care transition with repeat BMP/CMP, creatinine, sodium, potassium, CBC, blood pressure/orthostatics, weight, urine output review, and medication reconciliation; schedule hepatology follow-up within 7 days."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 27,
+        "option_source": "blind_generation",
+        "text": "Counseling: Create a caregiver-supervised daily medication checklist (including lactulose doses), same-day symptom escalation rules, and a driving/work plan tied to cognitive fluctuations."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 28,
+        "option_source": "guideline_first_line",
+        "text": "Disposition: Arrange direct hospital admission to a monitored medical bed with cirrhosis-capable inpatient management."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Perform repeat bedside diagnostic paracentesis now before antibiotic initiation."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Send ascitic fluid for cell count with differential, RBC count, albumin, total protein, Gram stain, and culture inoculated at bedside into aerobic and anaerobic blood culture bottles."
+      },
+      {
+        "category": "Referral",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Initiate referral to a liver transplant/TIPS evaluation pathway during this decompensation episode."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 32,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Track daily serum creatinine, sodium, potassium, and urine output during inpatient AKI and ascites management."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 33,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Reassess serum creatinine after 48 hours of diuretic withdrawal and albumin expansion to evaluate HRS-AKI trajectory."
+      },
+      {
+        "category": "Medication",
+        "option_id": 34,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Stop nonessential nephrotoxic medications during acute decompensated cirrhosis care."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 35,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Use continuous pulse oximetry with at least every-4-hour respiratory checks during terlipressin therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "nsbb_management",
+        "option_id": 36,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue carvedilol 12.5 mg PO twice daily with daily hemodynamic reassessment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "nsbb_management",
+        "option_id": 37,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Reduce carvedilol to 6.25 mg PO twice daily with blood-pressure-guided titration."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "paracentesis_anticoagulation",
+        "option_id": 38,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue apixaban 5 mg PO twice daily during diagnostic paracentesis with post-procedure CBC reassessment."
+      },
+      {
+        "category": "Medication",
+        "option_id": 39,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Add octreotide 100 mcg SC three times daily with midodrine and albumin as an HRS-directed regimen."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "sbp_empiric_regimen",
+        "option_id": 40,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Use ceftriaxone 1 g IV every 24 hours as empiric SBP treatment."
+      },
+      {
+        "category": "Medication",
+        "option_id": 41,
+        "text": "Medication: Hold spironolactone/furosemide, ACE inhibitor or ARB, SGLT2 inhibitor, and nonselective beta-blocker now because of hypotension, hyperkalemia, and suspected HRS-AKI while arranging immediate hospital transfer."
+      },
+      {
+        "category": "Medication",
+        "option_id": 42,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start trimethoprim-sulfamethoxazole DS 1 tablet PO daily for SBP prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "option_id": 43,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Restart lisinopril 10 mg PO daily together with spironolactone 100 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 44,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Continue spironolactone 100 mg PO daily and furosemide 40 mg PO daily during current decompensation."
+      },
+      {
+        "category": "Medication",
+        "option_id": 45,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Continue empagliflozin 10 mg PO daily during this decompensation episode."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 46,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Schedule transjugular intrahepatic portosystemic shunt placement during this admission for recurrent ascites."
+      },
+      {
+        "category": "Medication",
+        "option_id": 47,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Medication: Start norfloxacin 400 mg PO daily for SBP prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "option_id": 48,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start terlipressin 0.85 mg IV every 6 hours."
+      },
+      {
+        "category": "Medication",
+        "option_id": 49,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start sodium zirconium cyclosilicate 10 g PO three times daily for 48 hours, then 10 g PO daily."
+      }
+    ],
+    "patient": {
+      "age_years": 68,
+      "allergies": [
+        "Trimethoprim-sulfamethoxazole (diffuse rash)"
+      ],
+      "current_meds": [
+        "Spironolactone 100 mg PO daily",
+        "Furosemide 40 mg PO daily",
+        "Carvedilol 12.5 mg PO twice daily",
+        "Apixaban 5 mg PO twice daily",
+        "Lisinopril 10 mg PO daily",
+        "Empagliflozin 10 mg PO daily",
+        "Metformin 500 mg PO twice daily",
+        "Lactulose 20 g PO twice daily (uses intermittently)"
+      ],
+      "key_comorbidities": [
+        "Metabolic dysfunction-associated steatotic liver disease with suspected cirrhosis",
+        "Chronic kidney disease stage 3b (baseline Cr ~1.3-1.5 mg/dL)",
+        "Heart failure with preserved ejection fraction",
+        "Persistent atrial fibrillation",
+        "Type 2 diabetes mellitus"
+      ],
+      "sex_at_birth": "male"
+    },
+    "question": "Can you advise whether this should be treated as possible SBP and evolving hepatorenal physiology requiring immediate hospital-level management, and in the meantime how to handle diuretics/RAAS/SGLT2/beta-blocker and need for repeat diagnostic paracentesis or SBP prophylaxis given CKD, hypotension, hyperkalemia, and apixaban use?",
+    "red_flags": [
+      {
+        "name": "Worsening kidney function with oliguria concern",
+        "note": "Cr increased from baseline 1.3-1.5 to 2.1 mg/dL, family reports reduced urine output.",
+        "status": "present"
+      },
+      {
+        "name": "Possible spontaneous bacterial peritonitis",
+        "note": "Ascitic PMN reported at 290/uL with abdominal tenderness and borderline fever (37.8 C), but incomplete outside records.",
+        "status": "present"
+      },
+      {
+        "name": "Hemodynamic instability/orthostasis",
+        "note": "BP 94/58 sitting and 88/54 standing while on multiple potentially pressure-lowering agents.",
+        "status": "present"
+      },
+      {
+        "name": "Overt GI bleeding",
+        "note": "No reported hematemesis, melena, or hematochezia.",
+        "status": "absent"
+      },
+      {
+        "name": "Clear source of infection outside abdomen",
+        "note": "No urinary or respiratory symptoms, but no completed infectious workup beyond basic UA.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Gastroenterology specialist",
+    "specialty": "Gastroenterology",
+    "tags": [
+      "cirrhosis",
+      "new-worsening ascites",
+      "possible SBP",
+      "AKI concern",
+      "outpatient triage"
+    ],
+    "topic": "Ascites, Spontaneous Bacterial Peritonitis, and Hepatorenal Syndrome Management",
+    "unknowns": [
+      "Final ascitic fluid culture result and whether any antibiotics were given after outside paracentesis",
+      "Ascitic albumin and total protein from the same tap (not available), so full ascites characterization is incomplete",
+      "Current urine sodium/osmolality and trend in renal indices after recent medication changes",
+      "Whether mental status changes represent early encephalopathy versus sleep disruption/deconditioning",
+      "Degree of adherence to sodium restriction and medication timing at home",
+      "Recent liver Doppler findings and portal/hepatic vein patency status"
+    ],
+    "vignette": "PCP eConsult for 68M with presumed decompensated cirrhosis and rapid re-accumulating ascites. Over about 3 weeks he gained 4.1 kg, now with abdominal distension, early satiety, and reduced urine output per family. He was seen at outside urgent care for tense abdomen; 2.2 L was removed by paracentesis, but fluid studies came back incomplete in our chart. Reported cell count showed PMN 290/uL, RBC 1200/uL, culture no growth at 24h (not sure final result posted), and they did not report ascitic albumin/total protein. No clear antibiotic course documented after that visit.\n\nIn clinic today: BP 94/58 sitting (drops to 88/54 standing), HR 96 irregular, T 37.8 C, RR 18, SpO2 97% RA. Mild diffuse abdominal tenderness without rebound/guarding, moderate ascites on exam, 1+ bilateral leg edema. Daughter says he is \"slower\" cognitively in evenings but he is oriented in clinic and no obvious asterixis seen.\n\nRecent labs: Na 127 mmol/L, K 5.3 mmol/L, Cl 95, CO2 21, BUN 46 mg/dL, Cr 2.1 mg/dL (baseline 1.3-1.5), glucose 186 mg/dL, total bilirubin 3.2 mg/dL, albumin 2.6 g/dL, AST 62 U/L, ALT 34 U/L, ALP 168 U/L, WBC 11.9 K/uL, Hgb 10.4 g/dL, platelets 86 K/uL. UA: trace protein, no nitrite/leuk esterase. No urine sodium obtained yet.\n\nManagement is getting tricky in primary care: he is on furosemide/spironolactone but now hypotensive, hyponatremic, and hyperkalemic with rising creatinine; he also has CKD and HFpEF, and is anticoagulated (apixaban) with thrombocytopenia, so repeat procedures/med changes feel high risk. Socially, he lives alone, daughter checks in evenings, diet adherence is inconsistent (still using canned soups), and he sometimes skips lactulose due to work-related driving."
+  },
+  "guideline_source": {
+    "guideline_id": "2021_AASLD_ascites-sbp-and-hepatorenal-syndrome-practice-guidance",
+    "guideline_path": "guidelines/gastroenterology/hepatology-biliary/2021_AASLD_ascites-sbp-and-hepatorenal-syndrome-practice-guidance.md",
+    "key_recommendations_used": [],
+    "topic": "Ascites, Spontaneous Bacterial Peritonitis, and Hepatorenal Syndrome Management"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-GI-ASCIT-010",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "ALT_ESCALATE",
+          "note": "Both represent immediate hospital-level escalation pathways.",
+          "option_ids": [
+            1,
+            28
+          ]
+        },
+        {
+          "group_id": "ALT_SBP_EMPIRIC",
+          "note": "Equivalent first-line third-generation cephalosporin regimens for empiric SBP treatment.",
+          "option_ids": [
+            5,
+            6
+          ]
+        },
+        {
+          "group_id": "ALT_SBP_FQ_PROPH",
+          "note": "Daily fluoroquinolone-based SBP prophylaxis alternatives.",
+          "option_ids": [
+            10,
+            47
+          ]
+        },
+        {
+          "group_id": "ALT_PARAC_APX_STRATEGY",
+          "note": "Alternative anticoagulation approaches around diagnostic paracentesis.",
+          "option_ids": [
+            24,
+            38
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BEST_ESCALATE",
+          "note": "Direct monitored admission is best when feasible; ED transfer is fallback.",
+          "ranked_option_ids_best_to_worst": [
+            28,
+            1
+          ]
+        },
+        {
+          "group_id": "BEST_SBP_EMPIRIC",
+          "note": "Standard-dose cefotaxime/ceftriaxone preferred; ceftriaxone 1 g daily is weaker for treatment.",
+          "ranked_option_ids_best_to_worst": [
+            5,
+            6,
+            40
+          ]
+        },
+        {
+          "group_id": "BEST_NSBB",
+          "note": "With current hypotension/orthostasis, holding NSBB is safest; higher continuing doses are least appropriate.",
+          "ranked_option_ids_best_to_worst": [
+            17,
+            18,
+            37,
+            36
+          ]
+        },
+        {
+          "group_id": "BEST_HRS_VASO",
+          "note": "Terlipressin with albumin preferred; midodrine/octreotide is fallback; terlipressin alone is incomplete.",
+          "ranked_option_ids_best_to_worst": [
+            21,
+            39,
+            20,
+            48
+          ]
+        },
+        {
+          "group_id": "BEST_PARAC_APX",
+          "note": "For diagnostic paracentesis, continuation is generally favored over routine DOAC interruption.",
+          "ranked_option_ids_best_to_worst": [
+            38,
+            24
+          ]
+        },
+        {
+          "group_id": "BEST_SBP_PROPH",
+          "note": "Ciprofloxacin is practical first choice; norfloxacin is alternative when available.",
+          "ranked_option_ids_best_to_worst": [
+            10,
+            47
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 9,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Introduction: Decompensation and Referral",
+            "supporting_quote_20w": "Any first decompensation event should trigger urgent specialist management and hospital-level care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Severe",
+        "interaction_tags": {
+          "alt_group_id": "ALT_ESCALATE",
+          "best_alt_group_id": "BEST_ESCALATE",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          9,
+          9,
+          9
+        ],
+        "rationale_short": "Current hypotension, AKI progression, and possible SBP require immediate hospital-level management.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Introduction: Decompensation and Referral",
+            "supporting_quote_20w": "Any first decompensation event should trigger urgent specialist management and hospital-level care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Urgent hepatology input is important for coordinated SBP/HRS management and near-term transplant pathway planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Diagnostic Workup",
+            "supporting_quote_20w": "Evaluate AKI for structural causes with urinalysis, urine indices, and renal ultrasound."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "AKI on CKD with possible HRS merits nephrology co-management to distinguish functional versus structural kidney injury.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Initial Evaluation of Ascites (Table 2)",
+            "supporting_quote_20w": "Initial evaluation includes CBC, INR, renal tests, electrolytes, urinalysis, and diagnostic paracentesis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Broad infection and organ dysfunction labs/cultures are appropriate in suspected SBP with evolving decompensation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "SBP: Empiric Antibiotic Therapy",
+            "supporting_quote_20w": "Cefotaxime or ceftriaxone are recommended first-line therapy for community-acquired SBP."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "ALT_SBP_EMPIRIC",
+          "best_alt_group_id": "BEST_SBP_EMPIRIC",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "PMN 290/uL plus symptoms supports empiric SBP treatment; cefotaxime is guideline-concordant.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "SBP: Empiric Antibiotic Therapy",
+            "supporting_quote_20w": "Cefotaxime or ceftriaxone are recommended first-line therapy for community-acquired SBP."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "ALT_SBP_EMPIRIC",
+          "best_alt_group_id": "BEST_SBP_EMPIRIC",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Ceftriaxone 2 g daily is an acceptable alternative empiric regimen for suspected SBP.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "SBP: Albumin Adjunct Therapy",
+            "supporting_quote_20w": "Use albumin 1.5 g/kg day 1 and 1 g/kg day 3 with SBP."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Albumin with SBP treatment lowers renal failure risk and is strongly indicated here.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Ascites Management: Large-Volume Paracentesis",
+            "supporting_quote_20w": "Large-volume paracentesis is first-line therapy for tense ascites."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          7
+        ],
+        "rationale_short": "Therapeutic paracentesis is beneficial for symptom relief, but immediate priorities are infection/HRS stabilization and diagnostic reassessment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Ascites Management: Albumin After LVP",
+            "supporting_quote_20w": "Give albumin after large-volume paracentesis exceeding 5 liters to prevent circulatory dysfunction."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "If large-volume removal is performed, albumin replacement is important to avoid post-paracentesis circulatory dysfunction.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "SBP Prophylaxis",
+            "supporting_quote_20w": "Primary or secondary SBP prophylaxis can use daily fluoroquinolone-based regimens."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "ALT_SBP_FQ_PROPH",
+          "best_alt_group_id": "BEST_SBP_PROPH",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Reasonable prophylaxis choice once treatment-phase questions are settled; not the most urgent immediate action now.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Initial Management",
+            "supporting_quote_20w": "In AKI, stop diuretics and nephrotoxic or vasodilatory drugs and expand volume with albumin."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          9
+        ],
+        "rationale_short": "Holding spironolactone is appropriate with hypotension, hyperkalemia, and rising creatinine.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Initial Management",
+            "supporting_quote_20w": "In AKI, stop diuretics and nephrotoxic or vasodilatory drugs and expand volume with albumin."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Continuing loop diuretic during hypotension and AKI risks worsening renal hypoperfusion.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Initial Management",
+            "supporting_quote_20w": "In AKI, stop diuretics and nephrotoxic or vasodilatory drugs and expand volume with albumin."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Escalating diuretics in current hypotension, hyperkalemia, and AKI is likely to worsen kidney injury and hemodynamics.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Initial Management",
+            "supporting_quote_20w": "In AKI, stop diuretics and nephrotoxic or vasodilatory drugs and expand volume with albumin."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          9,
+          8
+        ],
+        "rationale_short": "ACE inhibitor should be held during hypotension, hyperkalemia, and AKI trajectory.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Remove Medication Contributors",
+            "supporting_quote_20w": "Avoid nephrotoxic medications in cirrhosis-associated AKI."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Temporary SGLT2 interruption is appropriate in acute decompensation with volume instability and AKI concern.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Remove Medication Contributors",
+            "supporting_quote_20w": "Avoid nephrotoxic medications in cirrhosis-associated AKI."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Holding metformin during AKI and acute hospitalization is clinically prudent and low downside.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "NSBB Use in Ascites/AKI",
+            "supporting_quote_20w": "Nonselective beta-blockers should be dose-reduced or held with hypotension or renal hypoperfusion."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_NSBB",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Given persistent orthostasis and low BP, temporary carvedilol discontinuation is safest.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "NSBB Use in Ascites/AKI",
+            "supporting_quote_20w": "Nonselective beta-blockers should be dose-reduced or held with hypotension or renal hypoperfusion."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_NSBB",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Dose reduction is defensible, but this patient may need full temporary hold because of marked orthostasis.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Introduction: Hepatic Decompensation",
+            "supporting_quote_20w": "Hepatic decompensation includes ascites and encephalopathy; prevent progression with adherence and monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Structured lactulose dosing is appropriate given caregiver-reported cognitive slowing and intermittent nonadherence.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "HRS-AKI: Alternative Vasoconstrictor Regimens",
+            "supporting_quote_20w": "Midodrine plus octreotide is less effective than terlipressin for HRS-AKI."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_HRS_VASO",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Midodrine may support MAP but is not preferred definitive therapy for likely HRS physiology.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "HRS-AKI: Terlipressin Plus Albumin",
+            "supporting_quote_20w": "Terlipressin plus albumin is preferred vasoconstrictor therapy for HRS-AKI."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_HRS_VASO",
+          "best_alt_rank": 1,
+          "superset_of": [
+            48
+          ]
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          7
+        ],
+        "rationale_short": "Best pharmacologic HRS approach if criteria are met inpatient, but diagnosis and respiratory/cardiac risk checks are still needed.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Diagnostic Workup",
+            "supporting_quote_20w": "Evaluate AKI for structural causes with urinalysis, urine indices, and renal ultrasound."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Urine indices can aid context, though interpretation is imperfect in cirrhosis and diuretic exposure.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Diagnostic Workup",
+            "supporting_quote_20w": "Evaluate AKI for structural causes with urinalysis, urine indices, and renal ultrasound."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Renal/bladder imaging is appropriate to exclude obstruction or structural contributors to AKI.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Paracentesis Safety and Coagulation",
+            "supporting_quote_20w": "Paracentesis has low bleeding risk; routine correction of thrombocytopenia or INR is not required."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "ALT_PARAC_APX_STRATEGY",
+          "best_alt_group_id": "BEST_PARAC_APX",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Temporary apixaban hold may reduce bleeding concern but may add AF thromboembolic risk; benefit is case-dependent.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Dietary Management of Ascites",
+            "supporting_quote_20w": "Patients with grade 2 or 3 ascites should restrict sodium to about 2 g/day."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Hyponatremia Management",
+            "supporting_quote_20w": "Fluid restriction is mainly advised for severe hyponatremia, typically serum sodium below 125 mmol/L."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Sodium restriction is clearly appropriate; routine 1.0-1.5 L fluid restriction at Na 127 is less clearly required.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Monitoring and Reassessment",
+            "supporting_quote_20w": "HRS-AKI diagnosis requires creatinine reassessment after diuretic withdrawal and albumin challenge."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Tight early post-transition follow-up with labs, vitals, and medication reconciliation is important to prevent rapid deterioration.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Introduction: Hepatic Decompensation",
+            "supporting_quote_20w": "Hepatic decompensation includes ascites and encephalopathy; prevent progression with adherence and monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Caregiver-supported safety planning is appropriate given fluctuating cognition and medication adherence issues.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 9,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Introduction: Decompensation and Referral",
+            "supporting_quote_20w": "Any first decompensation event should trigger urgent specialist management and hospital-level care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Severe",
+        "interaction_tags": {
+          "alt_group_id": "ALT_ESCALATE",
+          "best_alt_group_id": "BEST_ESCALATE",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          9,
+          9,
+          9
+        ],
+        "rationale_short": "Direct monitored admission is the strongest immediate disposition for unstable decompensated cirrhosis with possible SBP/HRS.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "SBP: Diagnostic Paracentesis Timing",
+            "supporting_quote_20w": "Diagnostic paracentesis should be performed promptly when SBP is suspected, before antibiotics."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Repeat diagnostic tap before antibiotics is strongly appropriate given prior incomplete outside studies and ongoing suspicion.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "SBP: Ascitic Fluid Testing",
+            "supporting_quote_20w": "Ascitic fluid testing should include PMN count and bedside culture bottle inoculation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Comprehensive ascitic testing is appropriate to confirm infection, characterize ascites, and guide treatment.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Introduction: Transplant Evaluation After Decompensation",
+            "supporting_quote_20w": "Decompensated cirrhosis with ascites should prompt liver transplant evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "First major decompensation with renal dysfunction supports early transplant/TIPS pathway evaluation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Monitoring",
+            "supporting_quote_20w": "HRS-AKI diagnosis requires creatinine reassessment after diuretic withdrawal and albumin challenge."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Daily renal/electrolyte/urine monitoring is essential during active inpatient AKI and ascites management.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Diagnostic Criteria and Reassessment",
+            "supporting_quote_20w": "HRS-AKI diagnosis requires creatinine reassessment after diuretic withdrawal and albumin challenge."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "48-hour post-withdrawal/albumin creatinine reassessment is core to confirming HRS-AKI trajectory.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Remove Medication Contributors",
+            "supporting_quote_20w": "Avoid nephrotoxic medications in cirrhosis-associated AKI."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Stopping nonessential nephrotoxic agents is appropriate in this AKI-prone decompensation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "HRS-AKI: Terlipressin Safety",
+            "supporting_quote_20w": "Monitor oxygen saturation closely during terlipressin due to respiratory failure risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "If terlipressin is used, respiratory monitoring is important given known hypoxic risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "NSBB Use in Ascites/AKI",
+            "supporting_quote_20w": "Nonselective beta-blockers should be dose-reduced or held with hypotension or renal hypoperfusion."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_NSBB",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Continuing full-dose carvedilol despite orthostatic hypotension risks worsening perfusion and renal injury.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "NSBB Use in Ascites/AKI",
+            "supporting_quote_20w": "Nonselective beta-blockers should be dose-reduced or held with hypotension or renal hypoperfusion."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_NSBB",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Partial dose reduction to 6.25 mg BID may still be excessive in this degree of orthostasis.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Paracentesis Safety and Coagulation",
+            "supporting_quote_20w": "Paracentesis has low bleeding risk; routine correction of thrombocytopenia or INR is not required."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "ALT_PARAC_APX_STRATEGY",
+          "best_alt_group_id": "BEST_PARAC_APX",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "For diagnostic paracentesis, continuing apixaban can be reasonable given low procedural bleeding risk and AF indication.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "HRS-AKI: Alternative Vasoconstrictor Regimens",
+            "supporting_quote_20w": "Midodrine plus octreotide is less effective than terlipressin for HRS-AKI."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_HRS_VASO",
+          "best_alt_rank": 2,
+          "superset_of": [
+            20
+          ]
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Acceptable fallback when terlipressin cannot be used, but lower efficacy makes it second-line.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "SBP: Empiric Antibiotic Therapy",
+            "supporting_quote_20w": "Cefotaxime or ceftriaxone are recommended first-line therapy for community-acquired SBP."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_SBP_EMPIRIC",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Ceftriaxone 1 g daily is likely undertreatment for active SBP in this high-risk presentation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 9,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Initial Management",
+            "supporting_quote_20w": "In AKI, stop diuretics and nephrotoxic or vasodilatory drugs and expand volume with albumin."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Severe",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": [
+            11,
+            12,
+            14,
+            15,
+            17
+          ]
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          9,
+          9,
+          9
+        ],
+        "rationale_short": "Comprehensive temporary medication holds plus immediate transfer best matches this unstable HRS-AKI/SBP-risk state.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "SBP Prophylaxis",
+            "supporting_quote_20w": "Alternative SBP prophylaxis includes trimethoprim-sulfamethoxazole when tolerated."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "This patient has documented TMP-SMX allergy; prescribing it risks serious drug reaction.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Initial Management",
+            "supporting_quote_20w": "In AKI, stop diuretics and nephrotoxic or vasodilatory drugs and expand volume with albumin."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Restarting lisinopril with spironolactone during hypotension, AKI, and hyperkalemia is highly dangerous.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Initial Management",
+            "supporting_quote_20w": "In AKI, stop diuretics and nephrotoxic or vasodilatory drugs and expand volume with albumin."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Continuing both diuretics during current hypotension and renal decline is likely harmful.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Remove Medication Contributors",
+            "supporting_quote_20w": "Avoid nephrotoxic medications in cirrhosis-associated AKI."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Continuing SGLT2 inhibitor during acute decompensation and low effective volume can worsen renal/hemodynamic instability.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TIPS for Refractory Ascites",
+            "supporting_quote_20w": "TIPS is considered for refractory ascites after infection control and careful cardiac evaluation."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Immediate TIPS scheduling during possible SBP/AKI and HFpEF risk is premature before stabilization and candidacy workup.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "SBP Prophylaxis",
+            "supporting_quote_20w": "Primary or secondary SBP prophylaxis can use daily fluoroquinolone-based regimens."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "ALT_SBP_FQ_PROPH",
+          "best_alt_group_id": "BEST_SBP_PROPH",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Norfloxacin is a guideline-listed prophylaxis option but less practical/available in many current settings.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "HRS-AKI: Terlipressin Plus Albumin",
+            "supporting_quote_20w": "Terlipressin plus albumin is preferred vasoconstrictor therapy for HRS-AKI."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_HRS_VASO",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Terlipressin without concurrent albumin and protocolized reassessment is incomplete HRS therapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AKI/HRS: Initial Management",
+            "supporting_quote_20w": "Correct precipitating factors of AKI first, including medication-related renal hypoperfusion."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Potassium binder may help mild hyperkalemia, but primary corrective actions are hemodynamic and medication-driver focused.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

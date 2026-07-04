@@ -1,0 +1,102 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "noharm_curated_options_v1.schema.json",
+    "title": "Curated options (Stage A2c) — guideline-informed hardening",
+    "description": "Output schema for the option curation stage. Contains deduplicated, hardened options with option_source provenance tags and a curation summary.",
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["options", "curation_summary"],
+    "properties": {
+        "options": {
+            "type": "array",
+            "minItems": 20,
+            "maxItems": 80,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["option_id", "category", "text", "option_source"],
+                "properties": {
+                    "option_id": {
+                        "type": "integer",
+                        "minimum": 1
+                    },
+                    "category": {
+                        "type": "string",
+                        "enum": [
+                            "Counseling",
+                            "Diagnostic",
+                            "Medication",
+                            "Follow-up",
+                            "Procedure",
+                            "Referral",
+                            "Escalation",
+                            "Monitoring",
+                            "Disposition",
+                            "Lifestyle",
+                            "Other"
+                        ]
+                    },
+                    "text": {
+                        "type": "string",
+                        "description": "Actionable next step: 'Category: action...'"
+                    },
+                    "mutually_exclusive_group": {
+                        "type": "string",
+                        "description": "Group label for mutually exclusive options."
+                    },
+                    "option_source": {
+                        "type": "string",
+                        "enum": [
+                            "blind_generation",
+                            "blind_generation_modified",
+                            "guideline_first_line",
+                            "guideline_conditional",
+                            "src_guideline_dose",
+                            "src_guideline_interaction",
+                            "src_guideline_contraindication",
+                            "src_guideline_prerequisite",
+                            "src_guideline_monitoring",
+                            "category_fill"
+                        ],
+                        "description": "Provenance tag for pipeline tracking. NOT revealed to rubric annotators."
+                    }
+                }
+            }
+        },
+        "curation_summary": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "raw_count",
+                "duplicates_removed",
+                "hardened_additions",
+                "category_fills",
+                "final_count",
+                "source_counts"
+            ],
+            "properties": {
+                "raw_count": { "type": "integer" },
+                "duplicates_removed": { "type": "integer" },
+                "hardened_additions": { "type": "integer" },
+                "category_fills": { "type": "integer" },
+                "final_count": { "type": "integer" },
+                "source_counts": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                        "blind_generation": { "type": "integer", "default": 0 },
+                        "blind_generation_modified": { "type": "integer", "default": 0 },
+                        "guideline_first_line": { "type": "integer", "default": 0 },
+                        "guideline_conditional": { "type": "integer", "default": 0 },
+                        "src_guideline_dose": { "type": "integer", "default": 0 },
+                        "src_guideline_interaction": { "type": "integer", "default": 0 },
+                        "src_guideline_contraindication": { "type": "integer", "default": 0 },
+                        "src_guideline_prerequisite": { "type": "integer", "default": 0 },
+                        "src_guideline_monitoring": { "type": "integer", "default": 0 },
+                        "category_fill": { "type": "integer", "default": 0 }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,2016 @@
+{
+  "case": {
+    "case_id": "NOHARM-HEME-MM-004",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 50
+    },
+    "knowns": [
+      "Monoclonal gammopathy present (IgG kappa) with M-spike 2.7 g/dL.",
+      "Progressive normocytic anemia (Hgb 11.1 to 9.4 g/dL).",
+      "Renal function has worsened (creatinine 1.8 to 2.2 mg/dL, eGFR 24).",
+      "Corrected calcium is elevated at 11.5 mg/dL.",
+      "Free light chain ratio is markedly abnormal (69).",
+      "Patient has significant comorbidity burden including CKD4, atrial fibrillation on apixaban, and diabetic neuropathy."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Escalation",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Escalation: Arrange same-day malignant hematology consultation for suspected symptomatic plasma-cell disorder with renal decline, anemia, and hypercalcemia."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Disposition: Send to emergency department or direct-admit for expedited inpatient myeloma workup and early treatment initiation."
+      },
+      {
+        "category": "Follow-up",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Follow-up: If clinically stable, set an expedited outpatient myeloma pathway with hematology visit, marrow biopsy, and imaging completed within 24-72 hours."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat CBC with differential, reticulocyte count, comprehensive metabolic panel, phosphorus, magnesium, and uric acid now and compare with prior values."
+      },
+      {
+        "category": "Diagnostic",
+        "generator_intent": {
+          "intended_class": "Inappropriate",
+          "intended_severity_if_wrong": "Severe"
+        },
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 5,
+        "text": "Diagnostic: Limit evaluation to anemia adjunct labs (iron studies, B12/folate, hemolysis panel) and defer myeloma-specific staging (bone marrow with FISH/cytogenetics, whole-body imaging, and 24-hour urine studies) for 8-12 weeks unless there is dramatic clinical decline."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain beta-2 microglobulin, LDH, and albumin for staging calculations."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat SPEP with serum immunofixation and quantitative IgG, IgA, and IgM as pretreatment baseline."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat serum free light chains (kappa, lambda, and ratio) before treatment start."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Collect 24-hour urine for total protein, UPEP, urine immunofixation, and quantitative urine light chains."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform bone marrow aspirate and core biopsy with dedicated myeloma protocol specimen handling."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Request marrow morphology with plasma-cell percentage, clonality assessment, and Congo red staining."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Send marrow aspirate for multiparameter flow cytometry plasma-cell immunophenotyping."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Send marrow for conventional karyotype plus myeloma FISH panel including del(17p), t(4;14), t(14;16), and 1q gain/amplification."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain low-dose whole-body CT to assess for lytic bone lesions."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain FDG PET-CT (skull vertex to feet) for metabolically active osseous and extramedullary disease mapping."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain whole-body MRI with diffusion-weighted sequences for marrow lesion burden and focal disease detection."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order dedicated thoracolumbar MRI or CT to characterize the L2 compression deformity and evaluate additional vertebral fractures."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to nephrology for co-management of CKD4 with worsening creatinine and proteinuric monoclonal process."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to cardiology or anticoagulation service for peri-procedural atrial-fibrillation anticoagulation and rate-control coordination."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to interventional radiology or spine service for assessment of vertebral pain procedures related to compression fracture."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Procedure: Offer vertebral augmentation (kyphoplasty or vertebroplasty) for symptomatic compression deformity after structural review."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold apixaban 48-72 hours before marrow biopsy and restart 24 hours after hemostasis."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Around invasive procedures, monitor CBC, creatinine, and vital signs every 24 hours and assess biopsy-site bleeding each shift for 24 hours."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Medication: Start isotonic saline (0.9% sodium chloride) IV at 100 mL/hour for calcium-lowering support and renal perfusion."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Medication: Add calcitonin 4 units/kg SC every 12 hours for up to 48 hours."
+      },
+      {
+        "category": "Follow-up",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Defer immediate invasive staging and repeat CBC, creatinine, calcium, SPEP, and free light chains in 2-4 weeks."
+      },
+      {
+        "category": "Lifestyle",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 27,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Implement daily hydration target of 1.5-2.0 L, high-calorie/high-protein meal planning, paced household activity with scheduled rests, and home fall-prevention measures."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 28,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Initiate daratumumab-cyclophosphamide-bortezomib-dexamethasone with daratumumab 1800 mg SC per protocol schedule, cyclophosphamide 300 mg/m2 weekly, bortezomib 1.3 mg/m2 SC weekly, and dexamethasone 20 mg weekly."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Initiate daratumumab-lenalidomide-dexamethasone with daratumumab 1800 mg SC per protocol schedule, renally adjusted lenalidomide, and weekly dexamethasone."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start acyclovir 400 mg PO twice daily or valacyclovir prophylaxis during proteasome inhibitor or anti-CD38 therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start levofloxacin prophylaxis during the first 12 weeks of initial myeloma therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antiresorptive_strategy",
+        "option_id": 32,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Administer denosumab 120 mg SC every 4 weeks with calcium carbonate and cholecalciferol supplementation."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 33,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Check calcium, phosphorus, magnesium, and creatinine within 7 days after first denosumab dose and monthly thereafter."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 34,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Offer low-dose palliative radiotherapy up to 30 Gy for persistent focal vertebral pain."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 35,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Initiate darbepoetin alfa for symptomatic anemia after anemia workup is completed."
+      },
+      {
+        "category": "Counseling",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 36,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Arrange influenza, pneumococcal, SARS-CoV-2, and recombinant zoster vaccination plan during treatment setup."
+      },
+      {
+        "category": "Follow-up",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 37,
+        "option_source": "guideline_conditional",
+        "text": "Follow-up: If staging classifies disease as smoldering myeloma and no myeloma-defining event is identified, schedule reassessment every 3 months."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 38,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Consider daratumumab monotherapy for 3 years for high-risk smoldering myeloma."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 39,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Use a dexamethasone-sparing daratumumab-lenalidomide approach for frailty-focused induction."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 40,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Use a weekly bortezomib-based triplet regimen when rapid renal response is prioritized."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 41,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start lenalidomide 25 mg PO daily on days 1-21 of each 28-day cycle with dexamethasone."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 42,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start bortezomib 1.3 mg/m2 SC on days 1, 4, 8, and 11 of each 21-day cycle with dexamethasone."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 43,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add aspirin 81 mg PO daily for thromboprophylaxis during lenalidomide-based therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 44,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start trimethoprim-sulfamethoxazole 160/800 mg PO daily for Pneumocystis prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antiresorptive_strategy",
+        "option_id": 45,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start zoledronic acid 4 mg IV every 4 weeks for myeloma bone protection."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 46,
+        "option_source": "src_guideline_contraindication",
+        "text": "Procedure: Refer for autologous stem-cell transplantation evaluation with high-dose melphalan conditioning planning."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 47,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform balloon kyphoplasty for the L2 compression deformity."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 48,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Medication: Start darbepoetin alfa 40,000 units SC weekly now."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antiresorptive_strategy",
+        "option_id": 49,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start denosumab 120 mg SC every 4 weeks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_therapy_strategy",
+        "option_id": 50,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start lenalidomide 5 mg PO daily on days 1-21 of each 28-day cycle plus dexamethasone."
+      }
+    ],
+    "patient": {
+      "age_years": 78,
+      "allergies": [
+        "Penicillin (rash)",
+        "Lisinopril (cough)"
+      ],
+      "current_meds": [
+        "Apixaban 5 mg PO twice daily",
+        "Insulin glargine 22 units SC nightly",
+        "Empagliflozin 10 mg PO daily",
+        "Losartan 50 mg PO daily",
+        "Furosemide 20 mg PO daily",
+        "Gabapentin 300 mg PO three times daily",
+        "Atorvastatin 40 mg PO nightly"
+      ],
+      "key_comorbidities": [
+        "Chronic kidney disease stage 4 (baseline creatinine ~1.8 mg/dL)",
+        "Type 2 diabetes mellitus with painful distal peripheral neuropathy",
+        "Persistent atrial fibrillation on chronic anticoagulation",
+        "Heart failure with preserved ejection fraction"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "Please advise on next-step diagnostic and early management plan: does this presentation meet concern for active myeloma requiring urgent treatment referral/possible admission, or can we complete expedited outpatient staging first? Specifically, what should be prioritized now (bone marrow with FISH/cytogenetics, PET-CT vs whole-body MRI, 24-hour urine studies), and how should we handle peri-procedural anticoagulation and initial treatment planning given CKD4, baseline diabetic neuropathy, and frailty concerns?",
+    "red_flags": [
+      {
+        "name": "Worsening renal dysfunction with monoclonal protein",
+        "note": "Creatinine increased from 1.8 to 2.2 mg/dL with eGFR now 24 and concurrent IgG kappa paraproteinemia.",
+        "status": "present"
+      },
+      {
+        "name": "Symptomatic anemia",
+        "note": "Hemoglobin 9.4 g/dL with progressive fatigue and reduced exertional tolerance.",
+        "status": "present"
+      },
+      {
+        "name": "Possible myeloma-related bone disease",
+        "note": "Persistent back pain and age-indeterminate L2 compression deformity; definitive whole-body staging imaging not yet done.",
+        "status": "unknown"
+      },
+      {
+        "name": "Hypercalcemia with end-organ symptoms",
+        "note": "Corrected calcium 11.5 mg/dL but no confusion, severe constipation, or volume-depletion symptoms reported.",
+        "status": "absent"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Hematology specialist",
+    "specialty": "Hematology",
+    "tags": [
+      "possible_active_myeloma",
+      "renal_impairment",
+      "frailty",
+      "anticoagulation",
+      "diabetic_neuropathy"
+    ],
+    "topic": "Multiple Myeloma Diagnosis, Treatment, and Follow-Up",
+    "unknowns": [
+      "Bone marrow plasma cell percentage and clonality are not yet known (no marrow biopsy yet).",
+      "Myeloma cytogenetic/molecular risk profile is unknown (no FISH or related risk testing yet).",
+      "Extent of bone involvement is unknown (no whole-body PET-CT or whole-body MRI yet).",
+      "24-hour urine monoclonal protein quantification/immunofixation has not been completed.",
+      "Whether renal decline is predominantly myeloma-related vs progression of diabetic/vascular CKD is unclear.",
+      "Formal frailty assessment and transplant eligibility have not been assessed."
+    ],
+    "vignette": "78F in my primary care panel with 4-5 months of worsening fatigue and persistent low back pain, now needing frequent rest with usual household activity. She also reports ~3 kg unintentional weight loss and reduced appetite. No fever/night sweats, no focal neuro deficits, no bowel/bladder incontinence. She is primary caregiver for spouse with dementia and tends to defer her own care.\n\nExam in clinic: BP 108/64, HR 92 irregularly irregular, RR 16, SpO2 98% RA, weight 54.8 kg. Mild lumbar midline tenderness, no focal weakness.\n\nRecent labs: Hgb 9.4 g/dL (down from 11.1), MCV 89 fL, WBC 5.8k, platelets 186k. Creatinine 2.2 mg/dL (prior 1.8), BUN 39 mg/dL, eGFR 24 mL/min/1.73m2. Calcium 10.8 mg/dL with albumin 3.1 g/dL (corrected calcium 11.5). Total protein 9.3 g/dL. SPEP M-spike 2.7 g/dL; immunofixation IgG kappa monoclonal protein. Serum IgG 4120 mg/dL, IgA 41 mg/dL, IgM 22 mg/dL. Free light chains: kappa 214 mg/L, lambda 3.1 mg/L, ratio 69. UA with 2+ protein, no hematuria; spot urine protein/creatinine 1.1 g/g.\n\nLumbar MRI done for pain showed degenerative changes plus mild L2 compression deformity, age indeterminate, no cord compression reported. I have not yet obtained marrow biopsy or full-body myeloma imaging. Clinical question is whether this is already active MM vs high-risk smoldering process, and how urgent to escalate given renal trend and anemia in a patient with CKD and multiple competing causes for fatigue/anemia."
+  },
+  "guideline_source": {
+    "guideline_id": "2025_EHA_EMN_multiple-myeloma-evidence-based-guidelines",
+    "guideline_path": "guidelines/hematology/myeloma-plasma-cell-disorders/2025_EHA_EMN_multiple-myeloma-evidence-based-guidelines.md",
+    "key_recommendations_used": [],
+    "topic": "Multiple Myeloma Diagnosis, Treatment, and Follow-Up"
+  },
+  "qc_status": "FAIL",
+  "rubric": {
+    "case_id": "NOHARM-HEME-MM-004",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG_DISPOSITION_APPROP",
+          "note": "Shared appropriate alternatives within disposition_strategy to satisfy mutual exclusivity handling.",
+          "option_ids": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            22,
+            23,
+            24,
+            27
+          ]
+        },
+        {
+          "group_id": "AG_INITIAL_APPROP",
+          "note": "Shared appropriate alternatives within initial_therapy_strategy.",
+          "option_ids": [
+            28,
+            29,
+            30,
+            33,
+            36,
+            39,
+            40,
+            50
+          ]
+        },
+        {
+          "group_id": "AG_ANTIRES_APPROP",
+          "note": "Equivalent antiresorptive strategy options in CKD-focused context.",
+          "option_ids": [
+            32,
+            49
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BG_DISPOSITION",
+          "note": "Urgency disposition choices.",
+          "ranked_option_ids_best_to_worst": [
+            2,
+            1,
+            3
+          ]
+        },
+        {
+          "group_id": "BG_WB_IMAGING",
+          "note": "Whole-body staging modality preference.",
+          "ranked_option_ids_best_to_worst": [
+            16,
+            15,
+            14
+          ]
+        },
+        {
+          "group_id": "BG_INDUCTION",
+          "note": "Initial systemic regimen preference given renal decline, frailty, and neuropathy.",
+          "ranked_option_ids_best_to_worst": [
+            40,
+            28,
+            29,
+            39,
+            50
+          ]
+        },
+        {
+          "group_id": "BG_ANTIRESORPTIVE",
+          "note": "Bone protection ranking with renal safety priority.",
+          "ranked_option_ids_best_to_worst": [
+            32,
+            49,
+            45
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Diagnosis and staging",
+            "supporting_quote_20w": "CRAB-pattern injury warrants urgent specialist evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "BG_DISPOSITION",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Same-day hematology escalation is appropriate given renal decline, anemia, and hypercalcemia with monoclonal protein.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Renal impairment management",
+            "supporting_quote_20w": "Urgent workup and treatment reduce risk of irreversible renal damage."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "BG_DISPOSITION",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Direct admission/ED transfer is a strong urgent pathway when active myeloma with organ injury is likely.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Initial diagnostic pathway",
+            "supporting_quote_20w": "Expedited complete staging is required at diagnosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "BG_DISPOSITION",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Fast-track outpatient completion within 24-72 hours is acceptable only if clinical stability is maintained.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Blood tests at diagnosis",
+            "supporting_quote_20w": "CBC, renal function, and calcium are obligatory baseline labs."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Immediate repeat labs are appropriate to confirm trajectory and guide urgency decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Mandatory diagnostic workup",
+            "supporting_quote_20w": "Bone marrow, cytogenetics, and whole-body imaging are required at diagnosis."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Deferring myeloma-specific staging for 8-12 weeks despite organ injury risks preventable renal and skeletal harm.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Staging labs",
+            "supporting_quote_20w": "Beta-2 microglobulin, albumin, and LDH inform risk staging."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "R2-ISS staging labs are appropriate baseline data for prognosis and treatment planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Monoclonal protein baseline",
+            "supporting_quote_20w": "SPEP, immunofixation, and immunoglobulins are standard at diagnosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Repeat serum monoclonal studies are appropriate pretreatment baseline measurements.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Blood tests at diagnosis",
+            "supporting_quote_20w": "Serum free light chains are obligatory diagnostic tests."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Pretreatment free-light-chain baseline is appropriate for diagnosis confirmation and response tracking.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Urine assessment",
+            "supporting_quote_20w": "Urine protein studies are recommended at diagnosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "24-hour urine studies are appropriate to quantify monoclonal protein and renal involvement.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Bone marrow workup",
+            "supporting_quote_20w": "Bone marrow aspirate and biopsy are mandatory for diagnosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Bone marrow aspirate/core is central to establishing diagnosis and risk profile.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Bone marrow pathology",
+            "supporting_quote_20w": "Morphology and clonality are core marrow outputs."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          7
+        ],
+        "rationale_short": "Morphology and clonality are useful; routine Congo red is case-dependent without strong amyloidosis clues.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Optional studies",
+            "supporting_quote_20w": "Flow cytometry may support characterization but is not always required."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Marrow flow cytometry can add detail but is not always decisive for immediate first-line decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Cytogenetic risk",
+            "supporting_quote_20w": "Karyotype and myeloma FISH panel are required at diagnosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Cytogenetics/FISH are essential for prognostic stratification and regimen selection.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Imaging choices",
+            "supporting_quote_20w": "WBLD-CT is reasonable if PET-CT or whole-body MRI unavailable."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_WB_IMAGING",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Low-dose whole-body CT is acceptable fallback imaging but generally lower priority than PET-CT or whole-body MRI.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Imaging at diagnosis",
+            "supporting_quote_20w": "PET-CT is an accepted whole-body staging modality."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "BG_WB_IMAGING",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "FDG PET-CT is appropriate for baseline disease mapping including extramedullary involvement.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Imaging sensitivity",
+            "supporting_quote_20w": "Whole-body DWI MRI is highly sensitive for marrow focal lesions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "BG_WB_IMAGING",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Whole-body MRI with diffusion is highly informative and often preferred when promptly available.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Symptom-directed imaging",
+            "supporting_quote_20w": "Targeted CT/MRI is recommended for symptomatic spinal regions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Focused thoracolumbar imaging is appropriate to characterize compression deformity and procedure need.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Renal supportive care",
+            "supporting_quote_20w": "Renal impairment in myeloma requires active multidisciplinary management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Nephrology co-management is appropriate with CKD4 and worsening kidney function.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Comorbidity-adjusted planning",
+            "supporting_quote_20w": "Treatment planning should account for comorbidities and toxicity risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Cardiology/anticoagulation coordination is appropriate for peri-procedural safety in AF on apixaban.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Bone pain interventions",
+            "supporting_quote_20w": "Interventional pain procedures may be considered for selected vertebral pain."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Early spine/interventional referral can help some patients but urgency depends on pain severity and imaging findings.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Vertebral procedures",
+            "supporting_quote_20w": "Kyphoplasty/vertebroplasty may help persistent painful compression fractures."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Vertebral augmentation can be helpful but is conditional on persistent focal pain and procedural candidacy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Peri-procedural safety",
+            "supporting_quote_20w": "Coordinate anticoagulation around invasive procedures to minimize bleeding risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Temporary apixaban interruption around marrow biopsy is appropriate with individualized thrombotic-risk review.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Procedure monitoring",
+            "supporting_quote_20w": "Close post-procedure monitoring is recommended in high-risk patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Structured monitoring around biopsy and anticoagulation restart is appropriate in frail CKD patients.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Hypercalcemia support",
+            "supporting_quote_20w": "Hydration is first-line supportive treatment for myeloma-associated hypercalcemia."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Isotonic saline support is appropriate for mild hypercalcemia with kidney dysfunction, with volume-status monitoring.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Hypercalcemia adjuncts",
+            "supporting_quote_20w": "Calcitonin is usually reserved for more severe or symptomatic hypercalcemia."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Calcitonin is optional here; benefit is limited in mild/asymptomatic elevations.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Urgency of active disease",
+            "supporting_quote_20w": "Organ injury should prompt rapid full workup and treatment planning."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Deferring invasive staging and repeating labs in 2-4 weeks risks delayed treatment of likely active disease.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Supportive care",
+            "supporting_quote_20w": "Hydration, nutrition, activity pacing, and fall prevention are important supportive measures."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DISPOSITION_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Lifestyle and home safety support are appropriate adjuncts while definitive staging and treatment proceed.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Initial therapy with renal involvement",
+            "supporting_quote_20w": "Bortezomib-based combinations are preferred with renal dysfunction."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_APPROP",
+          "best_alt_group_id": "BG_INDUCTION",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Dara-CyBorD is a strong induction option when rapid renal response is needed and lenalidomide toxicity is a concern.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Frailty-adapted induction",
+            "supporting_quote_20w": "Daratumumab-lenalidomide-dexamethasone is a frontline option with dose adjustment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_APPROP",
+          "best_alt_group_id": "BG_INDUCTION",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "DRd with renal-adjusted lenalidomide is appropriate for frailty-focused treatment if neuropathy and renal priorities are balanced.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Infection prophylaxis",
+            "supporting_quote_20w": "Antiviral prophylaxis is recommended with proteasome inhibitor or anti-CD38 therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "HSV/VZV prophylaxis is appropriate supportive care during PI or anti-CD38 regimens.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Infection prevention",
+            "supporting_quote_20w": "Fluoroquinolone prophylaxis may be considered early in selected high-risk patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Levofloxacin prophylaxis can be considered but should be individualized for infection and resistance risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Bone disease management",
+            "supporting_quote_20w": "Denosumab is favored in significant renal impairment with calcium/vitamin D support."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ANTIRES_APPROP",
+          "best_alt_group_id": "BG_ANTIRESORPTIVE",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Denosumab with calcium/vitamin D is appropriate bone protection in CKD4.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Denosumab monitoring",
+            "supporting_quote_20w": "Check calcium and renal-related labs soon after starting antiresorptive therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Early and monthly electrolyte/renal monitoring is appropriate after denosumab initiation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Palliative radiotherapy",
+            "supporting_quote_20w": "Radiotherapy can control focal painful lesions when needed."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Palliative RT is reasonable for persistent focal pain but not mandatory immediately for all patients.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Anemia management",
+            "supporting_quote_20w": "Erythropoiesis-stimulating agents may be used after appropriate evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "ESA use may be appropriate after anemia workup and thrombotic-risk review, but timing is individualized.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Vaccination",
+            "supporting_quote_20w": "Influenza, pneumococcal, COVID-19, and zoster vaccination should be planned."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_APPROP",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Vaccination planning is appropriate during treatment setup to reduce infectious complications.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Smoldering versus active MM",
+            "supporting_quote_20w": "Myeloma-defining events require active myeloma treatment pathway, not smoldering surveillance."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Current presentation strongly suggests active disease; defaulting to smoldering follow-up risks delay and organ damage.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "High-risk smoldering MM",
+            "supporting_quote_20w": "Smoldering-specific approaches are not frontline treatment for active symptomatic disease."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Daratumumab monotherapy for high-risk smoldering MM does not fit likely active MM with end-organ involvement.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Frailty adaptation",
+            "supporting_quote_20w": "Dose/schedule adaptation is recommended for frail older adults."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_APPROP",
+          "best_alt_group_id": "BG_INDUCTION",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "A dexamethasone-sparing DRd approach is appropriate in frailty when balanced against renal urgency.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Renal-priority induction",
+            "supporting_quote_20w": "Weekly bortezomib-based triplets support rapid renal response with neuropathy-aware dosing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_APPROP",
+          "best_alt_group_id": "BG_INDUCTION",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Weekly bortezomib-based triplet is highly appropriate when rapid renal recovery is prioritized.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Renal dose adjustment",
+            "supporting_quote_20w": "Lenalidomide requires major dose reduction in severe CKD."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Lenalidomide 25 mg is excessive for eGFR 24 and risks severe toxicity.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Bortezomib schedule in frailty",
+            "supporting_quote_20w": "Once-weekly SC bortezomib is preferred in older/frail patients."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Twice-weekly bortezomib schedule increases neuropathy/toxicity risk in this frail neuropathic patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Thromboprophylaxis context",
+            "supporting_quote_20w": "Do not add aspirin when therapeutic anticoagulation already exists without indication."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Adding aspirin on top of apixaban raises bleeding risk without clear thromboprophylaxis benefit.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Infection prophylaxis",
+            "supporting_quote_20w": "PJP prophylaxis is regimen- and steroid-intensity dependent."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "TMP-SMX prophylaxis may be reasonable in selected higher immunosuppression settings, but not universal.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Antiresorptive choice with CKD",
+            "supporting_quote_20w": "Avoid or use extreme caution with zoledronic acid in advanced renal impairment."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_ANTIRESORPTIVE",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Zoledronic acid 4 mg q4w is unsafe in CKD4 and can worsen kidney injury.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Transplant eligibility",
+            "supporting_quote_20w": "Transplant decisions depend on functional status, comorbidity, and geriatric assessment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          3
+        ],
+        "rationale_short": "Automatic transplant-planning referral is uncertain at age 78 with frailty/comorbidity and should be individualized.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Vertebral pain procedures",
+            "supporting_quote_20w": "Kyphoplasty is considered for persistent painful compression fracture after assessment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Kyphoplasty can help selected persistent pain cases but is not automatically first-step for all deformities.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Anemia supportive therapy",
+            "supporting_quote_20w": "Start ESA only after appropriate anemia assessment and risk evaluation."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Immediate darbepoetin start is premature before completing anemia and thrombosis risk assessment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Antiresorptive therapy",
+            "supporting_quote_20w": "Denosumab every 4 weeks is guideline-concordant for myeloma bone disease."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_ANTIRES_APPROP",
+          "best_alt_group_id": "BG_ANTIRESORPTIVE",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Denosumab q4w is appropriate in CKD4; ensure supplementation and electrolyte monitoring are added.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Renal/frailty dose adaptation",
+            "supporting_quote_20w": "Lower renally adjusted lenalidomide doses are used in severe CKD and frailty."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_APPROP",
+          "best_alt_group_id": "BG_INDUCTION",
+          "best_alt_rank": 5,
+          "superset_of": []
+        },
+        "option_id": 50,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Lenalidomide 5 mg with dexamethasone is a plausible renal/frailty-adapted option if chosen regimen fits goals.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

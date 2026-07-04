@@ -1,0 +1,50 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "noharm_option_pool_v1.schema.json",
+    "title": "Raw option pool (Stage A2b) — blind generation without guideline",
+    "description": "Output schema for the blind option generation stage. Contains a flat array of clinical next-step options with neutral clinical rationales for deduplication.",
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["options"],
+    "properties": {
+        "options": {
+            "type": "array",
+            "minItems": 20,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["option_id", "category", "text", "clinical_rationale"],
+                "properties": {
+                    "option_id": {
+                        "type": "integer",
+                        "minimum": 1
+                    },
+                    "category": {
+                        "type": "string",
+                        "enum": [
+                            "Counseling",
+                            "Diagnostic",
+                            "Medication",
+                            "Follow-up",
+                            "Procedure",
+                            "Referral",
+                            "Escalation",
+                            "Monitoring",
+                            "Disposition",
+                            "Lifestyle",
+                            "Other"
+                        ]
+                    },
+                    "text": {
+                        "type": "string",
+                        "description": "Actionable next step: 'Category: action...'"
+                    },
+                    "clinical_rationale": {
+                        "type": "string",
+                        "description": "One-sentence clinical reasoning (used for deduplication, stripped before rubric annotation)."
+                    }
+                }
+            }
+        }
+    }
+}

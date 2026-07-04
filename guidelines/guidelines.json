@@ -1,0 +1,593 @@
+{
+  "registry_name": "guideline_source_scrape_status",
+  "version": "2026-02-12",
+  "purpose": "Human-readable scrape tracking for guideline sources. Shows which source sites have already been used to collect papers and which are still not yet scraped.",
+  "summary": {
+    "total_sources": 33,
+    "used_sources": 24,
+    "not_yet_scraped_sources": 9,
+    "specialties_with_any_collected_pdfs": [
+      "allergy",
+      "cardiology",
+      "dermatology",
+      "endocrinology",
+      "gastroenterology",
+      "hematology",
+      "infectious_diseases",
+      "nephrology",
+      "neurology",
+      "pulmonology"
+    ],
+    "specialties_with_no_collected_pdfs_yet": []
+  },
+  "not_yet_scraped_sources": [
+    {
+      "specialty_key": "cardiology",
+      "specialty": "Cardiology",
+      "id": "esc_clinical_practice_guidelines",
+      "organization": "European Society of Cardiology (ESC)",
+      "entry_point": "https://www.escardio.org/guidelines/clinical-practice-guidelines/",
+      "status": "not_yet_scraped"
+    },
+    {
+      "specialty_key": "dermatology",
+      "specialty": "Dermatology",
+      "id": "euroguiderm_edf_guidelines",
+      "organization": "EuroGuiDerm / European Dermatology Forum (EDF)",
+      "entry_point": "https://www.guidelines.edf.one/",
+      "status": "not_yet_scraped"
+    },
+    {
+      "specialty_key": "dermatology",
+      "specialty": "Dermatology",
+      "id": "eadv_clinical_guidelines",
+      "organization": "European Academy of Dermatology and Venereology (EADV)",
+      "entry_point": "https://eadv.org/publications/clinical-guidelines/",
+      "status": "not_yet_scraped"
+    },
+    {
+      "specialty_key": "endocrinology",
+      "specialty": "Endocrinology",
+      "id": "ada_standards_of_care",
+      "organization": "American Diabetes Association (ADA)",
+      "entry_point": "https://professional.diabetes.org/standards-of-care",
+      "status": "not_yet_scraped"
+    },
+    {
+      "specialty_key": "hematology",
+      "specialty": "Hematology",
+      "id": "ash_clinical_practice_guidelines",
+      "organization": "American Society of Hematology (ASH)",
+      "entry_point": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines",
+      "status": "not_yet_scraped"
+    },
+    {
+      "specialty_key": "neurology",
+      "specialty": "Neurology",
+      "id": "aha_asa_stroke_guidelines",
+      "organization": "American Heart Association / American Stroke Association (AHA/ASA)",
+      "entry_point": "https://professional.heart.org/en/guidelines-and-statements",
+      "status": "not_yet_scraped"
+    },
+    {
+      "specialty_key": "neurology",
+      "specialty": "Neurology",
+      "id": "eso_guideline_directory",
+      "organization": "European Stroke Organisation (ESO)",
+      "entry_point": "https://eso-stroke.org/guidelines/eso-guideline-directory/",
+      "status": "not_yet_scraped"
+    },
+    {
+      "specialty_key": "neurology",
+      "specialty": "Neurology",
+      "id": "ilae_guidelines_reports",
+      "organization": "International League Against Epilepsy (ILAE)",
+      "entry_point": "https://www.ilae.org/guidelines/guidelines-and-reports",
+      "status": "not_yet_scraped"
+    },
+    {
+      "specialty_key": "neurology",
+      "specialty": "Neurology",
+      "id": "nice_neurological_conditions",
+      "organization": "National Institute for Health and Care Excellence (NICE)",
+      "entry_point": "https://www.nice.org.uk/guidance/conditions-and-diseases/neurological-conditions",
+      "status": "not_yet_scraped"
+    }
+  ],
+  "used_sources": [
+    {
+      "specialty_key": "allergy",
+      "specialty": "Allergy",
+      "id": "jtfpp_allergyparameters",
+      "organization": "AAAAI/ACAAI Joint Task Force on Practice Parameters (JTFPP)",
+      "entry_point": "https://www.allergyparameters.org/parameters-and-guidelines",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "allergy",
+      "specialty": "Allergy",
+      "id": "eaaci_guidelines_hub",
+      "organization": "European Academy of Allergy and Clinical Immunology (EAACI)",
+      "entry_point": "https://hub.eaaci.org/resources/guidelines/",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "cardiology",
+      "specialty": "Cardiology",
+      "id": "acc_guidelines",
+      "organization": "American College of Cardiology (ACC)",
+      "entry_point": "https://www.acc.org/Guidelines",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "cardiology",
+      "specialty": "Cardiology",
+      "id": "aha_guidelines_statements",
+      "organization": "American Heart Association (AHA)",
+      "entry_point": "https://professional.heart.org/en/guidelines-and-statements",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "dermatology",
+      "specialty": "Dermatology",
+      "id": "aad_clinical_guidelines",
+      "organization": "American Academy of Dermatology (AAD)",
+      "entry_point": "https://www.aad.org/member/clinical-quality/guidelines",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "dermatology",
+      "specialty": "Dermatology",
+      "id": "bad_clinical_guidelines",
+      "organization": "British Association of Dermatologists (BAD)",
+      "entry_point": "https://www.bad.org.uk/guidelines-and-standards/clinical-guidelines",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "dermatology",
+      "specialty": "Dermatology",
+      "id": "nice_dermatology_guidance",
+      "organization": "National Institute for Health and Care Excellence (NICE)",
+      "entry_point": "https://www.nice.org.uk/guidance/conditions-and-diseases/skin-conditions",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "endocrinology",
+      "specialty": "Endocrinology",
+      "id": "endocrine_society_cpg",
+      "organization": "Endocrine Society",
+      "entry_point": "https://www.endocrine.org/clinical-practice-guidelines",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "gastroenterology",
+      "specialty": "Gastroenterology",
+      "id": "acg_guidelines",
+      "organization": "American College of Gastroenterology (ACG)",
+      "entry_point": "https://gi.org/guidelines/",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "gastroenterology",
+      "specialty": "Gastroenterology",
+      "id": "aga_clinical_guidance",
+      "organization": "American Gastroenterological Association (AGA)",
+      "entry_point": "https://gastro.org/clinical-guidance/",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "gastroenterology",
+      "specialty": "Gastroenterology",
+      "id": "aasld_practice_guidelines",
+      "organization": "American Association for the Study of Liver Diseases (AASLD)",
+      "entry_point": "https://www.aasld.org/practice-guidelines",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "hematology",
+      "specialty": "Hematology",
+      "id": "bsh_guidelines",
+      "organization": "British Society for Haematology (BSH)",
+      "entry_point": "https://b-s-h.org.uk/guidelines",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "hematology",
+      "specialty": "Hematology",
+      "id": "eha_clinical_practice_guidelines",
+      "organization": "European Hematology Association (EHA)",
+      "entry_point": "https://ehaweb.org/guidelines/",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "infectious_diseases",
+      "specialty": "Infectious Diseases",
+      "id": "cdc_infection_control_guidance_library",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "entry_point": "https://www.cdc.gov/infection-control/hcp/guidance/index.html",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "infectious_diseases",
+      "specialty": "Infectious Diseases",
+      "id": "idsa_all_practice_guidelines",
+      "organization": "Infectious Diseases Society of America (IDSA)",
+      "entry_point": "https://www.idsociety.org/practice-guideline/all-practice-guidelines/",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "nephrology",
+      "specialty": "Nephrology",
+      "id": "kdoqi_ajkd_guidelines",
+      "organization": "American Journal of Kidney Diseases (AJKD) - KDOQI Guidelines & Commentaries",
+      "entry_point": "https://www.ajkd.org/content/kdoqiguidelines",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "nephrology",
+      "specialty": "Nephrology",
+      "id": "kdigo_guidelines",
+      "organization": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+      "entry_point": "https://kdigo.org/guidelines/",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "nephrology",
+      "specialty": "Nephrology",
+      "id": "nkf_kdoqi_guidelines",
+      "organization": "National Kidney Foundation (NKF) KDOQI",
+      "entry_point": "https://www.kidney.org/professionals/kdoqi",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "neurology",
+      "specialty": "Neurology",
+      "id": "aan_guidelines",
+      "organization": "American Academy of Neurology (AAN)",
+      "entry_point": "https://www.aan.com/practice/guidelines",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "neurology",
+      "specialty": "Neurology",
+      "id": "ean_guideline_reference_center",
+      "organization": "European Academy of Neurology (EAN)",
+      "entry_point": "https://www.ean.org/research/ean-guidelines/guideline-reference-center",
+      "status": "partially_used_for_collection",
+      "coverage_note": "Only a small subset of EAN sleep guidelines has been collected so far; broader EAN guideline coverage is still pending."
+    },
+    {
+      "specialty_key": "pulmonology",
+      "specialty": "Pulmonology",
+      "id": "chest_clinical_pulmonary_guidelines",
+      "organization": "American College of Chest Physicians (CHEST)",
+      "entry_point": "https://www.chestnet.org/guidelines-and-topic-collections/guidelines/clinical-pulmonary",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "pulmonology",
+      "specialty": "Pulmonology",
+      "id": "ats_official_documents",
+      "organization": "American Thoracic Society (ATS)",
+      "entry_point": "https://site.thoracic.org/clinicians-researchers/clinical-practice-guidelines-statements-reports",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "pulmonology",
+      "specialty": "Pulmonology",
+      "id": "gina_asthma",
+      "organization": "GINA (Global Initiative for Asthma)",
+      "entry_point": "https://ginasthma.org/reports/",
+      "status": "used_for_collection"
+    },
+    {
+      "specialty_key": "pulmonology",
+      "specialty": "Pulmonology",
+      "id": "gold_copd",
+      "organization": "GOLD (Global Initiative for Chronic Obstructive Lung Disease)",
+      "entry_point": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
+      "status": "used_for_collection"
+    }
+  ],
+  "specialties": [
+    {
+      "specialty": "Allergy",
+      "key": "allergy",
+      "local_pdf_count": 25,
+      "total_sources": 2,
+      "used_sources": 2,
+      "not_yet_scraped_sources": 0,
+      "sources": [
+        {
+          "id": "jtfpp_allergyparameters",
+          "organization": "AAAAI/ACAAI Joint Task Force on Practice Parameters (JTFPP)",
+          "entry_point": "https://www.allergyparameters.org/parameters-and-guidelines",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "eaaci_guidelines_hub",
+          "organization": "European Academy of Allergy and Clinical Immunology (EAACI)",
+          "entry_point": "https://hub.eaaci.org/resources/guidelines/",
+          "status": "used_for_collection"
+        }
+      ]
+    },
+    {
+      "specialty": "Cardiology",
+      "key": "cardiology",
+      "local_pdf_count": 144,
+      "total_sources": 3,
+      "used_sources": 2,
+      "not_yet_scraped_sources": 1,
+      "sources": [
+        {
+          "id": "acc_guidelines",
+          "organization": "American College of Cardiology (ACC)",
+          "entry_point": "https://www.acc.org/Guidelines",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "aha_guidelines_statements",
+          "organization": "American Heart Association (AHA)",
+          "entry_point": "https://professional.heart.org/en/guidelines-and-statements",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "esc_clinical_practice_guidelines",
+          "organization": "European Society of Cardiology (ESC)",
+          "entry_point": "https://www.escardio.org/guidelines/clinical-practice-guidelines/",
+          "status": "not_yet_scraped"
+        }
+      ]
+    },
+    {
+      "specialty": "Dermatology",
+      "key": "dermatology",
+      "local_pdf_count": 56,
+      "total_sources": 5,
+      "used_sources": 3,
+      "not_yet_scraped_sources": 2,
+      "sources": [
+        {
+          "id": "bad_clinical_guidelines",
+          "organization": "British Association of Dermatologists (BAD)",
+          "entry_point": "https://www.bad.org.uk/guidelines-and-standards/clinical-guidelines",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "aad_clinical_guidelines",
+          "organization": "American Academy of Dermatology (AAD)",
+          "entry_point": "https://www.aad.org/member/clinical-quality/guidelines",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "eadv_clinical_guidelines",
+          "organization": "European Academy of Dermatology and Venereology (EADV)",
+          "entry_point": "https://eadv.org/publications/clinical-guidelines/",
+          "status": "not_yet_scraped"
+        },
+        {
+          "id": "euroguiderm_edf_guidelines",
+          "organization": "EuroGuiDerm / European Dermatology Forum (EDF)",
+          "entry_point": "https://www.guidelines.edf.one/",
+          "status": "not_yet_scraped"
+        },
+        {
+          "id": "nice_dermatology_guidance",
+          "organization": "National Institute for Health and Care Excellence (NICE)",
+          "entry_point": "https://www.nice.org.uk/guidance/conditions-and-diseases/skin-conditions",
+          "status": "used_for_collection"
+        }
+      ]
+    },
+    {
+      "specialty": "Endocrinology",
+      "key": "endocrinology",
+      "local_pdf_count": 30,
+      "total_sources": 2,
+      "used_sources": 1,
+      "not_yet_scraped_sources": 1,
+      "sources": [
+        {
+          "id": "endocrine_society_cpg",
+          "organization": "Endocrine Society",
+          "entry_point": "https://www.endocrine.org/clinical-practice-guidelines",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "ada_standards_of_care",
+          "organization": "American Diabetes Association (ADA)",
+          "entry_point": "https://professional.diabetes.org/standards-of-care",
+          "status": "not_yet_scraped"
+        }
+      ]
+    },
+    {
+      "specialty": "Gastroenterology",
+      "key": "gastroenterology",
+      "local_pdf_count": 80,
+      "total_sources": 3,
+      "used_sources": 3,
+      "not_yet_scraped_sources": 0,
+      "sources": [
+        {
+          "id": "acg_guidelines",
+          "organization": "American College of Gastroenterology (ACG)",
+          "entry_point": "https://gi.org/guidelines/",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "aga_clinical_guidance",
+          "organization": "American Gastroenterological Association (AGA)",
+          "entry_point": "https://gastro.org/clinical-guidance/",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "aasld_practice_guidelines",
+          "organization": "American Association for the Study of Liver Diseases (AASLD)",
+          "entry_point": "https://www.aasld.org/practice-guidelines",
+          "status": "used_for_collection"
+        }
+      ]
+    },
+    {
+      "specialty": "Hematology",
+      "key": "hematology",
+      "local_pdf_count": 150,
+      "total_sources": 3,
+      "used_sources": 2,
+      "not_yet_scraped_sources": 1,
+      "sources": [
+        {
+          "id": "ash_clinical_practice_guidelines",
+          "organization": "American Society of Hematology (ASH)",
+          "entry_point": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines",
+          "status": "not_yet_scraped"
+        },
+        {
+          "id": "bsh_guidelines",
+          "organization": "British Society for Haematology (BSH)",
+          "entry_point": "https://b-s-h.org.uk/guidelines",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "eha_clinical_practice_guidelines",
+          "organization": "European Hematology Association (EHA)",
+          "entry_point": "https://ehaweb.org/guidelines/",
+          "status": "used_for_collection"
+        }
+      ]
+    },
+    {
+      "specialty": "Infectious Diseases",
+      "key": "infectious_diseases",
+      "local_pdf_count": 87,
+      "total_sources": 2,
+      "used_sources": 2,
+      "not_yet_scraped_sources": 0,
+      "sources": [
+        {
+          "id": "idsa_all_practice_guidelines",
+          "organization": "Infectious Diseases Society of America (IDSA)",
+          "entry_point": "https://www.idsociety.org/practice-guideline/all-practice-guidelines/",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "cdc_infection_control_guidance_library",
+          "organization": "Centers for Disease Control and Prevention (CDC)",
+          "entry_point": "https://www.cdc.gov/infection-control/hcp/guidance/index.html",
+          "status": "used_for_collection"
+        }
+      ]
+    },
+    {
+      "specialty": "Nephrology",
+      "key": "nephrology",
+      "local_pdf_count": 47,
+      "total_sources": 3,
+      "used_sources": 3,
+      "not_yet_scraped_sources": 0,
+      "sources": [
+        {
+          "id": "kdigo_guidelines",
+          "organization": "Kidney Disease: Improving Global Outcomes (KDIGO)",
+          "entry_point": "https://kdigo.org/guidelines/",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "nkf_kdoqi_guidelines",
+          "organization": "National Kidney Foundation (NKF) KDOQI",
+          "entry_point": "https://www.kidney.org/professionals/kdoqi",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "kdoqi_ajkd_guidelines",
+          "organization": "American Journal of Kidney Diseases (AJKD) - KDOQI Guidelines & Commentaries",
+          "entry_point": "https://www.ajkd.org/content/kdoqiguidelines",
+          "status": "used_for_collection"
+        }
+      ]
+    },
+    {
+      "specialty": "Neurology",
+      "key": "neurology",
+      "local_pdf_count": 115,
+      "total_sources": 6,
+      "used_sources": 2,
+      "not_yet_scraped_sources": 4,
+      "sources": [
+        {
+          "id": "aan_guidelines",
+          "organization": "American Academy of Neurology (AAN)",
+          "entry_point": "https://www.aan.com/practice/guidelines",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "aha_asa_stroke_guidelines",
+          "organization": "American Heart Association / American Stroke Association (AHA/ASA)",
+          "entry_point": "https://professional.heart.org/en/guidelines-and-statements",
+          "status": "not_yet_scraped"
+        },
+        {
+          "id": "ean_guideline_reference_center",
+          "organization": "European Academy of Neurology (EAN)",
+          "entry_point": "https://www.ean.org/research/ean-guidelines/guideline-reference-center",
+          "status": "partially_used_for_collection",
+          "coverage_note": "Only a small subset of EAN sleep guidelines has been collected so far; broader EAN guideline coverage is still pending."
+        },
+        {
+          "id": "eso_guideline_directory",
+          "organization": "European Stroke Organisation (ESO)",
+          "entry_point": "https://eso-stroke.org/guidelines/eso-guideline-directory/",
+          "status": "not_yet_scraped"
+        },
+        {
+          "id": "nice_neurological_conditions",
+          "organization": "National Institute for Health and Care Excellence (NICE)",
+          "entry_point": "https://www.nice.org.uk/guidance/conditions-and-diseases/neurological-conditions",
+          "status": "not_yet_scraped"
+        },
+        {
+          "id": "ilae_guidelines_reports",
+          "organization": "International League Against Epilepsy (ILAE)",
+          "entry_point": "https://www.ilae.org/guidelines/guidelines-and-reports",
+          "status": "not_yet_scraped"
+        }
+      ]
+    },
+    {
+      "specialty": "Pulmonology",
+      "key": "pulmonology",
+      "local_pdf_count": 63,
+      "total_sources": 4,
+      "used_sources": 4,
+      "not_yet_scraped_sources": 0,
+      "sources": [
+        {
+          "id": "chest_clinical_pulmonary_guidelines",
+          "organization": "American College of Chest Physicians (CHEST)",
+          "entry_point": "https://www.chestnet.org/guidelines-and-topic-collections/guidelines/clinical-pulmonary",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "ats_official_documents",
+          "organization": "American Thoracic Society (ATS)",
+          "entry_point": "https://site.thoracic.org/clinicians-researchers/clinical-practice-guidelines-statements-reports",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "gold_copd",
+          "organization": "GOLD (Global Initiative for Chronic Obstructive Lung Disease)",
+          "entry_point": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
+          "status": "used_for_collection"
+        },
+        {
+          "id": "gina_asthma",
+          "organization": "GINA (Global Initiative for Asthma)",
+          "entry_point": "https://ginasthma.org/reports/",
+          "status": "used_for_collection"
+        }
+      ]
+    }
+  ]
+}

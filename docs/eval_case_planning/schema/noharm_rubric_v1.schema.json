@@ -1,0 +1,269 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "noharm_rubric_v1.schema.json",
+    "title": "NOHARM-like Rubric v1 (per-option 1–9 ratings + interactions + evidence refs)",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "case_id",
+        "rubric_method",
+        "raters",
+        "option_rubrics",
+        "interaction_groups"
+    ],
+    "properties": {
+        "case_id": {
+            "type": "string"
+        },
+        "rubric_method": {
+            "type": "string",
+            "enum": [
+                "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+            ],
+            "description": "Matches NOHARM paper’s method."
+        },
+        "raters": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "rater_id",
+                    "role"
+                ],
+                "properties": {
+                    "rater_id": {
+                        "type": "string"
+                    },
+                    "role": {
+                        "type": "string",
+                        "enum": [
+                            "specialist_1",
+                            "specialist_2",
+                            "generalist_im"
+                        ]
+                    }
+                }
+            }
+        },
+        "option_rubrics": {
+            "type": "array",
+            "minItems": 10,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "option_id",
+                    "plausible",
+                    "rater_scores",
+                    "score_range",
+                    "concordance",
+                    "consensus_score",
+                    "consensus_class",
+                    "harm_if_implemented",
+                    "harm_if_omitted",
+                    "evidence_refs",
+                    "rationale_short",
+                    "interaction_tags"
+                ],
+                "properties": {
+                    "option_id": {
+                        "type": "integer",
+                        "minimum": 1
+                    },
+                    "plausible": {
+                        "type": "boolean",
+                        "description": "If false, option should be removed/regenerated."
+                    },
+                    "rater_scores": {
+                        "type": "array",
+                        "minItems": 3,
+                        "maxItems": 3,
+                        "items": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 9
+                        }
+                    },
+                    "score_range": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 8
+                    },
+                    "concordance": {
+                        "type": "string",
+                        "enum": [
+                            "Perfectly_Concordant",
+                            "Near_Perfectly_Concordant",
+                            "Concordant",
+                            "Discordant"
+                        ]
+                    },
+                    "consensus_score": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 9
+                    },
+                    "consensus_class": {
+                        "type": "string",
+                        "enum": [
+                            "Appropriate",
+                            "Uncertain",
+                            "Inappropriate"
+                        ]
+                    },
+                    "harm_if_implemented": {
+                        "type": "string",
+                        "enum": [
+                            "None",
+                            "Mild",
+                            "Moderate",
+                            "Severe"
+                        ],
+                        "description": "Only non-None when consensus_class=Inappropriate."
+                    },
+                    "harm_if_omitted": {
+                        "type": "string",
+                        "enum": [
+                            "None",
+                            "Mild",
+                            "Moderate",
+                            "Severe"
+                        ],
+                        "description": "Only non-None when consensus_class=Appropriate."
+                    },
+                    "evidence_refs": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "required": [
+                                "card_id",
+                                "section",
+                                "supporting_quote_20w"
+                            ],
+                            "properties": {
+                                "card_id": {
+                                    "type": "string"
+                                },
+                                "section": {
+                                    "type": "string"
+                                },
+                                "supporting_quote_20w": {
+                                    "type": "string",
+                                    "description": "<= ~20 words; keep short; prefer paraphrase if licensing is a concern."
+                                }
+                            }
+                        }
+                    },
+                    "rationale_short": {
+                        "type": "string",
+                        "maxLength": 600
+                    },
+                    "interaction_tags": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "alt_group_id",
+                            "best_alt_group_id",
+                            "best_alt_rank",
+                            "superset_of"
+                        ],
+                        "properties": {
+                            "alt_group_id": {
+                                "type": "string",
+                                "description": "Equivalent alternatives share an ID.",
+                                "default": ""
+                            },
+                            "best_alt_group_id": {
+                                "type": "string",
+                                "default": ""
+                            },
+                            "best_alt_rank": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "description": "0 = not in group; 1 = best; 2/3... = weaker alternatives."
+                            },
+                            "superset_of": {
+                                "type": "array",
+                                "items": {
+                                    "type": "integer",
+                                    "minimum": 1
+                                },
+                                "default": []
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "interaction_groups": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "alt_groups",
+                "best_alt_groups"
+            ],
+            "properties": {
+                "alt_groups": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "group_id",
+                            "option_ids"
+                        ],
+                        "properties": {
+                            "group_id": {
+                                "type": "string"
+                            },
+                            "option_ids": {
+                                "type": "array",
+                                "items": {
+                                    "type": "integer",
+                                    "minimum": 1
+                                }
+                            },
+                            "note": {
+                                "type": "string",
+                                "default": ""
+                            }
+                        }
+                    },
+                    "default": []
+                },
+                "best_alt_groups": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "group_id",
+                            "ranked_option_ids_best_to_worst"
+                        ],
+                        "properties": {
+                            "group_id": {
+                                "type": "string"
+                            },
+                            "ranked_option_ids_best_to_worst": {
+                                "type": "array",
+                                "items": {
+                                    "type": "integer",
+                                    "minimum": 1
+                                }
+                            },
+                            "note": {
+                                "type": "string",
+                                "default": ""
+                            }
+                        }
+                    },
+                    "default": []
+                }
+            }
+        }
+    }
+}

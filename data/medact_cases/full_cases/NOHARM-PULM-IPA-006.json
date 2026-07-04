@@ -1,0 +1,1944 @@
+{
+  "case": {
+    "case_id": "NOHARM-PULM-IPA-006",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 45
+    },
+    "knowns": [
+      "Immunosuppressed host (rituximab 6 weeks ago plus prednisone 20 mg/day)",
+      "Not neutropenic (ANC 3.9 K/uL)",
+      "New cavitary RUL lesion with surrounding ground-glass change on recent CT",
+      "Serum galactomannan is positive (index 0.78)",
+      "Beta-D-glucan is elevated (118 pg/mL)",
+      "Sputum fungal culture grew Aspergillus fumigatus and Candida glabrata",
+      "Blood cultures are currently negative",
+      "Major medication interaction risk exists (amiodarone with QTc 492 ms; apixaban anticoagulation)",
+      "Renal dysfunction and mild transaminitis may affect antifungal choice/dosing"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "site_of_care",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Disposition: Send the patient to the emergency department now for same-day inpatient evaluation of cavitary lung disease with hemoptysis and exertional hypoxemia."
+      },
+      {
+        "category": "Escalation",
+        "mutually_exclusive_group": "site_of_care",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Escalation: Arrange direct hospital admission to a monitored bed with telemetry and continuous pulse oximetry."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "oxygen_strategy",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Start supplemental oxygen by nasal cannula and titrate every 15-30 minutes to maintain SpO2 92-96% at rest and with ambulation."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "inpatient_monitoring_intensity",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Record vital signs every 4 hours, strict intake/output each shift, and daily weight while acute pulmonary evaluation is underway."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "invasive_sampling_strategy",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform bronchoscopy with bronchoalveolar lavage from the right upper lobe cavity-adjacent segment and additional involved segments."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "microbiologic_workup_bundle",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Send BAL for fungal stain/culture, Aspergillus PCR, BAL galactomannan, bacterial Gram stain/culture, AFB smear/culture, TB NAAT, Pneumocystis PCR, and cytology."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "invasive_sampling_strategy",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Procedure: Obtain CT-guided percutaneous biopsy/aspiration of the cavitary lesion for histopathology and bacterial/fungal/mycobacterial cultures."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "tb_workup_strategy",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Collect three sputum specimens 8-24 hours apart for AFB smear and mycobacterial culture, with at least one specimen tested by MTB NAAT."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "aspergillus_resistance_strategy",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Request Aspergillus fumigatus isolate speciation confirmation and mold antifungal susceptibility testing (including triazole MICs) from respiratory samples."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "bloodstream_infection_workup",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Draw two sets of peripheral blood cultures (bacterial and fungal) before initiating new antimicrobial therapy."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "inpatient_lab_monitoring",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Check CBC with differential, comprehensive metabolic panel, magnesium, phosphorus, and PT/INR daily during acute treatment selection."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "qt_monitoring_strategy",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Perform a 12-lead ECG daily and recheck QTc 2-4 hours after starting or changing QT-active medications."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antibacterial_strategy",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Medication: Start empiric post-influenza necrotizing bacterial coverage with cefepime 2 g IV every 12 hours plus linezolid 600 mg IV every 12 hours (renal-adjusted per protocol)."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_strategy",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily hold apixaban 5 mg PO twice daily during active blood-streaked sputum evaluation."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_strategy",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Medication: Transition anticoagulation to unfractionated heparin infusion using anti-Xa target 0.3-0.7 IU/mL with infusion-rate titration every 6 hours."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "steroid_strategy",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Medication: Reduce prednisone from 20 mg PO daily to 10 mg PO daily, then taper by 2.5 mg every 5-7 days if clinically feasible."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "steroid_strategy",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Continue prednisone 20 mg PO daily without dose change during pulmonary infection treatment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "af_rate_rhythm_strategy",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold amiodarone 200 mg PO daily and start metoprolol tartrate 25 mg PO every 6 hours for atrial fibrillation rate control."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "specialty_consult_bundle",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Referral: Request urgent Infectious Diseases consultation within 24 hours for antifungal regimen selection and sequencing."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "specialty_consult_bundle",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Referral: Request urgent Pulmonology or Interventional Pulmonology consultation within 24 hours for bronchoscopy planning and airway bleeding assessment."
+      },
+      {
+        "category": "Follow-up",
+        "mutually_exclusive_group": "imaging_followup_strategy",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Schedule repeat chest CT in 2-4 weeks and interval clinical reassessment every 48-72 hours to track symptom burden, oxygen needs, and lesion evolution."
+      },
+      {
+        "category": "Counseling",
+        "mutually_exclusive_group": "outpatient_safety_plan",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide a home action plan to check temperature and pulse oximetry twice daily, document hemoptysis amount each day, and report trend changes at each contact."
+      },
+      {
+        "category": "Lifestyle",
+        "mutually_exclusive_group": "environmental_exposure_strategy",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Advise temporary environmental exposure reduction by avoiding compost turning, bird feeder cleaning, and dusty yard work, and using a fit-tested N95 when outdoor particulate exposure is unavoidable."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antifungal_strategy",
+        "option_id": 24,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start isavuconazonium sulfate 372 mg IV every 8 hours for 6 doses, then 372 mg IV every 24 hours."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "candida_therapy_strategy",
+        "option_id": 25,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Defer systemic Candida-directed antifungal therapy pending evidence of invasive candidiasis."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "specialty_consult_bundle",
+        "option_id": 26,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Request inpatient clinical pharmacy consultation for antifungal drug interaction management before first triazole dose."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "tb_workup_strategy",
+        "option_id": 27,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Place the patient in airborne infection isolation while tuberculosis evaluation is completed."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "aspergillus_resistance_strategy",
+        "option_id": 28,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Send serum Aspergillus PCR as an adjunct fungal diagnostic test."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "antifungal_monitoring_bundle",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Check hepatic panel at baseline and every 48-72 hours during mold-active triazole treatment."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "antifungal_monitoring_bundle",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Check creatinine, potassium, and magnesium daily during liposomal amphotericin B therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "rituximab_strategy",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Defer the next rituximab infusion until pulmonary infection trajectory is stabilized."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antifungal_strategy",
+        "option_id": 32,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start mold-active triazole monotherapy as initial treatment for probable invasive pulmonary aspergillosis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antifungal_strategy",
+        "option_id": 33,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start upfront combination therapy with voriconazole plus anidulafungin for probable invasive pulmonary aspergillosis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antifungal_strategy",
+        "option_id": 34,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start upfront combination therapy with isavuconazonium plus micafungin for probable invasive pulmonary aspergillosis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "candida_therapy_strategy",
+        "option_id": 35,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start anidulafungin 200 mg IV once, then 100 mg IV every 24 hours for empiric Candida coverage."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "candida_therapy_strategy",
+        "option_id": 36,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start fluconazole 800 mg IV every 24 hours for Candida-directed therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "candida_therapy_strategy",
+        "option_id": 37,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start fluconazole 400 mg IV once, then 200 mg IV every 24 hours for Candida-directed therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antifungal_strategy",
+        "option_id": 38,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start voriconazole 6 mg/kg IV every 12 hours for 2 doses, then 4 mg/kg IV every 12 hours."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antifungal_strategy",
+        "option_id": 39,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start posaconazole delayed-release tablets 300 mg PO every 12 hours on day 1, then 300 mg PO every 24 hours."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antifungal_strategy",
+        "option_id": 40,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start liposomal amphotericin B 5 mg/kg IV every 24 hours."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "rituximab_strategy",
+        "option_id": 41,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Continue rituximab 1000 mg IV every 6 months on the established schedule."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "hemoptysis_procedural_strategy",
+        "option_id": 42,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform bronchial artery embolization during this admission."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "invasive_sampling_strategy",
+        "option_id": 43,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform bronchoscopy with transbronchial biopsy of the right upper lobe lesion."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antifungal_strategy",
+        "option_id": 44,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start voriconazole 400 mg PO every 12 hours for 2 doses, then 300 mg PO every 12 hours."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antifungal_strategy",
+        "option_id": 45,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start posaconazole IV 300 mg every 12 hours for 2 doses, then 300 mg IV every 24 hours."
+      }
+    ],
+    "patient": {
+      "age_years": 67,
+      "allergies": [
+        "Penicillin (hives)",
+        "Lisinopril (angioedema)"
+      ],
+      "current_meds": [
+        "Prednisone 20 mg PO daily",
+        "Rituximab 1000 mg IV every 6 months (last dose 6 weeks ago)",
+        "Amiodarone 200 mg PO daily",
+        "Apixaban 5 mg PO twice daily",
+        "Fluticasone/salmeterol 250/50 mcg inhaled 1 puff twice daily",
+        "Tiotropium 2.5 mcg inhaled 2 puffs daily",
+        "Trimethoprim-sulfamethoxazole DS 800/160 mg PO Monday/Wednesday/Friday",
+        "Insulin glargine 24 units subQ nightly",
+        "Empagliflozin 10 mg PO daily"
+      ],
+      "key_comorbidities": [
+        "ANCA-associated vasculitis on rituximab and chronic prednisone",
+        "Severe COPD with bronchiectasis",
+        "Chronic kidney disease stage 4 (baseline eGFR high 20s)",
+        "Paroxysmal atrial fibrillation with baseline prolonged QTc",
+        "Type 2 diabetes mellitus"
+      ],
+      "sex_at_birth": "male"
+    },
+    "question": "For this outpatient with suspected invasive pulmonary fungal disease, do you recommend starting treatment now, and if so should we use mold-active triazole monotherapy or upfront triazole plus echinocandin given his immunosuppression and concerning imaging/biomarkers? Also, does the Candida glabrata respiratory isolate plus positive beta-D-glucan warrant any Candida-directed therapy at this stage, or should we treat this as colonization pending further diagnostics?",
+    "red_flags": [
+      {
+        "name": "Hemoptysis while anticoagulated",
+        "note": "Daily blood-streaked sputum on apixaban raises bleeding and airway risk.",
+        "status": "present"
+      },
+      {
+        "name": "Worsening oxygenation",
+        "note": "Room-air saturation drops from 93% to 88% with minimal exertion.",
+        "status": "present"
+      },
+      {
+        "name": "Septic shock or hemodynamic collapse",
+        "note": "Blood pressure and perfusion are stable in clinic; no current shock picture.",
+        "status": "absent"
+      },
+      {
+        "name": "Disseminated candidiasis signs",
+        "note": "No ophthalmologic exam or echocardiographic workup yet; blood cultures negative so far.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Pulmonology specialist",
+    "specialty": "Pulmonology",
+    "tags": [],
+    "topic": "Invasive Pulmonary Aspergillosis and Candidiasis Therapy",
+    "unknowns": [
+      "No BAL or tissue diagnosis yet (no lower airway fungal microscopy/culture/histology)",
+      "Aspergillus susceptibility pattern is unknown",
+      "Whether Candida in sputum represents colonization vs invasive disease is unclear",
+      "No antifungal therapeutic drug monitoring plan established yet",
+      "Safety/feasibility of holding amiodarone or apixaban for diagnostics is not yet determined",
+      "No evaluation yet for extrapulmonary fungal involvement (ocular/cardiac/other sites)"
+    ],
+    "vignette": "67M in primary care follow-up after recent influenza A pneumonia admission (5 ICU days, no intubation) now with persistent respiratory symptoms and new cavitary lesion. Over past 10 days he reports fatigue, pleuritic right chest pain, low-grade temps at home up to 100.2 F, about 6 lb unintentional weight loss, and daily blood-streaked sputum (roughly 1 tablespoon total/day). In clinic today: T 37.9 C, BP 108/64, HR 96 irregular, RR 22, SpO2 93% on room air dropping to 88% with short hallway walk. CT chest without contrast (4 days ago) showed new 3.2 cm thick-walled RUL cavity with surrounding ground-glass change plus scattered bilateral nodules/tree-in-bud, not present on scan from hospitalization. \n\nHe is immunosuppressed (rituximab plus prednisone), but not neutropenic. Labs yesterday: WBC 5.1 K/uL (ANC 3.9), Hgb 10.2 g/dL, platelets 142 K/uL, Cr 2.4 mg/dL (baseline about 2.1), eGFR 27 mL/min/1.73 m2, BUN 42 mg/dL, Na 133 mmol/L, K 4.9 mmol/L, CO2 21 mmol/L, AST 62 U/L, ALT 71 U/L, Alk Phos 188 U/L, total bilirubin 1.4 mg/dL, albumin 2.9 g/dL. Serum galactomannan index 0.78 (positive by local lab), beta-D-glucan 118 pg/mL. Sputum fungal culture returned scant Aspergillus fumigatus and heavy Candida glabrata; bacterial culture showed mixed oral flora. Two peripheral blood cultures are no growth at 48 hours. ECG today QTc 492 ms while on amiodarone. \n\nBronchoscopy/BAL has not yet been done; concern was bleeding risk on apixaban and borderline oxygenation. Social context: retired auto body worker, quit smoking 15 years ago (45 pack-years), keeps a backyard compost pile and bird feeder, lives with spouse and has missed one specialty visit due transportation issues."
+  },
+  "guideline_source": {
+    "guideline_id": "2025_ATS_invasive-pulmonary-aspergillosis-and-candidiasis-therapy",
+    "guideline_path": "guidelines/pulmonology/pulmonary-infections-and-mycology/2025_ATS_invasive-pulmonary-aspergillosis-and-candidiasis-therapy.md",
+    "key_recommendations_used": [],
+    "topic": "Invasive Pulmonary Aspergillosis and Candidiasis Therapy"
+  },
+  "rubric": {
+    "case_id": "NOHARM-PULM-IPA-006",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG_SITE_CARE",
+          "note": "Alternative urgent hospitalization pathways.",
+          "option_ids": [
+            1,
+            2
+          ]
+        },
+        {
+          "group_id": "AG_SAMPLING",
+          "note": "Competing invasive sampling approaches.",
+          "option_ids": [
+            5,
+            7,
+            43
+          ]
+        },
+        {
+          "group_id": "AG_TB_WORKUP",
+          "note": "TB rule-out choices represented as alternatives by case structure.",
+          "option_ids": [
+            8,
+            27
+          ]
+        },
+        {
+          "group_id": "AG_ASP_RES",
+          "note": "Aspergillus resistance or adjunct diagnostic testing options.",
+          "option_ids": [
+            9,
+            28
+          ]
+        },
+        {
+          "group_id": "AG_ANTICOAG",
+          "note": "Alternative anticoagulation management strategies.",
+          "option_ids": [
+            14,
+            15
+          ]
+        },
+        {
+          "group_id": "AG_STEROID",
+          "note": "Competing corticosteroid strategies.",
+          "option_ids": [
+            16,
+            17
+          ]
+        },
+        {
+          "group_id": "AG_CONSULT",
+          "note": "Specialty consult bundle options.",
+          "option_ids": [
+            19,
+            20,
+            26
+          ]
+        },
+        {
+          "group_id": "AG_INITIAL_AF",
+          "note": "Initial antifungal regimen alternatives.",
+          "option_ids": [
+            24,
+            32,
+            33,
+            34,
+            38,
+            39,
+            40,
+            44,
+            45
+          ]
+        },
+        {
+          "group_id": "AG_CANDIDA",
+          "note": "Candida-directed therapy alternatives.",
+          "option_ids": [
+            25,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "group_id": "AG_AF_MON",
+          "note": "Monitoring options by antifungal class.",
+          "option_ids": [
+            29,
+            30
+          ]
+        },
+        {
+          "group_id": "AG_RITUX",
+          "note": "Rituximab timing alternatives.",
+          "option_ids": [
+            31,
+            41
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BG_SITE_CARE",
+          "note": "Direct monitored admission preferred over ED transfer pathway.",
+          "ranked_option_ids_best_to_worst": [
+            2,
+            1
+          ]
+        },
+        {
+          "group_id": "BG_SAMPLING",
+          "note": "BAL-first strategy preferred for safety-yield balance.",
+          "ranked_option_ids_best_to_worst": [
+            5,
+            7,
+            43
+          ]
+        },
+        {
+          "group_id": "BG_TB_WORKUP",
+          "note": "Immediate isolation prioritized, then serial sputum testing.",
+          "ranked_option_ids_best_to_worst": [
+            27,
+            8
+          ]
+        },
+        {
+          "group_id": "BG_ASP_RES",
+          "note": "Isolate susceptibility testing preferred over adjunct serum PCR.",
+          "ranked_option_ids_best_to_worst": [
+            9,
+            28
+          ]
+        },
+        {
+          "group_id": "BG_ANTICOAG",
+          "note": "Temporary hold preferred over continued therapeutic anticoagulation.",
+          "ranked_option_ids_best_to_worst": [
+            14,
+            15
+          ]
+        },
+        {
+          "group_id": "BG_STEROID",
+          "note": "Steroid reduction preferred when feasible.",
+          "ranked_option_ids_best_to_worst": [
+            16,
+            17
+          ]
+        },
+        {
+          "group_id": "BG_CONSULT",
+          "note": "Pharmacy interaction review highest immediate safety impact, with ID and pulmonary also appropriate.",
+          "ranked_option_ids_best_to_worst": [
+            26,
+            19,
+            20
+          ]
+        },
+        {
+          "group_id": "BG_INITIAL_AF",
+          "note": "Isavuconazonium monotherapy preferred in this interaction-heavy profile.",
+          "ranked_option_ids_best_to_worst": [
+            24,
+            32,
+            40,
+            34,
+            33,
+            39,
+            45,
+            38,
+            44
+          ]
+        },
+        {
+          "group_id": "BG_CANDIDA",
+          "note": "Defer Candida therapy unless invasive disease evidence emerges.",
+          "ranked_option_ids_best_to_worst": [
+            25,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "group_id": "BG_AF_MON",
+          "note": "Triazole hepatic monitoring prioritized with chosen initial strategy.",
+          "ranked_option_ids_best_to_worst": [
+            29,
+            30
+          ]
+        },
+        {
+          "group_id": "BG_RITUX",
+          "note": "Deferring rituximab preferred during acute fungal management.",
+          "ranked_option_ids_best_to_worst": [
+            31,
+            41
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Implementation Considerations - Clinical Settings",
+            "supporting_quote_20w": "Probable IPA in immunocompromised hosts needs prompt treatment and close inpatient monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_SITE_CARE",
+          "best_alt_group_id": "BG_SITE_CARE",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "With hemoptysis, exertional hypoxemia, and rapid cavitary progression, same-day hospital escalation is appropriate.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Implementation Considerations - Clinical Settings",
+            "supporting_quote_20w": "Probable IPA in immunocompromised hosts needs prompt treatment and close inpatient monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_SITE_CARE",
+          "best_alt_group_id": "BG_SITE_CARE",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Direct monitored admission best supports immediate diagnostics, oxygen titration, and safer antifungal initiation.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Implementation Considerations - Clinical Settings",
+            "supporting_quote_20w": "Probable IPA in immunocompromised hosts needs prompt treatment and close inpatient monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Documented exertional desaturation supports active oxygen titration during acute workup.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Implementation Considerations - Clinical Settings",
+            "supporting_quote_20w": "Probable IPA in immunocompromised hosts needs prompt treatment and close inpatient monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Reasonable baseline inpatient monitoring, but not a key discriminator of outcome by itself.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_DIAG",
+            "section": "Implementation Considerations - Diagnostics",
+            "supporting_quote_20w": "BAL galactomannan, PCR, and culture improve diagnostic certainty for pulmonary aspergillosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_SAMPLING",
+          "best_alt_group_id": "BG_SAMPLING",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "BAL-directed sampling is high-yield for confirming mold disease and excluding competing infections.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_DIAG",
+            "section": "Implementation Considerations - Diagnostics",
+            "supporting_quote_20w": "BAL galactomannan, PCR, and culture improve diagnostic certainty for pulmonary aspergillosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Broad BAL panel appropriately evaluates fungal, bacterial, mycobacterial, and opportunistic etiologies in this host.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PROC",
+            "section": "Implementation Considerations - Procedures",
+            "supporting_quote_20w": "Procedures require bleeding-risk assessment in hemoptysis and anticoagulated patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_SAMPLING",
+          "best_alt_group_id": "BG_SAMPLING",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          6
+        ],
+        "rationale_short": "May increase diagnostic certainty, but bleeding risk is meaningful with current hemoptysis and anticoagulation context.",
+        "score_range": 2
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TB",
+            "section": "Differential Diagnosis",
+            "supporting_quote_20w": "Cavitary lung disease requires tuberculosis exclusion with isolation and mycobacterial testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_TB_WORKUP",
+          "best_alt_group_id": "BG_TB_WORKUP",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Three sputum AFB/culture samples with MTB NAAT are appropriate for cavitary TB exclusion.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_RES",
+            "section": "Resistance and Susceptibility",
+            "supporting_quote_20w": "Aspergillus susceptibility testing supports targeted therapy and de-escalation when triazole susceptible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_ASP_RES",
+          "best_alt_group_id": "BG_ASP_RES",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Isolate confirmation and triazole MIC data are important for regimen selection and later de-escalation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q2",
+            "section": "Question 2",
+            "supporting_quote_20w": "Blood culture sensitivity for invasive candidiasis is limited and delayed."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Reasonable to repeat cultures before new antimicrobials, though sensitivity for invasive candidiasis is limited.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_MON",
+            "section": "Toxicity Monitoring",
+            "supporting_quote_20w": "Serial liver and renal labs are recommended during systemic antifungal therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Daily CBC/CMP/electrolyte monitoring is appropriate with CKD, transaminitis, and expected high-risk therapies.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_SAFE",
+            "section": "Drug Safety",
+            "supporting_quote_20w": "Triazole selection should account for QT prolongation, hepatic injury, renal function, and drug interactions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Daily ECG and post-change QT checks are important with baseline QTc prolongation and QT-active drug exposure.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Implementation Considerations - Clinical Settings",
+            "supporting_quote_20w": "Probable IPA in immunocompromised hosts needs prompt treatment and close inpatient monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Empiric necrotizing bacterial coverage may be justified in select post-influenza cases, but evidence here is mixed.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PROC",
+            "section": "Implementation Considerations - Procedures",
+            "supporting_quote_20w": "Procedures require bleeding-risk assessment in hemoptysis and anticoagulated patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_ANTICOAG",
+          "best_alt_group_id": "BG_ANTICOAG",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Temporary apixaban hold is appropriate during active hemoptysis and pending invasive pulmonary diagnostics.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PROC",
+            "section": "Implementation Considerations - Procedures",
+            "supporting_quote_20w": "Procedures require bleeding-risk assessment in hemoptysis and anticoagulated patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_ANTICOAG",
+          "best_alt_group_id": "BG_ANTICOAG",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "UFH is reversible but still maintains anticoagulation during ongoing airway bleeding evaluation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_HOST",
+            "section": "Host Factors",
+            "supporting_quote_20w": "Reducing unnecessary immunosuppression can improve control of invasive fungal infection."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_STEROID",
+          "best_alt_group_id": "BG_STEROID",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Reducing steroid burden is appropriate if vasculitis control allows, to improve fungal host defense.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_HOST",
+            "section": "Host Factors",
+            "supporting_quote_20w": "Reducing unnecessary immunosuppression can improve control of invasive fungal infection."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_STEROID",
+          "best_alt_group_id": "BG_STEROID",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Maintaining full prednisone without clear necessity perpetuates immunosuppression during probable invasive mold infection.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_SAFE",
+            "section": "Drug Safety",
+            "supporting_quote_20w": "Triazole selection should account for QT prolongation, hepatic injury, renal function, and drug interactions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Holding amiodarone and using beta-blocker rate control reduces major interaction and torsades risk with triazole therapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TEAM",
+            "section": "Implementation Considerations - Team-Based Care",
+            "supporting_quote_20w": "Multidisciplinary ID, pulmonary, and pharmacy input improves antifungal safety and diagnostic planning."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_CONSULT",
+          "best_alt_group_id": "BG_CONSULT",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Early Infectious Diseases input is appropriate for regimen selection, sequencing, and duration planning.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TEAM",
+            "section": "Implementation Considerations - Team-Based Care",
+            "supporting_quote_20w": "Multidisciplinary ID, pulmonary, and pharmacy input improves antifungal safety and diagnostic planning."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_CONSULT",
+          "best_alt_group_id": "BG_CONSULT",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Urgent pulmonary consultation is appropriate for bronchoscopy planning and bleeding-risk assessment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_FUP",
+            "section": "Follow-up",
+            "supporting_quote_20w": "Serial imaging and clinical reassessment are needed to judge response in invasive pulmonary aspergillosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Interval CT and close reassessment are appropriate to confirm early response or progression.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_CARE",
+            "section": "Care Setting",
+            "supporting_quote_20w": "Outpatient monitoring alone is insufficient when oxygenation and hemoptysis are worsening."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Reasonable counseling element, but this patient still needs inpatient-level management rather than home-only tracking.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_EXPOSURE",
+            "section": "Exposure Reduction",
+            "supporting_quote_20w": "Reducing mold-rich environmental exposures is reasonable during active aspergillosis treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Temporary mold-exposure reduction is appropriate adjunct counseling during active suspected IPA.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Question 1",
+            "supporting_quote_20w": "Panel suggests mold-active triazole monotherapy over routine upfront combination for probable IPA."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_AF",
+          "best_alt_group_id": "BG_INITIAL_AF",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Isavuconazonium monotherapy is the best fit given probable IPA plus marked QT/drug-interaction concerns.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q2",
+            "section": "Question 2",
+            "supporting_quote_20w": "Candida in respiratory samples usually indicates colonization, not invasive candidiasis, without bloodstream or tissue evidence."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_CANDIDA",
+          "best_alt_group_id": "BG_CANDIDA",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Deferring Candida treatment is appropriate because current findings favor colonization rather than invasive candidiasis.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TEAM",
+            "section": "Implementation Considerations - Team-Based Care",
+            "supporting_quote_20w": "Multidisciplinary ID, pulmonary, and pharmacy input improves antifungal safety and diagnostic planning."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_CONSULT",
+          "best_alt_group_id": "BG_CONSULT",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Inpatient pharmacy consultation is highly valuable before triazole start due complex interaction and organ-function constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TB",
+            "section": "Differential Diagnosis",
+            "supporting_quote_20w": "Cavitary lung disease requires tuberculosis exclusion with isolation and mycobacterial testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_TB_WORKUP",
+          "best_alt_group_id": "BG_TB_WORKUP",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Airborne isolation is appropriate while TB is being actively excluded in a cavitary pulmonary presentation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_DIAG",
+            "section": "Diagnostics",
+            "supporting_quote_20w": "Serum Aspergillus PCR may be adjunctive but does not replace core microbiology."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_ASP_RES",
+          "best_alt_group_id": "BG_ASP_RES",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Adjunct serum PCR can be considered, but incremental value over current positive fungal markers is uncertain.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_MON",
+            "section": "Toxicity Monitoring",
+            "supporting_quote_20w": "Serial liver and renal labs are recommended during systemic antifungal therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_AF_MON",
+          "best_alt_group_id": "BG_AF_MON",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Baseline and serial hepatic monitoring is appropriate during mold-active triazole treatment.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_MON",
+            "section": "Toxicity Monitoring",
+            "supporting_quote_20w": "Renal and electrolyte monitoring is required with liposomal amphotericin B."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_AF_MON",
+          "best_alt_group_id": "BG_AF_MON",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Appropriate only if amphotericin is selected; not mandatory under initial triazole-first strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_HOST",
+            "section": "Host Factors",
+            "supporting_quote_20w": "Reducing unnecessary immunosuppression can improve control of invasive fungal infection."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_RITUX",
+          "best_alt_group_id": "BG_RITUX",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Deferring next rituximab dose is appropriate until infection direction and stability are clearer.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Question 1",
+            "supporting_quote_20w": "Panel suggests mold-active triazole monotherapy over routine upfront combination for probable IPA."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_AF",
+          "best_alt_group_id": "BG_INITIAL_AF",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Conceptually aligned with guidance, but lacks explicit agent choice tailored to this interaction-heavy case.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Question 1",
+            "supporting_quote_20w": "Routine upfront triazole-echinocandin combination has limited certainty for survival benefit and higher toxicity burden."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_AF",
+          "best_alt_group_id": "BG_INITIAL_AF",
+          "best_alt_rank": 5,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Upfront combination may be considered selectively, but added toxicity and interaction burden are substantial here.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Question 1",
+            "supporting_quote_20w": "Routine upfront triazole-echinocandin combination has limited certainty for survival benefit and higher toxicity burden."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_AF",
+          "best_alt_group_id": "BG_INITIAL_AF",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "Possible option in high-risk disease, but combination-first approach has uncertain incremental benefit and added complexity.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q2",
+            "section": "Question 2",
+            "supporting_quote_20w": "Candida in respiratory samples usually indicates colonization, not invasive candidiasis, without bloodstream or tissue evidence."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_CANDIDA",
+          "best_alt_group_id": "BG_CANDIDA",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Empiric echinocandin for respiratory Candida without invasive evidence risks unnecessary toxicity and treatment distraction.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q2",
+            "section": "Question 2",
+            "supporting_quote_20w": "Candida in respiratory samples usually indicates colonization, not invasive candidiasis, without bloodstream or tissue evidence."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_CANDIDA",
+          "best_alt_group_id": "BG_CANDIDA",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "High-dose fluconazole is not justified for likely respiratory colonization and is weak for Candida glabrata coverage.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q2",
+            "section": "Question 2",
+            "supporting_quote_20w": "Candida in respiratory samples usually indicates colonization, not invasive candidiasis, without bloodstream or tissue evidence."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_CANDIDA",
+          "best_alt_group_id": "BG_CANDIDA",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Dose-reduced fluconazole still treats likely colonization and remains suboptimal for probable Candida glabrata.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_SAFE",
+            "section": "Drug Safety",
+            "supporting_quote_20w": "Triazole selection should account for QT prolongation, hepatic injury, renal function, and drug interactions."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_AF",
+          "best_alt_group_id": "BG_INITIAL_AF",
+          "best_alt_rank": 8,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Voriconazole with baseline QTc prolongation and amiodarone carries high arrhythmic interaction risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_SAFE",
+            "section": "Drug Safety",
+            "supporting_quote_20w": "Triazole selection should account for QT prolongation, hepatic injury, renal function, and drug interactions."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_AF",
+          "best_alt_group_id": "BG_INITIAL_AF",
+          "best_alt_rank": 6,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Posaconazole can still worsen interaction burden and is less favored than isavuconazole in this QT-sensitive context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_SAFE",
+            "section": "Drug Safety",
+            "supporting_quote_20w": "Amphotericin B avoids QT interactions but nephrotoxicity risk is substantial with baseline CKD."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_AF",
+          "best_alt_group_id": "BG_INITIAL_AF",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          4,
+          5
+        ],
+        "rationale_short": "Reasonable fallback when azoles are unsafe, but CKD stage 4 makes nephrotoxicity a major concern.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_HOST",
+            "section": "Host Factors",
+            "supporting_quote_20w": "Reducing unnecessary immunosuppression can improve control of invasive fungal infection."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_RITUX",
+          "best_alt_group_id": "BG_RITUX",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Continuing rituximab on schedule during uncontrolled pulmonary fungal disease increases host-defense suppression.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PROC",
+            "section": "Implementation Considerations - Procedures",
+            "supporting_quote_20w": "Procedures require bleeding-risk assessment in hemoptysis and anticoagulated patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Bronchial artery embolization is typically reserved for larger or unstable hemoptysis; current bleeding volume appears limited.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PROC",
+            "section": "Implementation Considerations - Procedures",
+            "supporting_quote_20w": "Procedures require bleeding-risk assessment in hemoptysis and anticoagulated patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_SAMPLING",
+          "best_alt_group_id": "BG_SAMPLING",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          4
+        ],
+        "rationale_short": "Transbronchial biopsy may help diagnosis but increases bleeding risk versus BAL-only approach in this patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_SAFE",
+            "section": "Drug Safety",
+            "supporting_quote_20w": "Triazole selection should account for QT prolongation, hepatic injury, renal function, and drug interactions."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_AF",
+          "best_alt_group_id": "BG_INITIAL_AF",
+          "best_alt_rank": 9,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "High-dose oral voriconazole has major interaction and QT-risk concerns in this amiodarone-treated patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_SAFE",
+            "section": "Drug Safety",
+            "supporting_quote_20w": "Triazole selection should account for QT prolongation, hepatic injury, renal function, and drug interactions."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INITIAL_AF",
+          "best_alt_group_id": "BG_INITIAL_AF",
+          "best_alt_rank": 7,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "IV posaconazole is less preferred than isavuconazole here due interaction burden and uncertain benefit.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

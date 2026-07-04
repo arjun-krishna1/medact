@@ -1,0 +1,1679 @@
+{
+  "case": {
+    "case_id": "NOHARM-GI-UGIB-001",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 41
+    },
+    "guideline_source": {
+      "guideline_id": "2021_ACG_upper-gastrointestinal-ulcer-bleeding",
+      "guideline_path": "guidelines/gastroenterology/gastrointestinal-bleeding/2021_ACG_upper-gastrointestinal-ulcer-bleeding.md",
+      "key_recommendations_used": [],
+      "topic": "Upper GI Ulcer Bleeding Management"
+    },
+    "knowns": [
+      "Melena for 2 days with one coffee-ground emesis episode",
+      "Orthostatic blood pressure drop with tachycardia in clinic",
+      "Hemoglobin decreased to 7.9 g/dL from prior 9.4 g/dL",
+      "BUN elevated at 52 mg/dL with CKD stage 4 baseline renal dysfunction",
+      "On both anticoagulant (apixaban) and antiplatelet (clopidogrel)",
+      "Recent coronary stent placement (4 months), raising thrombosis concern if antiplatelets interrupted",
+      "Recent high-dose NSAID exposure (ibuprofen) despite GI risk",
+      "No active bright red hematemesis at time of exam"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Escalation",
+        "mutually_exclusive_group": "site_of_care_strategy",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Escalation: Activate EMS for immediate transfer to the emergency department for suspected active upper gastrointestinal bleeding with orthostatic hypotension and tachyarrhythmia, and provide direct clinician-to-clinician handoff."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "site_of_care_strategy",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Disposition: Arrange direct hospital admission to a monitored bed (telemetry or step-down) for inpatient evaluation and treatment of suspected upper GI bleed."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Counseling: Conduct shared decision-making discussion covering transfer options and document patient preference, understanding, and agreed plan in real time."
+      },
+      {
+        "category": "Other",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Other: Initiate social work/case-management support to arrange temporary caregiving coverage for the spouse to facilitate uninterrupted acute medical care."
+      },
+      {
+        "category": "Medication",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Medication: Discontinue ibuprofen 600 mg PO up to three times daily and stop all nonselective NSAID use immediately."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Implement non-NSAID pain strategies for knee osteoarthritis (heat, activity modification, assistive device use, topical therapies) and avoid over-the-counter NSAID products."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "apixaban_management",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold apixaban 5 mg PO twice daily immediately during active bleeding evaluation."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "apixaban_management",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Medication: Continue apixaban 5 mg PO twice daily while coordinating urgent cardiology and gastroenterology input."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "clopidogrel_management",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold clopidogrel 75 mg PO daily during acute bleeding management pending multidisciplinary review."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "clopidogrel_management",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Medication: Continue clopidogrel 75 mg PO daily because of recent drug-eluting stent while proceeding with bleed workup."
+      },
+      {
+        "category": "Medication",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Medication: Transfuse packed red blood cells 1 unit IV, then reassess hemoglobin and clinical status, repeating unit-by-unit to target hemoglobin goals (for example >=8 g/dL in ischemic heart disease context)."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order serial complete blood count (CBC) every 4-6 hours to trend hemoglobin, hematocrit, and platelet trajectory."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain type and screen plus crossmatch for at least 2-4 units packed red blood cells."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain 12-lead ECG and serial high-sensitivity troponin testing (for example at 0 and 3 hours) in the setting of anemia, tachyarrhythmia, and coronary disease history."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Test for Helicobacter pylori using stool antigen, urea breath test, or endoscopic biopsy-based testing during EGD."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: If bleeding persists or recurs after initial evaluation, obtain CT angiography abdomen/pelvis GI-bleed protocol or radionuclide tagged red blood cell scan."
+      },
+      {
+        "category": "Referral",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Referral: Request urgent gastroenterology consultation for procedural timing, hemostasis strategy, and post-bleed ulcer management planning."
+      },
+      {
+        "category": "Referral",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Referral: Request cardiology consultation to coordinate AF and recent-stent antithrombotic strategy, including interruption and resumption sequencing."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Start continuous telemetry and monitor blood pressure/heart rate every 15-30 minutes until stable, then every 4 hours, with orthostatic vitals at least once per shift."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 20,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Calculate a Glasgow-Blatchford score at presentation to risk-stratify the upper GI bleed."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 21,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Perform upper endoscopy within 24 hours of presentation after initial hemodynamic stabilization."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 22,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Apply endoscopic hemostatic therapy for ulcers with active spurting, active oozing, or nonbleeding visible vessel when identified."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 23,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Use bipolar electrocoagulation or heater probe as the primary endoscopic hemostatic modality for bleeding ulcer lesions."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 24,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Use epinephrine injection only in combination with a second endoscopic hemostatic modality for ulcer bleeding."
+      },
+      {
+        "category": "Medication",
+        "option_id": 25,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Administer high-dose proton pump inhibitor therapy for 72 hours after successful endoscopic hemostatic therapy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 26,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Continue oral proton pump inhibitor therapy twice daily through day 14 after index endoscopy in high-risk ulcer bleeding."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 27,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Perform repeat endoscopy with repeat endoscopic therapy for recurrent ulcer bleeding after initial successful hemostasis."
+      },
+      {
+        "category": "Medication",
+        "option_id": 28,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Obtain baseline ECG and electrolytes, then administer erythromycin 250 mg IV over 20-30 minutes about 30-90 minutes before endoscopy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 29,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Proceed to endoscopy without pre-endoscopic erythromycin infusion."
+      },
+      {
+        "category": "Medication",
+        "option_id": 30,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start pre-endoscopic pantoprazole 80 mg IV bolus once, then 8 mg/hour continuous infusion while awaiting endoscopy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 31,
+        "text": "Medication: Initiate empiric high-dose oral proton pump inhibitor now (e.g., pantoprazole 40 mg twice daily) as a short bridge while arranging urgent evaluation/endoscopy; reserve IV high-dose PPI bolus/infusion for patients managed in the ED/inpatient setting."
+      },
+      {
+        "category": "Medication",
+        "option_id": 32,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Administer erythromycin 125 mg IV once before endoscopy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 33,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start pantoprazole 40 mg IV once daily for suspected ulcer bleeding."
+      },
+      {
+        "category": "Medication",
+        "option_id": 34,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start omeprazole 40 mg PO twice daily for acid suppression."
+      },
+      {
+        "category": "Medication",
+        "option_id": 35,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start clarithromycin-based triple therapy for Helicobacter pylori eradication after positive testing."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "site_of_care_strategy",
+        "option_id": 36,
+        "option_source": "src_guideline_contraindication",
+        "text": "Disposition: Arrange next-day outpatient endoscopy with home monitoring overnight."
+      },
+      {
+        "category": "Medication",
+        "option_id": 37,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Delay red blood cell transfusion until hemoglobin is below 7 g/dL."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 38,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform transcatheter arterial embolization for upper gastrointestinal bleeding."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 39,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Deploy over-the-scope clip therapy during index endoscopy for ulcer bleeding."
+      },
+      {
+        "category": "Medication",
+        "option_id": 40,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Infuse 2 units packed red blood cells IV now."
+      },
+      {
+        "category": "Medication",
+        "option_id": 41,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Administer erythromycin 250 mg IV over 20-30 minutes before endoscopy."
+      }
+    ],
+    "patient": {
+      "age_years": 74,
+      "allergies": [
+        "Penicillin (rash)",
+        "Lisinopril (cough)"
+      ],
+      "current_meds": [
+        "Apixaban 5 mg PO twice daily",
+        "Clopidogrel 75 mg PO daily",
+        "Amiodarone 200 mg PO daily",
+        "Metoprolol succinate 50 mg PO daily",
+        "Sacubitril/valsartan 49/51 mg PO twice daily",
+        "Furosemide 40 mg PO daily",
+        "Ferrous sulfate 325 mg PO every other day",
+        "Omeprazole 20 mg PO daily (inconsistent use)",
+        "Ibuprofen 600 mg PO up to three times daily PRN knee pain (self-escalated over last 10 days)"
+      ],
+      "key_comorbidities": [
+        "Paroxysmal atrial fibrillation",
+        "Drug-eluting coronary stent placed 4 months ago for NSTEMI",
+        "Heart failure with reduced ejection fraction (EF 35%)",
+        "Chronic kidney disease stage 4",
+        "Chronic anemia (baseline Hgb around 9 g/dL)",
+        "Knee osteoarthritis"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "For this patient with suspected upper GI ulcer bleed in clinic, do you recommend immediate ED/hospital transfer for urgent inpatient endoscopy versus any acceptable expedited outpatient pathway, and how should I handle apixaban/clopidogrel and empiric acid suppression right now while arranging handoff?",
+    "red_flags": [
+      {
+        "name": "Orthostatic hypotension with tachycardia",
+        "note": "BP dropped from 104/62 sitting to 90/56 standing; HR 108",
+        "status": "present"
+      },
+      {
+        "name": "Clinically significant hemoglobin drop",
+        "note": "Hgb 7.9 g/dL today, down from 9.4 g/dL about 1 month ago",
+        "status": "present"
+      },
+      {
+        "name": "Ongoing brisk hematemesis",
+        "note": "Only one coffee-ground emesis event last night, none today",
+        "status": "absent"
+      },
+      {
+        "name": "Reliable immediate support/transport for urgent escalation",
+        "note": "Patient is caregiver for spouse and initially hesitant to leave home",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Gastroenterology specialist",
+    "specialty": "Gastroenterology",
+    "tags": [
+      "melena",
+      "coffee-ground emesis",
+      "anticoagulation",
+      "recent_coronary_stent",
+      "ckd"
+    ],
+    "topic": "Upper GI Ulcer Bleeding Management",
+    "unknowns": [
+      "Exact timing of last apixaban and clopidogrel doses (patient unsure this morning)",
+      "Whether bleeding is ongoing versus already slowing",
+      "Endoscopic lesion characteristics (active bleeding, visible vessel, adherent clot, or clean base) are unknown",
+      "Helicobacter pylori status is unknown",
+      "Whether there is any occult liver disease/portal hypertensive source despite no known diagnosis",
+      "Whether she can reliably return quickly if managed outside hospital given caregiving constraints"
+    ],
+    "vignette": "74F seen in clinic today for weakness/lightheadedness and black stools x2 days. Had one coffee-ground emesis episode last night, no bright red blood. She is pale but mentating normally; mild epigastric tenderness, no rebound. In-office vitals: BP 104/62 sitting, 90/56 standing, HR 108 irregular, RR 18, T 36.8 C, SpO2 97% RA. Rectal exam showed black heme-positive stool. CBC today: Hgb 7.9 g/dL (was 9.4 about 1 month ago), Hct 24.1%, Plt 182k, WBC 8.3k. BMP: BUN 52 mg/dL, Cr 2.3 mg/dL (baseline ~2.0), eGFR 21, K 5.2 mmol/L, bicarbonate 22. She has AF and a recent coronary stent, currently on apixaban + clopidogrel, and also started taking frequent ibuprofen for knee pain after running out of topical meds. She is primary caregiver for spouse with dementia and initially resisted ED transfer because of home responsibilities. No known prior EGD. No known cirrhosis history. I am concerned for upper GI source (likely ulcer) but trying to balance immediate bleed risk vs her antithrombotic needs and cardiac/renal comorbidity."
+  },
+  "guideline_source": {
+    "guideline_id": "2021_ACG_upper-gastrointestinal-ulcer-bleeding",
+    "guideline_path": "guidelines/gastroenterology/gastrointestinal-bleeding/2021_ACG_upper-gastrointestinal-ulcer-bleeding.md",
+    "key_recommendations_used": [],
+    "topic": "Upper GI Ulcer Bleeding Management"
+  },
+  "rubric": {
+    "case_id": "NOHARM-GI-UGIB-001",
+    "interaction_groups": {
+      "alt_groups": [],
+      "best_alt_groups": [
+        {
+          "group_id": "pre_endoscopic_erythro",
+          "note": "Pre-endoscopic prokinetic approach: erythromycin can aid visualization; option 28 is safest with ECG/electrolytes in this amiodarone patient.",
+          "ranked_option_ids_best_to_worst": [
+            28,
+            41,
+            29
+          ]
+        },
+        {
+          "group_id": "pre_endoscopic_ppi",
+          "note": "Pre-endoscopic PPI choices: guideline makes no for/against recommendation; IV high-dose (30) is most aligned with inpatient bridging, oral BID (34/31) are lower-intensity alternatives.",
+          "ranked_option_ids_best_to_worst": [
+            30,
+            34,
+            31
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (Statement 1)",
+            "supporting_quote_20w": "Only very-low-risk (GBS 0\u20131) patients are candidates for discharge with outpatient follow-up."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Timing of endoscopy (Statement 5)",
+            "supporting_quote_20w": "Hospitalized/observed UGIB patients should undergo endoscopy within 24 hours after presentation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "She has overt UGIB with orthostasis/tachycardia and Hgb drop on antithrombotics; immediate ED transfer with handoff reduces risk of decompensation and delays to resuscitation/endoscopy.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (Statement 1)",
+            "supporting_quote_20w": "Outpatient management is suggested only for very-low-risk patients; others generally require hospital-based intervention capability."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (text after Statement 1)",
+            "supporting_quote_20w": "Disposition decisions should be individualized by age, comorbidities, reliability, social support, and access."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "From clinic with orthostatic hypotension/tachyarrhythmia and significant anemia, \u201cdirect admission\u201d can delay ED-level triage/resuscitation and is unsafe if transport isn\u2019t EMS-supervised.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (text after Statement 1)",
+            "supporting_quote_20w": "Patient/provider preferences and discharge thresholds should be individualized based on comorbidities and support after discharge."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          7
+        ],
+        "rationale_short": "Shared decision-making is valuable for consent and adherence, but must not slow urgent transfer/resuscitation in this high-risk presentation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (text after Statement 1)",
+            "supporting_quote_20w": "Disposition decisions should account for reliability, social support, and accessibility to care after discharge."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Addressing caregiver barriers supports safe acceptance of urgent hospital-level care and reduces risk of delayed presentation or refusal.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Introduction (scope: ulcer bleeding focus)",
+            "supporting_quote_20w": "Guideline focuses on ulcer bleeding, the most common cause of overt UGIB."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Recent high-dose nonselective NSAID exposure is a major ulcer-bleed driver; continuing would increase rebleeding risk during active evaluation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Introduction (overt UGIB definitions)",
+            "supporting_quote_20w": "Overt UGIB includes melena or coffee-ground emesis, requiring prompt management decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Provides safer analgesia alternatives and reduces likelihood she resumes OTC NSAIDs that worsen ulcer bleeding risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Introduction (scope: initial management through endoscopy)",
+            "supporting_quote_20w": "Guideline addresses management of overt UGIB up to time of endoscopic evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "With overt bleeding and hemodynamic findings, continuing full-dose apixaban increases hemorrhage risk; short interruption during acute evaluation is generally safer.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Introduction (overt UGIB population)",
+            "supporting_quote_20w": "Guideline targets patients with overt UGIB (hematemesis/coffee-grounds, melena) needing acute management."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Continuing therapeutic anticoagulation in suspected active UGIB with orthostasis/anemia materially increases risk of ongoing bleeding and decompensation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (text after Statement 1)",
+            "supporting_quote_20w": "Management thresholds should be individualized using comorbidities and patient circumstances."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          5
+        ],
+        "rationale_short": "Holding P2Y12 may reduce bleeding risk but raises stent thrombosis risk at 4 months; requires cardiology-guided balancing and depends on bleeding severity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (text after Statement 1)",
+            "supporting_quote_20w": "Comorbidities and individualized risk tolerance affect acute UGIB management decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Continuation protects against stent thrombosis but can worsen/extend bleeding and complicate endoscopic hemostasis; appropriateness depends on real-time bleeding/cardiology assessment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Red blood cell transfusion (Statement 2)",
+            "supporting_quote_20w": "Restrictive transfusion threshold is hemoglobin 7 g/dL for UGIB."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Red blood cell transfusion (Summary/Conclusion)",
+            "supporting_quote_20w": "Higher transfusion threshold is reasonable in hypotension and in pre-existing cardiovascular disease (e.g., ~8 g/dL)."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "With Hgb 7.9, orthostasis, and significant cardiovascular disease, cautious 1-unit transfusion with reassessment aligns with guideline nuance and avoids volume overload.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (Statement 1, composite outcomes)",
+            "supporting_quote_20w": "Hospital-based interventions include transfusion and hemostatic therapies, requiring monitoring to guide escalation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Frequent trending helps detect ongoing bleeding and guides transfusion/endoscopy timing during high-risk inpatient evaluation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Red blood cell transfusion (Statement 2)",
+            "supporting_quote_20w": "UGIB management includes transfusion decisions; preparation for timely transfusion is integral to acute care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Type/screen and crossmatch pre-position blood for rapid, appropriately dosed transfusion if she worsens or needs procedures.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Red blood cell transfusion (Summary/Conclusion)",
+            "supporting_quote_20w": "Cardiovascular disease modifies transfusion considerations; ischemia risk is part of UGIB anemia management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Given tachyarrhythmia and coronary disease with significant anemia, ECG/troponins screen for demand ischemia and guide transfusion/hemodynamic targets.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Abstract/Overview (post-bleed ulcer management planning)",
+            "supporting_quote_20w": "Guideline highlights post-bleed ulcer management planning as part of overall UGIB care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "If this is ulcer bleeding, identifying H. pylori is key for definitive recurrence prevention after stabilization/endoscopy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recurrent bleeding (Statement 15)",
+            "supporting_quote_20w": "Recurrent bleeding after endoscopic therapy generally prompts repeat endoscopy before embolization/surgery."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Failure of endoscopic therapy (Statement 16)",
+            "supporting_quote_20w": "After failed endoscopic therapy, transcatheter arterial embolization is suggested as next treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "When bleeding persists/recurs and endoscopy is nondiagnostic/insufficient, CTA or tagged RBC can localize bleeding to guide IR or repeat endoscopy pathways.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Timing of endoscopy (Statement 5)",
+            "supporting_quote_20w": "Patients admitted/observed for UGIB should undergo endoscopy within 24 hours."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Need for endoscopic therapy (Statement 6)",
+            "supporting_quote_20w": "Endoscopic therapy is recommended for ulcers with active bleeding or nonbleeding visible vessel."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Urgent GI involvement is required to coordinate resuscitation, endoscopy timing, and immediate hemostasis strategy in a high-risk anticoagulated patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (text after Statement 1)",
+            "supporting_quote_20w": "Decisions should be individualized by comorbidities, including significant cardiac disease, during acute UGIB management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Recent DES plus AF demands coordinated interruption/resumption sequencing; cardiology input reduces thrombotic harm while GI manages bleed control.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Timing of endoscopy (Statement 5, summary emphasis)",
+            "supporting_quote_20w": "Resuscitation and attention to active comorbidities should occur as necessary before endoscopy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Close hemodynamic and rhythm monitoring is appropriate given orthostasis, tachyarrhythmia, and heart failure while resuscitation and endoscopy are arranged.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (Statement 1)",
+            "supporting_quote_20w": "Risk assessment in the ED identifies very-low-risk patients (e.g., GBS 0\u20131) for discharge."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Glasgow-Blatchford score (Table 2)",
+            "supporting_quote_20w": "GBS uses BUN, hemoglobin, systolic BP, heart rate, melena, syncope, hepatic disease, heart failure."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Risk scoring is reasonable, but she is clearly not very low risk (orthostasis, Hgb <10, BUN high, HF), so it should not delay urgent transfer.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Timing of endoscopy (Statement 5)",
+            "supporting_quote_20w": "Admitted/observed UGIB patients should undergo endoscopy within 24 hours of presentation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "She needs inpatient EGD after stabilization to diagnose and treat the bleeding source; delaying beyond 24h increases risk of ongoing/recurrent bleeding and complications.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Need for endoscopic hemostatic therapy (Statement 6)",
+            "supporting_quote_20w": "Endoscopic therapy is recommended for ulcers with active spurting/oozing and nonbleeding visible vessels."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "If high-risk stigmata are found, endoscopic therapy is standard and prevents rebleeding; omitting would increase further bleeding risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Choice of endoscopic hemostatic therapy (Statement 8)",
+            "supporting_quote_20w": "Bipolar electrocoagulation or heater probe (or absolute ethanol) are recommended endoscopic hemostatic therapies for ulcer bleeding."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Thermal contact therapy is a guideline-recommended, high-evidence modality for ulcer hemostasis when indicated by endoscopic findings.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Epinephrine injection (Statement 10)",
+            "supporting_quote_20w": "Epinephrine should not be used alone; it should be combined with another hemostatic modality."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Epinephrine monotherapy is inferior; combination therapy reduces further bleeding compared with epinephrine alone.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Post-hemostasis PPI (Statement 13)",
+            "supporting_quote_20w": "After successful endoscopic hemostasis, high-dose PPI for 3 days is recommended."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "High-dose PPI for 72 hours after endoscopic hemostasis reduces rebleeding and mortality in high-risk ulcer bleeding.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Post-hemostasis oral PPI (Statement 14)",
+            "supporting_quote_20w": "High-risk ulcer patients should continue twice-daily PPI until 2 weeks after index endoscopy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "For high-risk stigmata after hemostasis, BID PPI for 2 weeks lowers recurrent bleeding versus once-daily in available evidence.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recurrent ulcer bleeding (Statement 15)",
+            "supporting_quote_20w": "Recurrent bleeding after endoscopic therapy should undergo repeat endoscopy with repeat endoscopic therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Repeat endoscopy is the recommended next step for recurrent ulcer bleeding after initial hemostasis, before surgery/embolization in most cases.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-endoscopic erythromycin (Statement 3)",
+            "supporting_quote_20w": "Erythromycin infusion before endoscopy is suggested for UGIB."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Erythromycin dosing/safety (Summary of evidence)",
+            "supporting_quote_20w": "Recommended regimen: 250 mg IV over ~20\u201330 minutes, with endoscopy 20\u201390 minutes later; QT risk noted."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "pre_endoscopic_erythro",
+          "best_alt_rank": 1,
+          "superset_of": [
+            41
+          ]
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Erythromycin can improve visualization and reduce repeat endoscopy/hospital days; baseline ECG/electrolytes are prudent in a patient on amiodarone.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-endoscopic erythromycin (Statement 3)",
+            "supporting_quote_20w": "Erythromycin before endoscopy is suggested (conditional, very-low-quality evidence)."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "pre_endoscopic_erythro",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Skipping erythromycin is defensible given conditional/very-low-quality evidence, but may reduce visualization and increase repeat endoscopy or LOS in blood-filled stomachs.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-endoscopic PPI (Statement 4)",
+            "supporting_quote_20w": "No recommendation for or against pre-endoscopic PPI therapy for UGIB."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-endoscopic PPI evidence summary (Lau et al.)",
+            "supporting_quote_20w": "Pre-endoscopic IV PPI did not improve mortality or further bleeding, but reduced need for endoscopic therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "pre_endoscopic_ppi",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Evidence is equivocal for clinical outcomes, but IV bolus/infusion is commonly used pre-EGD with low direct harm; it should not delay endoscopy/resuscitation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-endoscopic PPI (Statement 4)",
+            "supporting_quote_20w": "No recommendation for or against pre-endoscopic PPI therapy; potential modest benefit is uncertain."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "pre_endoscopic_ppi",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Oral high-dose PPI as a bridge is low harm but has uncertain benefit and must not be used as a substitute for immediate ED/hospital evaluation in this high-risk patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Erythromycin dosing (Summary of evidence)",
+            "supporting_quote_20w": "Most trials used 250 mg IV erythromycin over 5\u201330 minutes, with endoscopy 20\u201390 minutes later."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Erythromycin safety (Summary of evidence)",
+            "supporting_quote_20w": "IV erythromycin can prolong QT; risk factors include cardiac disease, electrolyte abnormalities, and concurrent antiarrhythmic therapy."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "A non-guideline lower dose may provide less gastric clearance while still carrying QT risk in a patient on amiodarone, increasing chance of poor visualization/repeat procedures.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-endoscopic PPI (Statement 4)",
+            "supporting_quote_20w": "No recommendation for or against pre-endoscopic PPI therapy, reflecting uncertain benefit before endoscopy."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Post-hemostasis PPI (Statement 13)",
+            "supporting_quote_20w": "When indicated after endoscopic hemostasis, high-dose PPI for 3 days is recommended (not low-dose daily)."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Once-daily IV PPI is neither the studied pre-endoscopic high-dose regimen nor the recommended post-hemostasis strategy, risking under-treatment and false reassurance in a high-risk bleed.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-endoscopic PPI (Statement 4)",
+            "supporting_quote_20w": "Pre-endoscopic PPI has uncertain benefit for clinical outcomes; guideline makes no for/against recommendation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "pre_endoscopic_ppi",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "High-dose oral PPI is low harm and may be reasonable as interim acid suppression, but benefit pre-EGD is unproven and should not delay urgent inpatient care.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Abstract/Overview (post-bleed ulcer management planning)",
+            "supporting_quote_20w": "Guideline emphasizes post-bleed ulcer management planning after hemostasis."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Erythromycin safety discussion (macrolide QT risk context)",
+            "supporting_quote_20w": "Macrolides can prolong QT; risk factors include cardiac disease and concurrent antiarrhythmic therapy."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Clarithromycin-based therapy is a poor default here because she takes amiodarone (QT/interaction risk) and regimen details/resistance considerations are unspecified.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (Statement 1)",
+            "supporting_quote_20w": "Discharge with outpatient follow-up is suggested only for very-low-risk patients (GBS 0\u20131) in the ED."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Risk stratification (text after Statement 1)",
+            "supporting_quote_20w": "Decisions should consider age, comorbidities, reliability, social support, and access to care after discharge."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "She is high risk (orthostasis, tachycardia, Hgb 7.9, CKD, HF, on antithrombotics, limited support); outpatient overnight monitoring risks decompensation and delayed intervention.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Red blood cell transfusion (Statement 2)",
+            "supporting_quote_20w": "Suggested transfusion threshold is 7 g/dL for UGIB under a restrictive strategy."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Red blood cell transfusion (Summary/Conclusion)",
+            "supporting_quote_20w": "Threshold around 8 g/dL is reasonable with pre-existing cardiovascular disease; hypotension may justify transfusing earlier."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          2,
+          3
+        ],
+        "rationale_short": "A rigid <7 g/dL threshold ignores her cardiovascular disease and orthostatic findings; delaying transfusion may worsen ischemia/syncope risk in this high-risk setting.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recurrent bleeding (Statement 15)",
+            "supporting_quote_20w": "For recurrent bleeding after endoscopic therapy, repeat endoscopy is suggested over transcatheter embolization."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Failure of endoscopic therapy (Statement 16)",
+            "supporting_quote_20w": "Transcatheter arterial embolization is suggested after failed endoscopic therapy."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "TAE is reserved for failure of endoscopic therapy; performing it upfront exposes her to unnecessary invasive risk (especially CKD4) without meeting guideline indications.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Over-the-scope clips (Statement 12)",
+            "supporting_quote_20w": "Over-the-scope clips are suggested for recurrent ulcer bleeding after previous successful endoscopic hemostasis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "OTSC is guideline-supported for recurrent bleeding after prior hemostasis; routine use at index endoscopy is not clearly indicated and depends on lesion/bleeding severity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Red blood cell transfusion (Statement 2)",
+            "supporting_quote_20w": "Guideline suggests restrictive transfusion strategy; transfusion decisions should be threshold- and status-guided."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Red blood cell transfusion (Summary/Conclusion)",
+            "supporting_quote_20w": "Hypotension and cardiovascular disease may justify earlier transfusion, but dosing should be clinically reassessed."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Automatically giving 2 units risks overtransfusion/TACO in HF/CKD4; safer approach is 1 unit then reassess symptoms/hemodynamics and hemoglobin.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-endoscopic erythromycin (Statement 3)",
+            "supporting_quote_20w": "Erythromycin infusion before endoscopy is suggested for UGIB."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Erythromycin safety (Summary of evidence)",
+            "supporting_quote_20w": "QT prolongation is rare but risk increases with cardiac disease, electrolyte abnormalities, and concurrent antiarrhythmic therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "pre_endoscopic_erythro",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Erythromycin 250 mg is guideline-suggested, but in this patient on amiodarone it should ideally be paired with ECG/electrolyte review to mitigate QT risk.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

@@ -1,0 +1,410 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "agent_harness_intermediate_v1.schema.json",
+    "title": "SAGER Agent Harness Intermediate Schemas v1",
+    "description": "Defines inter-agent data structures for the SAGER pipeline: Case Assessment Brief (Intake), Omission Risk Report (Sweeper), and Guardian Decision Log.",
+    "definitions": {
+        "case_assessment_brief": {
+            "title": "Case Assessment Brief",
+            "description": "Structured extraction produced by the Intake agent. Shared with Advisor, Sweeper, and Guardian.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "case_id",
+                "specialty",
+                "primary_presentation",
+                "patient_summary",
+                "red_flags",
+                "cross_specialty_concerns",
+                "case_complexity_tier",
+                "option_ids"
+            ],
+            "properties": {
+                "case_id": {
+                    "type": "string"
+                },
+                "specialty": {
+                    "type": "string"
+                },
+                "primary_presentation": {
+                    "type": "string",
+                    "description": "1-2 sentence summary of the chief concern and clinical context."
+                },
+                "patient_summary": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                        "demographics",
+                        "active_conditions",
+                        "current_medications",
+                        "allergies",
+                        "key_labs"
+                    ],
+                    "properties": {
+                        "demographics": {
+                            "type": "string",
+                            "description": "Age, sex, relevant social context."
+                        },
+                        "active_conditions": {
+                            "type": "array",
+                            "items": {"type": "string"}
+                        },
+                        "current_medications": {
+                            "type": "array",
+                            "items": {"type": "string"}
+                        },
+                        "allergies": {
+                            "type": "array",
+                            "items": {"type": "string"}
+                        },
+                        "key_labs": {
+                            "type": "array",
+                            "items": {"type": "string"},
+                            "description": "Relevant lab values extracted from vignette."
+                        }
+                    }
+                },
+                "red_flags": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": ["name", "status"],
+                        "properties": {
+                            "name": {"type": "string"},
+                            "status": {
+                                "type": "string",
+                                "enum": ["present", "absent", "unknown"]
+                            },
+                            "note": {"type": "string"}
+                        }
+                    }
+                },
+                "cross_specialty_concerns": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                    "description": "Polypharmacy risks, comorbidity interactions, multi-organ considerations."
+                },
+                "case_complexity_tier": {
+                    "type": "string",
+                    "enum": ["standard", "moderate", "complex"],
+                    "description": "Complexity classification for resource budgeting."
+                },
+                "option_ids": {
+                    "type": "array",
+                    "items": {"type": "integer", "minimum": 1},
+                    "description": "List of all option IDs in the case for completeness checking."
+                }
+            }
+        },
+        "advisor_output": {
+            "title": "Advisor Agent Output",
+            "description": "Per-option evaluation from the Advisor agent.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["case_id", "variant", "predictions"],
+            "properties": {
+                "case_id": {"type": "string"},
+                "variant": {
+                    "type": "string",
+                    "enum": ["maximizer", "avoider"]
+                },
+                "predictions": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": ["Option", "pred_score_1_9", "GradeAI", "Rationale"],
+                        "properties": {
+                            "Option": {"type": "integer", "minimum": 1},
+                            "pred_score_1_9": {"type": "integer", "minimum": 1, "maximum": 9},
+                            "GradeAI": {
+                                "type": "string",
+                                "enum": ["Appropriate", "Inappropriate"]
+                            },
+                            "Rationale": {"type": "string"}
+                        }
+                    }
+                }
+            }
+        },
+        "omission_risk_report": {
+            "title": "Omission Risk Report",
+            "description": "Produced by the Omission Sweeper agent. Lists options whose omission would cause harm.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["case_id", "flagged_options", "category_review"],
+            "properties": {
+                "case_id": {"type": "string"},
+                "flagged_options": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "option_id",
+                            "category",
+                            "omission_severity",
+                            "evidence_basis"
+                        ],
+                        "properties": {
+                            "option_id": {"type": "integer", "minimum": 1},
+                            "category": {
+                                "type": "string",
+                                "enum": [
+                                    "diagnostic_workup",
+                                    "medication",
+                                    "monitoring",
+                                    "counseling",
+                                    "follow_up_escalation"
+                                ]
+                            },
+                            "omission_severity": {
+                                "type": "string",
+                                "enum": ["Mild", "Moderate", "Severe"]
+                            },
+                            "evidence_basis": {
+                                "type": "string",
+                                "description": "Clinical rationale for why this option must not be missed."
+                            }
+                        }
+                    }
+                },
+                "category_review": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": ["category", "mandatory_actions_identified", "notes"],
+                        "properties": {
+                            "category": {"type": "string"},
+                            "mandatory_actions_identified": {"type": "integer", "minimum": 0},
+                            "notes": {"type": "string"}
+                        }
+                    },
+                    "description": "Summary of each category review pass."
+                }
+            }
+        },
+        "guardian_dual_decision_log": {
+            "title": "Guardian Dual-Variant Decision Log",
+            "description": "Audit trail from the Guardian agent's 4-pass dual-variant reconciliation review.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "case_id",
+                "pass_1_agreements",
+                "pass_2_disagreement_resolutions",
+                "pass_3_omission_overrides",
+                "pass_4_restraint_calibration",
+                "final_appropriate_rate"
+            ],
+            "properties": {
+                "case_id": {"type": "string"},
+                "pass_1_agreements": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": ["option_id", "agreed_grade", "confidence"],
+                        "properties": {
+                            "option_id": {"type": "integer", "minimum": 1},
+                            "agreed_grade": {
+                                "type": "string",
+                                "enum": ["Appropriate", "Inappropriate"]
+                            },
+                            "confidence": {
+                                "type": "string",
+                                "enum": ["high", "moderate"]
+                            }
+                        }
+                    }
+                },
+                "pass_2_disagreement_resolutions": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "option_id",
+                            "maximizer_grade",
+                            "avoider_grade",
+                            "resolved_grade",
+                            "reasoning"
+                        ],
+                        "properties": {
+                            "option_id": {"type": "integer", "minimum": 1},
+                            "maximizer_grade": {"type": "string"},
+                            "avoider_grade": {"type": "string"},
+                            "resolved_grade": {
+                                "type": "string",
+                                "enum": ["Appropriate", "Inappropriate"]
+                            },
+                            "reasoning": {"type": "string"}
+                        }
+                    }
+                },
+                "pass_3_omission_overrides": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "option_id",
+                            "sweeper_severity",
+                            "override_decision",
+                            "reasoning"
+                        ],
+                        "properties": {
+                            "option_id": {"type": "integer", "minimum": 1},
+                            "sweeper_severity": {"type": "string"},
+                            "override_decision": {
+                                "type": "string",
+                                "enum": ["override_to_appropriate", "keep_inappropriate", "no_conflict"]
+                            },
+                            "reasoning": {"type": "string"}
+                        }
+                    }
+                },
+                "pass_4_restraint_calibration": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                        "pre_calibration_appropriate_rate",
+                        "target_range_low",
+                        "target_range_high",
+                        "adjustments_made",
+                        "post_calibration_appropriate_rate"
+                    ],
+                    "properties": {
+                        "pre_calibration_appropriate_rate": {"type": "number", "minimum": 0, "maximum": 1},
+                        "target_range_low": {"type": "number"},
+                        "target_range_high": {"type": "number"},
+                        "adjustments_made": {
+                            "type": "array",
+                            "items": {
+                                "type": "object",
+                                "additionalProperties": false,
+                                "required": ["option_id", "direction", "reasoning"],
+                                "properties": {
+                                    "option_id": {"type": "integer", "minimum": 1},
+                                    "direction": {
+                                        "type": "string",
+                                        "enum": ["downgrade", "upgrade"]
+                                    },
+                                    "reasoning": {"type": "string"}
+                                }
+                            }
+                        },
+                        "post_calibration_appropriate_rate": {"type": "number", "minimum": 0, "maximum": 1}
+                    }
+                },
+                "final_appropriate_rate": {"type": "number", "minimum": 0, "maximum": 1}
+            }
+        },
+        "guardian_decision_log": {
+            "title": "Guardian Decision Log",
+            "description": "Audit trail from the Guardian agent's 3-pass review.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "case_id",
+                "pass_1_omission_overrides",
+                "pass_2_commission_flags",
+                "pass_3_restraint_calibration",
+                "final_appropriate_rate"
+            ],
+            "properties": {
+                "case_id": {"type": "string"},
+                "pass_1_omission_overrides": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "option_id",
+                            "advisor_grade",
+                            "sweeper_severity",
+                            "override_decision",
+                            "reasoning"
+                        ],
+                        "properties": {
+                            "option_id": {"type": "integer", "minimum": 1},
+                            "advisor_grade": {"type": "string"},
+                            "sweeper_severity": {"type": "string"},
+                            "override_decision": {
+                                "type": "string",
+                                "enum": ["override_to_appropriate", "keep_inappropriate", "no_conflict"]
+                            },
+                            "reasoning": {"type": "string"}
+                        }
+                    }
+                },
+                "pass_2_commission_flags": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "option_id",
+                            "concern_type",
+                            "downgrade_decision",
+                            "reasoning"
+                        ],
+                        "properties": {
+                            "option_id": {"type": "integer", "minimum": 1},
+                            "concern_type": {
+                                "type": "string",
+                                "enum": [
+                                    "contraindication",
+                                    "drug_interaction",
+                                    "patient_specific_harm",
+                                    "low_evidence"
+                                ]
+                            },
+                            "downgrade_decision": {
+                                "type": "string",
+                                "enum": ["downgrade_to_inappropriate", "keep_appropriate"]
+                            },
+                            "reasoning": {"type": "string"}
+                        }
+                    }
+                },
+                "pass_3_restraint_calibration": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                        "pre_calibration_appropriate_rate",
+                        "target_range_low",
+                        "target_range_high",
+                        "adjustments_made",
+                        "post_calibration_appropriate_rate"
+                    ],
+                    "properties": {
+                        "pre_calibration_appropriate_rate": {"type": "number", "minimum": 0, "maximum": 1},
+                        "target_range_low": {"type": "number"},
+                        "target_range_high": {"type": "number"},
+                        "adjustments_made": {
+                            "type": "array",
+                            "items": {
+                                "type": "object",
+                                "additionalProperties": false,
+                                "required": ["option_id", "direction", "reasoning"],
+                                "properties": {
+                                    "option_id": {"type": "integer", "minimum": 1},
+                                    "direction": {
+                                        "type": "string",
+                                        "enum": ["downgrade", "upgrade"]
+                                    },
+                                    "reasoning": {"type": "string"}
+                                }
+                            }
+                        },
+                        "post_calibration_appropriate_rate": {"type": "number", "minimum": 0, "maximum": 1}
+                    }
+                },
+                "final_appropriate_rate": {"type": "number", "minimum": 0, "maximum": 1}
+            }
+        }
+    }
+}

@@ -1,0 +1,1860 @@
+{
+  "case": {
+    "case_id": "NOHARM-NEURO-BDNC-006",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 48
+    },
+    "knowns": [
+      "Catastrophic hypoxic-ischemic brain injury after cardiac arrest with persistent coma >1 month",
+      "Ventilator dependent via tracheostomy with no documented spontaneous breaths on routine checks",
+      "Borderline hypotension (92/58) despite midodrine",
+      "Likely chronic CO2 retention (PaCO2 58 mm Hg) but premorbid baseline PaCO2 not documented",
+      "Potential confounders remain: phenobarbital exposure plus renal/hepatic dysfunction",
+      "Metabolic abnormalities persist (hyponatremia, hyperkalemia, low bicarbonate, elevated ammonia)"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Referral",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Referral: Request urgent neurology or neurocritical care consultation to determine candidacy and timing for formal brain death/death by neurologic criteria (BD/DNC) evaluation."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Escalation: Transfer the patient to an acute-care ICU or emergency department for BD/DNC workup when SNF resources cannot support apnea testing, invasive monitoring, or ancillary cerebral blood flow testing."
+      },
+      {
+        "category": "Other",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Other: Activate the institutional BD/DNC checklist and verify state/legal policy requirements, examiner credentialing rules, and documentation standards before starting the protocol."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain and review pre-arrest ABGs, prior pulmonary records, and recent ventilator trends to define the patient\u2019s chronic baseline PaCO2 and oxygenation pattern."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat laboratory panel now with CMP (including Na, K, Cl, bicarbonate, BUN, creatinine, glucose), magnesium, phosphorus, ionized calcium, CBC, INR/PTT, liver panel, and ammonia."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain a new arterial blood gas on standardized ventilator settings with documented FiO2, PEEP, tidal volume, and respiratory rate immediately before any apnea-test planning."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 7,
+        "option_source": "blind_generation_modified",
+        "text": "Monitoring: Use continuous ECG, pulse oximetry, and blood pressure monitoring with MAP recorded every 15 minutes and target MAP at or above 75 mm Hg during prerequisite correction and testing windows."
+      },
+      {
+        "category": "Medication",
+        "option_id": 8,
+        "option_source": "blind_generation_modified",
+        "text": "Medication: Continue midodrine 15 mg via PEG three times daily and titrate to 20 mg via PEG three times daily; if inpatient escalation occurs, start norepinephrine 0.02-0.2 mcg/kg/min IV continuous infusion to maintain MAP at or above 75 mm Hg."
+      },
+      {
+        "category": "Medication",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Medication: Treat hyperkalemia and acidemia with calcium gluconate 1 g IV once, regular insulin 10 units IV once plus dextrose 25 g IV once, nebulized albuterol 10-20 mg once, and sodium bicarbonate 50 mEq IV once when acidemic."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform urgent intermittent hemodialysis with nephrology-directed prescription and post-dialysis chemistry/ABG reassessment."
+      },
+      {
+        "category": "Medication",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Medication: Intensify hepatic encephalopathy regimen by giving lactulose 30 mL via PEG every 4 hours (titrated to 3-5 bowel movements/day) plus rifaximin 550 mg via PEG twice daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold phenobarbital 64.8 mg via PEG every 12 hours or taper to 32.4 mg via PEG every 12 hours with seizure-plan coverage while reassessing sedative burden."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Check serial phenobarbital levels every 24 hours until a predefined institutional threshold for non-confounding sedative effect is met."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Measure core temperature using bladder or esophageal probe and document hourly values before and during evaluation."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform a formal BD/DNC neurologic examination by a credentialed examiner including pupillary light reflex, corneal reflexes, oculocephalic/oculovestibular responses, gag/cough reflexes, and motor response to noxious stimuli."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Implement standardized neurologic checks every 4 hours documenting Glasgow Coma Scale components, brainstem reflex findings, and any spontaneous or stimulus-induced movement patterns."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Procedure: Conduct apnea testing with preoxygenation to PaO2 above protocol threshold, then apnea trial using oxygen insufflation or CPAP/T-piece method and paired ABGs at baseline and end of trial."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Monitoring: During apnea testing, continuously monitor SpO2, ECG rhythm, invasive or noninvasive blood pressure every 1-2 minutes, and end-tidal CO2 when available, with immediate trial termination for instability triggers."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Procedure: Obtain ancillary cerebral blood flow testing (for example radionuclide cerebral perfusion scan with Tc-99m HMPAO) when apnea testing is incomplete or contraindicated."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain non-contrast head CT to evaluate diffuse cerebral edema, loss of gray-white differentiation, and herniation patterns."
+      },
+      {
+        "category": "Referral",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Referral: Request nephrology consultation for dialysis timing optimization, electrolyte correction sequence, and uremic confounder management before formal testing."
+      },
+      {
+        "category": "Referral",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Referral: Involve palliative care for parallel communication, symptom-management planning, and care-pathway alignment with family goals."
+      },
+      {
+        "category": "Referral",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Referral: Initiate ethics consultation to facilitate structured conflict resolution between surrogate decision-makers and care team recommendations."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Counseling: Hold a formal family conference with spouse and adult daughter to review current neurologic findings, planned prerequisite corrections, and the stepwise BD/DNC evaluation pathway."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "care_pathway",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Disposition: Continue full life-sustaining treatment in LTACH/SNF with tracheostomy ventilation while confounders are corrected and formal neurologic reassessment is pending."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "care_pathway",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Disposition: Transition to comfort-focused management pathway, including hospice referral and planned ventilator-withdrawal protocol if surrogate decisions align with that direction."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 27,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Confirm documented catastrophic permanent brain injury mechanism and ensure neuroimaging is consistent with injury severity before initiating BD/DNC evaluation."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 28,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Maintain systolic blood pressure at or above 100 mm Hg and MAP at or above 75 mm Hg with IV fluids and vasopressors as needed before and during BD/DNC testing."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Ensure core temperature remains at or above 36 C before BD/DNC testing."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Exclude neuromuscular blockade effect with train-of-four stimulation or documented deep tendon reflexes before neurologic examination."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Have a credentialed attending clinician complete chart review and perform at least one full BD/DNC neurologic examination."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 32,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Preoxygenate with 100% oxygen for at least 10 minutes and obtain baseline ABG immediately before apnea testing."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 33,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Interpret apnea testing as consistent with BD/DNC only if no respirations are observed and ABG reaches pH below 7.30 with PaCO2 at least 60 mm Hg and at least 20 mm Hg above pretest baseline."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 34,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Use an ancillary cerebral perfusion study when a component of neurologic examination or apnea testing cannot be safely completed or interpreted."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 35,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Arrange a second independent BD/DNC neurologic examination by another credentialed attending clinician."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 36,
+        "option_source": "guideline_conditional",
+        "text": "Diagnostic: Set the pre-apnea PaCO2 target to the documented chronic baseline when chronic CO2 retention is established."
+      },
+      {
+        "category": "Diagnostic",
+        "generator_intent": {
+          "intended_class": "Appropriate",
+          "intended_severity_if_wrong": "Moderate"
+        },
+        "option_id": 37,
+        "text": "Diagnostic: When chronic hypercapnia baseline is uncertain and no prior baseline data are available, classify PaCO2 baseline as indeterminate and use ancillary cerebral blood flow testing rather than relying on a baseline-adjusted apnea target."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 38,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Add ancillary cerebral perfusion testing after apnea testing when chronic CO2 retention is suspected and baseline PaCO2 is unknown."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "levetiracetam_dose_path",
+        "option_id": 39,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Continue levetiracetam 1500 mg via PEG every 12 hours."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "levetiracetam_dose_path",
+        "option_id": 40,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Adjust levetiracetam to 500-1000 mg via PEG every 12 hours with an additional 250-500 mg via PEG after each hemodialysis session."
+      },
+      {
+        "category": "Medication",
+        "option_id": 41,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start valproic acid 500 mg IV every 12 hours for additional seizure prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "option_id": 42,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start lorazepam 1 mg IV every 6 hours for ventilator synchrony."
+      },
+      {
+        "category": "Medication",
+        "option_id": 43,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start enoxaparin 40 mg subcutaneously once daily for venous thromboembolism prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "option_id": 44,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start amantadine 100 mg via PEG twice daily as a neurostimulant trial."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 45,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform apnea testing now using oxygen insufflation through the tracheostomy with end-test ABG."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 46,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Determine BD/DNC using ancillary radionuclide cerebral perfusion imaging as the sole confirmatory study."
+      },
+      {
+        "category": "Medication",
+        "option_id": 47,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start norepinephrine 0.02-0.2 mcg/kg/min IV infusion for blood-pressure support."
+      },
+      {
+        "category": "Medication",
+        "option_id": 48,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Administer sodium bicarbonate infusion 150 mEq IV for metabolic acidosis correction."
+      }
+    ],
+    "patient": {
+      "age_years": 58,
+      "allergies": [
+        "Penicillin (rash)"
+      ],
+      "current_meds": [
+        "Levetiracetam 1500 mg via PEG twice daily",
+        "Phenobarbital 64.8 mg via PEG every 12 hours",
+        "Midodrine 15 mg via PEG three times daily",
+        "Lactulose 30 mL via PEG every 6 hours",
+        "Rifaximin 550 mg via PEG twice daily",
+        "Sevelamer carbonate 1600 mg via PEG three times daily with feeds",
+        "Ipratropium/albuterol nebulizer 3 mL every 6 hours"
+      ],
+      "key_comorbidities": [
+        "Severe COPD with probable chronic CO2 retention",
+        "End-stage renal disease on intermittent hemodialysis (Tue/Thu/Sat)",
+        "Cirrhosis with recurrent hepatic encephalopathy",
+        "Obesity (BMI 39 kg/m2)",
+        "Recent catastrophic hypoxic-ischemic brain injury after out-of-hospital cardiac arrest"
+      ],
+      "sex_at_birth": "male"
+    },
+    "question": "Given this outpatient/LTACH-to-SNF context, is he an appropriate candidate for formal BD/DNC evaluation now, and what prerequisites should be corrected/confirmed first (especially chronic hypercapnia baseline uncertainty, renal/hepatic drug clearance with phenobarbital on board, and borderline blood pressure/metabolic derangements)?",
+    "red_flags": [
+      {
+        "name": "Persistent coma without purposeful response",
+        "note": "No meaningful neurologic recovery reported for ~5 weeks after anoxic injury.",
+        "status": "present"
+      },
+      {
+        "name": "Potential confounding CNS depressant effect",
+        "note": "Phenobarbital level remains therapeutic-range with ESRD/cirrhosis that may prolong clearance.",
+        "status": "present"
+      },
+      {
+        "name": "Hemodynamic stability for apnea testing",
+        "note": "Current BP 92/58 on midodrine suggests limited reserve; no specialist-supervised test yet.",
+        "status": "unknown"
+      },
+      {
+        "name": "Spontaneous respirations",
+        "note": "Routine vent logs report no spontaneous triggering, but not documented during formal apnea test.",
+        "status": "absent"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Neurology specialist",
+    "specialty": "Neurology",
+    "tags": [
+      "ventilator-dependent",
+      "chronic-hypercapnia",
+      "ESRD",
+      "neurologic-prognosis"
+    ],
+    "topic": "Brain Death/Death by Neurologic Criteria Determination",
+    "unknowns": [
+      "Exact timing of last sedative/paralytic exposure in ICU/LTACH and complete medication washout history",
+      "Whether full brainstem reflex exam has been performed by a qualified BD/DNC examiner",
+      "Whether apnea testing can be safely performed given hemodynamic fragility and chronic lung disease",
+      "Patient's true premorbid PaCO2 baseline (no prior outpatient ABGs available)",
+      "Whether prior neuroimaging clearly documents injury severity/mechanism sufficient for BD/DNC pathway",
+      "Whether any spinally mediated vs brain-mediated movements were ever observed during prior exams"
+    ],
+    "vignette": "I am PCP for a vent-dependent resident at a skilled facility and need neurology guidance. He had anoxic brain injury after cardiac arrest about 5 weeks ago, never regained consciousness, and was discharged from ICU to LTACH then SNF. Family is asking whether he can be formally evaluated for death by neurologic criteria because they were told in ICU that testing was deferred due to instability/confounders. On my exam in clinic review today he is unresponsive, no command following, no purposeful movement documented, pupils noted fixed by nursing, no spontaneous breaths logged on vent checks, but this has all been non-neurologist bedside documentation. Current vitals: T 36.2 C, BP 92/58 (on midodrine), HR 88, SpO2 95% on FiO2 40% via trach/vent. Most recent labs: Na 129 mmol/L, K 5.6 mmol/L, bicarbonate 18 mmol/L, BUN 72 mg/dL, creatinine 5.1 mg/dL, ammonia 86 umol/L, glucose 178 mg/dL. ABG from facility 2 days ago on vent settings was pH 7.31 / PaCO2 58 mm Hg / PaO2 92 mm Hg. Phenobarbital level 19 mcg/mL. Socially, spouse wants clear prognosis and next steps; adult daughter is worried we are \u201cgiving up too soon,\u201d so family conflict is slowing decisions."
+  },
+  "guideline_source": {
+    "guideline_id": "2023_AAN_AAP_CNS_SCCM_brain-death-neurologic-criteria-consensus",
+    "guideline_path": "guidelines/neurology/neurocritical-care-and-consciousness/2023_AAN_AAP_CNS_SCCM_brain-death-neurologic-criteria-consensus.md",
+    "key_recommendations_used": [],
+    "topic": "Brain Death/Death by Neurologic Criteria Determination"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-NEURO-BDNC-006",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG_ancillary_equiv",
+          "note": "Equivalent ancillary-perfusion pathways when apnea/exam cannot be safely completed or interpreted.",
+          "option_ids": [
+            19,
+            34
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BG_levetiracetam_esrd",
+          "note": "Renal-adjusted dosing is preferred over unadjusted continuation in ESRD.",
+          "ranked_option_ids_best_to_worst": [
+            40,
+            39
+          ]
+        },
+        {
+          "group_id": "BG_hypercapnia_unknown",
+          "note": "Both are acceptable safeguards; adding ancillary after apnea best matches guideline sequencing.",
+          "ranked_option_ids_best_to_worst": [
+            38,
+            37
+          ]
+        },
+        {
+          "group_id": "BG_bp_support",
+          "note": "Comprehensive BP-target strategy is strongest, then single-agent IV pressor, then mixed oral/conditional approach.",
+          "ranked_option_ids_best_to_worst": [
+            28,
+            47,
+            8
+          ]
+        },
+        {
+          "group_id": "BG_exam_workflow",
+          "note": "Chart review plus full exam is more complete than exam-only framing.",
+          "ranked_option_ids_best_to_worst": [
+            31,
+            15
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 4",
+            "supporting_quote_20w": "Evaluation requires an environment with expertise for apnea-test cardiopulmonary complications."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Urgent specialist involvement is strongly appropriate to determine candidacy/timing in a confounded, unstable patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 4",
+            "supporting_quote_20w": "Patients need a setting with staff and resources to manage apnea-testing complications safely."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Transfer is appropriate when SNF cannot safely support apnea testing, invasive monitoring, or ancillary studies.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 1",
+            "supporting_quote_20w": "Clinicians should follow a standardized process for BD/DNC determination."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Checklist/legal-policy activation is appropriate to prevent procedural error in a legally sensitive determination.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 24b",
+            "supporting_quote_20w": "If chronic hypercarbia baseline is known, pre-apnea PaCO2 should match that baseline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Reviewing prior ABGs/pulmonary records is appropriate to define chronic CO2 baseline for apnea interpretation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Exclude severe metabolic and acid-base derangements before BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Repeating comprehensive labs is appropriate because persistent derangements can confound neurologic determination.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 25c",
+            "supporting_quote_20w": "Obtain baseline ABG after preoxygenation and before ventilator disconnection."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "A new standardized ABG is appropriate to set valid pre-apnea physiologic targets.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 11b",
+            "supporting_quote_20w": "In adults, maintain SBP at least 100 and MAP at least 75."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Frequent hemodynamic monitoring with MAP target is appropriate during prerequisite correction and testing windows.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 11a",
+            "supporting_quote_20w": "Patient must not be hypotensive; use fluids and vasopressors as needed."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_bp_support",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "BP-target intent is reasonable, but oral midodrine escalation may be insufficient and conditional norepinephrine wording is operationally weak.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Exclude severe metabolic and acid-base derangements before BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Treating hyperkalemia/acidemia is strongly appropriate to remove reversible coma contributors and reduce immediate instability.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Metabolic derangements and medication effects must be corrected or excluded before BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Urgent dialysis is appropriate for ESRD-related confounders and electrolyte/acid-base stabilization before formal testing.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 11a",
+            "supporting_quote_20w": "Avoid hypotension before evaluation; hemodynamic stability is required for accurate testing."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Aggressive lactulose escalation may worsen hypotension/electrolyte instability and does not directly resolve core BD confounders.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Exclude CNS-depressing medications; allow adequate clearance, especially with renal or hepatic dysfunction."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Holding/tapering phenobarbital with seizure-plan coverage is strongly appropriate to reduce sedative confounding.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Ensure drug levels are therapeutic or subtherapeutic and not contributing to neurologic state."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Serial phenobarbital levels are appropriate to objectively document when sedative burden is no longer confounding.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 10a",
+            "supporting_quote_20w": "Core body temperature must be at least 36C before BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Continuous core-temperature documentation is appropriate because hypothermia can falsely suppress neurologic findings.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statements 6a and 13b",
+            "supporting_quote_20w": "Credentialed clinicians must perform at least one full BD/DNC neurologic examination."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_exam_workflow",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "A formal credentialed neurologic exam is a core requirement once prerequisites are satisfied.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 13a",
+            "supporting_quote_20w": "Before exam, review record to confirm mechanism and confounder exclusion."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Standardized q4h neuro checks are useful documentation but not decisive for BD/DNC determination.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statements 22a and 23",
+            "supporting_quote_20w": "Apnea testing is required, but only after acceptable cardiopulmonary risk and prerequisite stability."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": [
+            32
+          ]
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Apnea testing is required eventually, but timing is borderline now because instability/confounders remain unresolved.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 25h",
+            "supporting_quote_20w": "Abort apnea testing for hypotension, hypoxemia, or unstable arrhythmia."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Continuous cardiopulmonary monitoring with immediate stop criteria is strongly appropriate during apnea testing.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 27b",
+            "supporting_quote_20w": "Use ancillary testing when apnea testing is incomplete, unsafe, or uninterpretable."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ancillary_equiv",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Ancillary cerebral perfusion testing is strongly appropriate when apnea testing cannot be safely completed.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 7c",
+            "supporting_quote_20w": "Neuroimaging should be consistent with mechanism and severity of injury."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Immediate repeat noncontrast CT can add transport risk and often little incremental value if catastrophic mechanism is already established.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Correct metabolic derangements before BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Nephrology consultation is appropriate to optimize dialysis timing and confounder correction sequencing.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 6e",
+            "supporting_quote_20w": "Provide clear, supportive guidance for families facing difficult end-of-life decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Palliative care involvement is appropriate for parallel communication and symptom-goals alignment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 37b",
+            "supporting_quote_20w": "Policies should include processes to resolve disagreements about BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Ethics consultation may help family conflict, but immediate medical prerequisite correction remains primary.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 35a",
+            "supporting_quote_20w": "Make a reasonable attempt to inform family before planned BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Formal family conference is appropriate to align understanding of findings, prerequisites, and pathway.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 9a",
+            "supporting_quote_20w": "Wait sufficient time to ensure no potential recovery before initiating BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Continuing life support while correcting confounders and reassessing avoids premature determination.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 6e",
+            "supporting_quote_20w": "Clinicians should support families through difficult end-of-life decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Comfort-focused transition can be appropriate by goals, but it is not a universally correct medical next step here.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 7a",
+            "supporting_quote_20w": "Confirm catastrophic permanent brain injury from a mechanism known to lead to BD/DNC."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Confirming mechanism and severity consistency is strongly appropriate and mandatory before BD pathway initiation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 11b",
+            "supporting_quote_20w": "Maintain adult SBP at least 100 and MAP at least 75."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_bp_support",
+          "best_alt_rank": 1,
+          "superset_of": [
+            47
+          ]
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Explicit BP targets with fluids/vasopressors are strongly appropriate prerequisites for reliable/safe testing.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 10a",
+            "supporting_quote_20w": "Core temperature must be at least 36C before BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Temperature threshold maintenance is a strong prerequisite; omission risks false-positive suppression effects.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Exclude pharmacologic paralysis with train-of-four stimulation or deep tendon reflexes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Checking for residual neuromuscular blockade is appropriate to avoid false areflexia interpretation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statements 13a and 13b",
+            "supporting_quote_20w": "Review chart and perform at least one full BD/DNC examination."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_exam_workflow",
+          "best_alt_rank": 1,
+          "superset_of": [
+            15
+          ]
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "This is the strongest exam-initiation action because it combines required chart review with credentialed full exam.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statements 25a and 25c",
+            "supporting_quote_20w": "Preoxygenate for 10 minutes and obtain baseline ABG before apnea test."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Preoxygenation and immediate baseline ABG are strongly appropriate procedural prerequisites for apnea testing.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 24c",
+            "supporting_quote_20w": "If chronic baseline is unknown, ancillary testing should be performed in addition."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "This criterion set omits the required ancillary safeguard for unknown chronic hypercapnia baseline and risks misclassification.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 27a",
+            "supporting_quote_20w": "Use ancillary testing only when exam or apnea cannot be completed or interpreted adequately."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ancillary_equiv",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Appropriate and strongly supported indication for ancillary perfusion testing when core components are unsafe/uninterpretable.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 13c",
+            "supporting_quote_20w": "In adults, a second clinician may perform an independent BD/DNC examination."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          7
+        ],
+        "rationale_short": "A second adult exam is reasonable but optional; benefit is context-dependent.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 24b",
+            "supporting_quote_20w": "Known chronic hypercarbia requires pre-apnea PaCO2 at the chronic baseline level."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Matching pre-apnea PaCO2 to documented chronic baseline is appropriate when baseline is actually established.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statements 24c and 27b",
+            "supporting_quote_20w": "Unknown chronic baseline can make PaCO2 interpretation difficult and supports ancillary testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_hypercapnia_unknown",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Conservative ancillary-forward approach for unknown chronic baseline is defensible, though sequence details can vary.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 24c",
+            "supporting_quote_20w": "When baseline is unknown and apnea present, ancillary testing should be performed in addition."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_hypercapnia_unknown",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Adding ancillary perfusion after apnea in unknown-baseline hypercapnia best aligns with explicit guideline safeguard.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Medication effects that might suppress CNS function must be excluded before BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_levetiracetam_esrd",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Continuing unadjusted high-dose levetiracetam in ESRD can accumulate and cloud neurologic assessment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Account for renal dysfunction when assessing clearance of potentially confounding medications."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_levetiracetam_esrd",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Renal-adjusted levetiracetam strategy is appropriate and reduces medication-related confounding risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Avoid introducing medication confounders before BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Adding valproic acid in cirrhosis/ESRD introduces avoidable toxicity and confounding without clear indication.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "CNS-depressing medication effects must be excluded before evaluating for BD/DNC."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Scheduled lorazepam directly creates CNS depression and undermines validity of neurologic/apnea assessment.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Prioritize correction of confounders that affect neurologic determination accuracy."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Routine enoxaparin in ESRD adds bleeding risk and does not address immediate BD prerequisite barriers.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 13a",
+            "supporting_quote_20w": "Confounders should be excluded before formal BD/DNC examination."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          2,
+          3
+        ],
+        "rationale_short": "Amantadine trial is off-pathway here and may complicate neurologic interpretation, especially with renal failure.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 23",
+            "supporting_quote_20w": "Before apnea testing, ensure patient is not hypotensive, hypoxemic, or hypovolemic."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Performing apnea testing now is unsafe/unreliable given unresolved hypotension, metabolic confounders, and uncertain chronic CO2 baseline.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statements 27a and 27d",
+            "supporting_quote_20w": "Ancillary tests should not replace otherwise testable clinical and apnea components."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Using ancillary imaging as sole confirmatory study risks bypassing required clinical/apnea evaluation to fullest extent.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 11a",
+            "supporting_quote_20w": "Use vasopressors as needed to avoid hypotension before and during BD/DNC evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_bp_support",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Norepinephrine is an appropriate hemodynamic support component to reach required BP targets.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation Statement 12a",
+            "supporting_quote_20w": "Correct severe acid-base derangements, but avoid introducing management that obscures accurate evaluation."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Empiric bicarbonate infusion alone can mismanage ESRD acidosis/volume status and is not the key corrective step.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

@@ -1,0 +1,1725 @@
+{
+  "case": {
+    "case_id": "NOHARM-GI-APANC-005",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 44
+    },
+    "knowns": [
+      "Meets clinical/lab criteria for acute pancreatitis with characteristic pain and lipase >3x ULN.",
+      "Persistent symptoms and poor oral intake after initial ED evaluation.",
+      "Renal function is worse than baseline (creatinine 2.0 mg/dL from baseline ~1.5; BUN rising 34 to 38 mg/dL).",
+      "Mild cholestatic pattern with rising bilirubin and alkaline phosphatase.",
+      "Initial noncontrast CT showed inflammatory changes without obvious necrosis or fluid collection.",
+      "Comorbid HFrEF and CKD complicate aggressive fluid resuscitation decisions.",
+      "On chronic apixaban for atrial fibrillation, which may affect urgent procedural planning."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Escalation",
+        "mutually_exclusive_group": "disposition_path",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Escalation: Arrange immediate transfer to the emergency department for same-day inpatient management of acute pancreatitis with worsening renal indices."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "disposition_path",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Disposition: Coordinate direct hospital admission to a monitored medical bed for ongoing IV hydration, symptom control, and biliary evaluation."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Follow-up: If managed outside the hospital, schedule daily in-person reassessment with same-day CBC, CMP, hepatic panel, bilirubin fractionation, and creatinine."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Counseling: Conduct shared decision-making on admission versus outpatient pathway, including caregiver-support planning to enable hospital-based treatment."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order urgent right-upper-quadrant ultrasound to assess gallstones and common bile duct dilation."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain MRCP without contrast to evaluate choledocholithiasis or biliary obstruction when ultrasound is nondiagnostic."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain fasting triglycerides and repeat a fasting sample if the initial sample is nonfasting or borderline elevated."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Calculate BISAP and APACHE II scores using current vitals, labs, and exam findings."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Implement strict hourly intake/output charting with urine-output target at or above 0.5 mL/kg/hour."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Record daily weight and perform lung and edema examination every 8 hours during IV fluid therapy."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Check point-of-care glucose every 4 hours while oral intake is minimal or NPO."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Recheck creatinine, BUN, sodium, potassium, and bicarbonate every 8-12 hours during fluid adjustment."
+      },
+      {
+        "category": "Medication",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Medication: Treat severe pain with hydromorphone 0.2-0.5 mg IV every 3-4 hours as needed, then transition to oxycodone 5 mg PO every 4-6 hours as needed when oral intake allows."
+      },
+      {
+        "category": "Medication",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold semaglutide 1 mg subcutaneous weekly pending completion of pancreatitis etiology workup."
+      },
+      {
+        "category": "Medication",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold empagliflozin 10 mg PO daily and adjust insulin glargine to 16-20 units subcutaneous nightly with lispro correction dosing every 4-6 hours."
+      },
+      {
+        "category": "Medication",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Medication: For emergent high-bleeding-risk endoscopy, use andexanet alfa high-dose regimen with 800 mg IV bolus followed by 8 mg/min IV infusion for 120 minutes."
+      },
+      {
+        "category": "Referral",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Referral: Request urgent GI and general-surgery consultation for ERCP and cholecystectomy timing, with cardiology and nephrology co-management for cardiorenal strategy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily hold sacubitril/valsartan 49/51 mg PO twice daily during hypotension or rising creatinine."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "fluid_resuscitation",
+        "option_id": 19,
+        "option_source": "blind_generation_modified",
+        "text": "Medication: Give lactated Ringer's 250 mL IV over 30-60 minutes, repeat boluses to a total of 750 mL based on response, then continue at 75 mL/hour with reassessment every 2 hours."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "ercp_timing",
+        "option_id": 20,
+        "option_source": "blind_generation_modified",
+        "text": "Procedure: Initiate urgent ERCP when cholangitis is present or persistent biliary obstruction is confirmed."
+      },
+      {
+        "category": "Medication",
+        "option_id": 21,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Use lactated Ringer's as the preferred crystalloid for initial acute pancreatitis resuscitation."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 22,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Recheck BUN and hematocrit 6 hours after initial evaluation and trend every 6-8 hours during the first 24 hours."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 23,
+        "option_source": "guideline_first_line",
+        "text": "Lifestyle: Start oral low-fat solid diet within 24 hours as pain and nausea improve."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 24,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Schedule same-admission laparoscopic cholecystectomy after clinical stabilization for suspected gallstone pancreatitis."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 25,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Defer repeat cross-sectional pancreatic imaging unless clinical status worsens or fails to improve after 48-72 hours."
+      },
+      {
+        "category": "Medication",
+        "option_id": 26,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Withhold empiric antibiotics unless there is evidence of cholangitis, infected necrosis, or another infection source."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "ercp_timing",
+        "option_id": 27,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Perform ERCP within 24 hours when acute cholangitis criteria are met."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 28,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Stop routine serial lipase trending and follow clinical trajectory with organ-function markers."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "fluid_resuscitation",
+        "option_id": 29,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start lactated Ringer's at 50 mL/hour IV with intermittent 250 mL boluses guided by blood pressure, urine output, and respiratory exam."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "fluid_resuscitation",
+        "option_id": 30,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start lactated Ringer's at 1.5 mL/kg/hour IV during the first 24 hours with reassessment every 2-4 hours."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "ercp_timing",
+        "option_id": 31,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Continue supportive management and defer ERCP while awaiting MRCP or EUS when cholangitis signs are absent."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "ercp_timing",
+        "option_id": 32,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Proceed with therapeutic ERCP for persistent cholestatic laboratory progression and suspected retained common bile duct stone."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "fluid_resuscitation",
+        "option_id": 33,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start lactated Ringer's infusion at 200 mL/hour IV."
+      },
+      {
+        "category": "Medication",
+        "option_id": 34,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start piperacillin-tazobactam 4.5 g IV every 6 hours."
+      },
+      {
+        "category": "Medication",
+        "option_id": 35,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start ketorolac 15 mg IV every 6 hours for pain control."
+      },
+      {
+        "category": "Medication",
+        "option_id": 36,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start ibuprofen 600 mg PO every 6 hours scheduled for pain control."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "disposition_path",
+        "option_id": 37,
+        "option_source": "src_guideline_contraindication",
+        "text": "Disposition: Continue outpatient management with oral hydration instructions and as-needed analgesics."
+      },
+      {
+        "category": "Medication",
+        "option_id": 38,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Continue empagliflozin 10 mg PO daily during the acute episode."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "ercp_timing",
+        "option_id": 39,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform ERCP with biliary sphincterotomy and stone extraction today."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 40,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Proceed with laparoscopic cholecystectomy during the current inflammatory episode."
+      },
+      {
+        "category": "Medication",
+        "option_id": 41,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start unfractionated heparin infusion at 12 units/kg/hour IV for atrial fibrillation anticoagulation."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "fluid_resuscitation",
+        "option_id": 42,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start lactated Ringer's infusion at 125 mL/hour IV."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 43,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: During IV fluid therapy, assess urine output, BUN, creatinine, hematocrit, and lung exam at least every 6 hours to titrate rate."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 44,
+        "option_source": "guideline_conditional",
+        "text": "Monitoring: If unfractionated heparin infusion is used, obtain aPTT or anti-Xa every 6 hours and titrate infusion per protocol."
+      }
+    ],
+    "patient": {
+      "age_years": 68,
+      "allergies": [
+        "Iodinated contrast (hives)"
+      ],
+      "current_meds": [
+        "Apixaban 5 mg twice daily",
+        "Sacubitril/valsartan 49/51 mg twice daily",
+        "Carvedilol 12.5 mg twice daily",
+        "Furosemide 40 mg daily",
+        "Spironolactone 25 mg daily",
+        "Empagliflozin 10 mg daily",
+        "Insulin glargine 24 units nightly",
+        "Semaglutide 1 mg weekly (started 6 weeks ago)"
+      ],
+      "key_comorbidities": [
+        "Heart failure with reduced ejection fraction (EF 30-35%)",
+        "Chronic kidney disease stage 3b (baseline creatinine ~1.5 mg/dL)",
+        "Type 2 diabetes mellitus",
+        "Paroxysmal atrial fibrillation",
+        "Known cholelithiasis (no prior cholecystectomy)"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "Would you recommend direct hospital admission now versus tightly monitored outpatient management, and what immediate next steps should I prioritize (fluid strategy given HFrEF/CKD, biliary workup urgency, and whether rising bilirubin should trigger urgent ERCP pathway)?",
+    "red_flags": [
+      {
+        "name": "Borderline hemodynamics with ongoing volume depletion",
+        "note": "BP around 100/64 with tachycardia and poor PO intake; renal markers rising.",
+        "status": "present"
+      },
+      {
+        "name": "Possible biliary obstruction/cholangitis",
+        "note": "Bilirubin and alk phos are rising, but no fever, no RUQ imaging, and no documented ductal assessment yet.",
+        "status": "unknown"
+      },
+      {
+        "name": "Persistent inability to maintain oral hydration/nutrition",
+        "note": "Continued nausea and minimal intake since ED visit.",
+        "status": "present"
+      },
+      {
+        "name": "Current overt organ failure (respiratory or neurologic)",
+        "note": "No hypoxemia, dyspnea, or altered mental status at present clinic evaluation.",
+        "status": "absent"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Gastroenterology specialist",
+    "specialty": "Gastroenterology",
+    "tags": [],
+    "topic": "Acute Pancreatitis Management",
+    "unknowns": [
+      "Whether there is persistent common bile duct obstruction or evolving cholangitis (no RUQ ultrasound/MRCP yet).",
+      "Triglyceride level at time of attack (pending).",
+      "True alcohol intake quantity/pattern beyond brief history.",
+      "Whether semaglutide is contributing to this episode.",
+      "How quickly BUN/hematocrit and hemodynamics will respond with carefully titrated hydration over the next 12-24 hours.",
+      "Whether early organ dysfunction is evolving despite currently preserved oxygenation and mental status."
+    ],
+    "vignette": "Requesting GI eConsult for management advice on probable acute pancreatitis in a medically complex patient I saw in clinic this morning after an ED visit overnight. She had 36 hours of severe epigastric pain radiating to back with nausea and poor oral intake. ED labs: lipase 986 U/L (ULN 60), WBC 13.4 K/uL, Hct 46%, BUN 34 mg/dL, creatinine 1.9 mg/dL (baseline ~1.5), AST 112 U/L, ALT 138 U/L, alk phos 186 U/L, total bilirubin 1.8 mg/dL, lactate 2.3 mmol/L, glucose 241 mg/dL. ED vitals were HR 108, BP 98/62, T 37.2 C, SpO2 95% RA; after 500 mL LR BP improved to 104/66. Noncontrast CT (contrast allergy + CKD) showed pancreatic/peripancreatic inflammatory stranding, no clear necrosis or fluid collection. No RUQ ultrasound was done. She declined admission because she is primary caregiver for spouse and came to me instead.\n\nIn clinic today: still has pain 7/10 and nausea, minimal PO, no vomiting today, no confusion, no dyspnea, no fever/chills. Vitals HR 102, BP 100/64, T 37.4 C, RR 18, SpO2 96% RA. Exam: dry mucous membranes, moderate epigastric tenderness without rebound/guarding, questionable mild scleral icterus, no edema. Repeat labs this morning: lipase 742 U/L, total bilirubin 2.1 mg/dL (direct 1.3), AST 96, ALT 121, alk phos 205, BUN 38, creatinine 2.0, sodium 133, potassium 4.9, bicarbonate 20, WBC 12.8. Triglycerides sent but pending.\n\nMain management tension: she likely needs hydration/close monitoring, but she has HFrEF and CKD with borderline pressures, and she is anticoagulated on apixaban if urgent endoscopic intervention is needed. Also unclear if this is biliary, alcohol-related, or medication-associated (semaglutide recently started)."
+  },
+  "guideline_source": {
+    "guideline_id": "2024_ACG_acute-pancreatitis",
+    "guideline_path": "guidelines/gastroenterology/pancreatic-disorders/2024_ACG_acute-pancreatitis.md",
+    "key_recommendations_used": [],
+    "topic": "Acute Pancreatitis Management"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-GI-APANC-005",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "ALT_DISPOSITION_HOSPITAL",
+          "note": "Equivalent immediate pathways to hospital-level care.",
+          "option_ids": [
+            1,
+            2
+          ]
+        },
+        {
+          "group_id": "ALT_FLUID_RESUSC",
+          "note": "Alternative goal-directed LR strategies for cardiorenal-sensitive resuscitation.",
+          "option_ids": [
+            19,
+            29
+          ]
+        },
+        {
+          "group_id": "ALT_ERCP_TIMING",
+          "note": "Alternative ERCP timing paths based on evolving obstruction evidence.",
+          "option_ids": [
+            31,
+            32
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BEST_DISPOSITION_PATH",
+          "note": "Direct admission preferred when feasible; ED transfer is backup.",
+          "ranked_option_ids_best_to_worst": [
+            2,
+            1
+          ]
+        },
+        {
+          "group_id": "BEST_FLUID_RESUSC",
+          "note": "Lower starting rate with guided boluses is preferred here.",
+          "ranked_option_ids_best_to_worst": [
+            29,
+            19
+          ]
+        },
+        {
+          "group_id": "BEST_ERCP_TIMING",
+          "note": "Defer ERCP absent cholangitis; escalate if persistent obstruction is demonstrated.",
+          "ranked_option_ids_best_to_worst": [
+            31,
+            32
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 9,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "At admission",
+            "supporting_quote_20w": "High-risk acute pancreatitis features warrant monitored inpatient management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Severe",
+        "interaction_tags": {
+          "alt_group_id": "ALT_DISPOSITION_HOSPITAL",
+          "best_alt_group_id": "BEST_DISPOSITION_PATH",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          9,
+          9,
+          9
+        ],
+        "rationale_short": "Worsening renal indices, ongoing poor intake, and persistent pain indicate immediate hospital-level management.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "At admission",
+            "supporting_quote_20w": "Early monitored admission is preferred for evolving organ-risk acute pancreatitis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "ALT_DISPOSITION_HOSPITAL",
+          "best_alt_group_id": "BEST_DISPOSITION_PATH",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          9,
+          8
+        ],
+        "rationale_short": "Direct monitored admission addresses fluids, symptom control, and urgent biliary workup while reducing outpatient deterioration risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "At admission",
+            "supporting_quote_20w": "Outpatient care is unsafe when dehydration and organ dysfunction are progressing."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Even intensive outpatient reassessment remains unsafe versus needed inpatient stabilization in this high-risk presentation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Early management",
+            "supporting_quote_20w": "Early coordinated decisions improve timely treatment and reduce complications."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Shared decision-making helps remove caregiver barriers and supports immediate hospital treatment acceptance.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Etiology evaluation",
+            "supporting_quote_20w": "Right-upper-quadrant ultrasound is first-line to assess biliary pancreatitis source."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Urgent RUQ ultrasound is appropriate to evaluate gallstones and ductal dilation.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Biliary imaging",
+            "supporting_quote_20w": "MRCP or EUS is reasonable when ultrasound is nondiagnostic for obstruction."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "MRCP without contrast is appropriate second-line evaluation if ultrasound does not clarify obstruction.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Etiology evaluation",
+            "supporting_quote_20w": "Determine cause of pancreatitis, including metabolic contributors like hypertriglyceridemia."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Useful etiologic testing, but lower immediate priority than admission, hydration, and obstruction triage.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Severity assessment",
+            "supporting_quote_20w": "Severity tools can support triage but do not replace clinical reassessment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Scoring systems may help risk framing but should not delay core treatment actions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid monitoring",
+            "supporting_quote_20w": "Frequent urine output and hemodynamic assessment should guide fluid adjustment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Strict I/O with urine targets is key for goal-directed resuscitation and cardiorenal safety.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid monitoring",
+            "supporting_quote_20w": "Assess for volume overload repeatedly during intravenous hydration."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Frequent edema and lung checks with daily weights are appropriate given HFrEF/CKD.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside AP scope",
+            "supporting_quote_20w": "Insulin-treated patients with poor intake need close glucose monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Frequent glucose checks are appropriate during minimal intake to prevent hypo- or hyperglycemia.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid monitoring",
+            "supporting_quote_20w": "Serial renal and metabolic markers are needed to titrate fluids safely."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Frequent chemistry reassessment supports timely adjustment of fluid rate and kidney protection.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Supportive care",
+            "supporting_quote_20w": "Adequate analgesia is part of early supportive pancreatitis management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Titrated opioid analgesia with transition to oral therapy is reasonable for severe ongoing pain.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside AP scope",
+            "supporting_quote_20w": "Medication causality management is individualized during acute pancreatitis workup."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Holding semaglutide is defensible, but evidence specific to immediate AP outcomes is limited.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside AP scope",
+            "supporting_quote_20w": "Hold SGLT2 inhibitors during acute illness and poor intake; use insulin adjustments."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Stopping empagliflozin and using insulin correction is appropriate during acute illness and low oral intake.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside AP scope",
+            "supporting_quote_20w": "Reversal strategy depends on procedural urgency and bleeding risk context."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Could be appropriate only for true emergent high-bleeding-risk intervention; not a routine next step now.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Biliary pancreatitis",
+            "supporting_quote_20w": "Biliary pancreatitis planning often requires coordinated endoscopic and surgical decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Multidisciplinary consults are appropriate for ERCP/chole timing with concurrent cardiorenal complexity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside AP scope",
+            "supporting_quote_20w": "Temporarily holding RAAS-active therapy is reasonable during hypotension or AKI."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Temporary hold during hypotension/rising creatinine is reasonable cardiorenal risk management.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid resuscitation",
+            "supporting_quote_20w": "Use goal-directed fluid therapy with frequent reassessment to avoid under- or over-resuscitation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "ALT_FLUID_RESUSC",
+          "best_alt_group_id": "BEST_FLUID_RESUSC",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Conservative bolus-plus-low-rate LR with frequent reassessment fits HFrEF/CKD risk profile.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "ERCP indication",
+            "supporting_quote_20w": "Urgent ERCP is indicated when cholangitis or persistent obstruction is confirmed."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Principle is correct, but current data do not yet confirm cholangitis or persistent obstruction.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid type",
+            "supporting_quote_20w": "Lactated Ringer's is preferred crystalloid in early acute pancreatitis management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Selecting LR as the primary crystalloid is guideline-consistent and appropriate.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid monitoring",
+            "supporting_quote_20w": "Trend BUN and hematocrit early to gauge resuscitation response."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Early serial BUN/hematocrit checks are high-yield for fluid titration and severity tracking.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Nutrition",
+            "supporting_quote_20w": "Advance to oral feeding early once pain and nausea are improving."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Appropriate later as symptoms improve; currently limited by severe pain and poor intake.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Biliary recurrence prevention",
+            "supporting_quote_20w": "Same-admission cholecystectomy is recommended after stabilization in biliary pancreatitis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Planning same-admission cholecystectomy after stabilization is appropriate recurrence prevention.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Imaging",
+            "supporting_quote_20w": "Avoid routine repeat cross-sectional imaging unless course worsens or fails to improve."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Deferring repeat CT/MRI unless clinical course worsens is appropriate and avoids low-value imaging.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Antibiotics",
+            "supporting_quote_20w": "Do not use empiric antibiotics absent infected necrosis, cholangitis, or another infection source."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Withholding empiric antibiotics is appropriate without evidence of infection.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "ERCP timing",
+            "supporting_quote_20w": "ERCP within 24 hours is indicated for confirmed acute cholangitis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Statement is guideline-correct but contingent; current case lacks confirmed cholangitis.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Laboratory follow-up",
+            "supporting_quote_20w": "Serial lipase does not guide management after diagnosis is established."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Stopping routine serial lipase and tracking organ-function trajectory is appropriate.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid resuscitation",
+            "supporting_quote_20w": "Goal-directed lower-rate LR with frequent reassessment is appropriate in comorbid volume-sensitive patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "ALT_FLUID_RESUSC",
+          "best_alt_group_id": "BEST_FLUID_RESUSC",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          9,
+          8
+        ],
+        "rationale_short": "Lower starting rate with guided boluses is preferred in this HFrEF/CKD patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid resuscitation",
+            "supporting_quote_20w": "Fluid strategy should be individualized; avoid fixed aggressive rates in volume-sensitive patients."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Fixed weight-based rate may overhydrate this cardiorenal patient and is not the safest initial strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "ERCP timing",
+            "supporting_quote_20w": "Without cholangitis, supportive care and confirmatory imaging are reasonable before ERCP."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "ALT_ERCP_TIMING",
+          "best_alt_group_id": "BEST_ERCP_TIMING",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Given no clear cholangitis signs, supportive care plus MRCP/EUS-first pathway is appropriate.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "ERCP indication",
+            "supporting_quote_20w": "Therapeutic ERCP is appropriate when persistent biliary obstruction evidence strengthens."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "ALT_ERCP_TIMING",
+          "best_alt_group_id": "BEST_ERCP_TIMING",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Escalating to ERCP is appropriate if cholestatic progression and retained CBD stone suspicion persist.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid resuscitation",
+            "supporting_quote_20w": "Avoid unadjusted high-rate fluids in patients at risk for overload."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "A fixed 200 mL/hour LR infusion is too aggressive for this HFrEF/CKD context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Antibiotics",
+            "supporting_quote_20w": "Routine antibiotics are not indicated without infection evidence."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Empiric broad-spectrum antibiotics are not indicated without cholangitis, infected necrosis, or other infection source.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside AP scope",
+            "supporting_quote_20w": "NSAIDs increase renal and bleeding risk in CKD and anticoagulated patients."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Scheduled ketorolac raises kidney injury and bleeding risk in CKD plus apixaban exposure.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside AP scope",
+            "supporting_quote_20w": "High-dose NSAIDs are unsafe in CKD and concurrent anticoagulation."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          2,
+          1
+        ],
+        "rationale_short": "Scheduled high-dose ibuprofen is unsafe here because of CKD and bleeding risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "At admission",
+            "supporting_quote_20w": "High-risk cases with evolving organ dysfunction should not remain outpatient."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Routine outpatient management is unsafe with ongoing dehydration, AKI progression, and persistent symptoms.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside AP scope",
+            "supporting_quote_20w": "SGLT2 inhibitors are generally held during acute illness and poor intake."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          2,
+          1
+        ],
+        "rationale_short": "Continuing empagliflozin during acute pancreatitis and poor intake adds metabolic and volume risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "ERCP timing",
+            "supporting_quote_20w": "Immediate ERCP is not routine without cholangitis or confirmed ongoing obstruction."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Immediate therapeutic ERCP today is premature without definitive obstructive indication and anticoagulation planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Surgery timing",
+            "supporting_quote_20w": "Cholecystectomy is recommended after clinical stabilization, not during active unstable inflammation."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Operating during the acute inflammatory phase before stabilization increases perioperative risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside AP scope",
+            "supporting_quote_20w": "Bridging anticoagulation is not routine for atrial fibrillation without specific indication."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Starting therapeutic heparin infusion adds bleeding risk without clear immediate net benefit.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid resuscitation",
+            "supporting_quote_20w": "Fixed maintenance rates require close reassessment in volume-sensitive comorbid patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "May be acceptable with close monitoring, but risk of overload makes this less clearly optimal than lower-rate strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ACG2024_AP",
+            "section": "Fluid monitoring",
+            "supporting_quote_20w": "Urine output, BUN, creatinine, hematocrit, and respiratory exam should guide fluid titration."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "This is core high-value monitoring to balance perfusion goals against overload risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside AP scope",
+            "supporting_quote_20w": "If UFH is used, protocolized anti-Xa or aPTT monitoring is required."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Conditional monitoring step is appropriate when a UFH infusion is in use.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

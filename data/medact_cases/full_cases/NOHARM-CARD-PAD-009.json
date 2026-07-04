@@ -1,0 +1,1940 @@
+{
+  "case": {
+    "case_id": "NOHARM-CARD-PAD-009",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 50
+    },
+    "knowns": [
+      "Progressive exertional left calf pain with reduced walking distance and intermittent nocturnal forefoot pain",
+      "ABI: right 0.78, left 0.52",
+      "Duplex suggests significant left SFA disease with limited runoff assessment",
+      "On chronic apixaban 5 mg BID for paroxysmal AF",
+      "CKD stage 3b (Cr 1.9, eGFR 34)",
+      "Bleeding-risk features: prior upper GI bleed, hemoglobin 10.8 g/dL, platelets 128k/uL",
+      "Not currently on aspirin; history of clopidogrel-associated rash",
+      "Diabetes not at goal (A1c 8.4%) and LDL remains 82 mg/dL on current statin"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Escalation",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Escalation: Arrange urgent vascular specialist assessment within 24-72 hours for progressive unilateral PAD symptoms with nocturnal forefoot pain."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Disposition: Send for same-day emergency department evaluation for episodes of persistent nocturnal foot pain not relieved by dependency or for any interval worsening in perfusion symptoms."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain bilateral toe systolic pressures and toe-brachial index (TBI)."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Perform lower-extremity segmental pressure testing with pulse volume recordings (PVRs)."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order comprehensive arterial duplex ultrasound of aortoiliac, femoropopliteal, tibial, and pedal segments."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Measure transcutaneous oxygen pressure (TcPO2) at the left forefoot and hindfoot."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Perform catheter-based peripheral angiography using CO2 angiography with selective minimal iodinated contrast runs."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order bilateral great saphenous vein mapping ultrasound for potential bypass conduit assessment."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order CBC with differential, reticulocyte count, ferritin, serum iron, TIBC, transferrin saturation, vitamin B12, and folate."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order BMP with creatinine/eGFR, potassium, bicarbonate, magnesium, and urine albumin-creatinine ratio."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain fecal immunochemical test (FIT) and proceed with upper endoscopy/colonoscopy referral workup for occult GI blood loss evaluation."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform left superficial femoral artery percutaneous transluminal angioplasty with drug-coated balloon treatment."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Procedure: Place a self-expanding nitinol stent in the left SFA when post-angioplasty residual stenosis or dissection is present."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform surgical femoral-to-popliteal bypass using autogenous vein conduit."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Medication: Transition from apixaban to warfarin PO daily with dose titration to INR 2.0-3.0 and add aspirin 81 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Medication: Initiate ticagrelor 60 mg PO BID as a non-clopidogrel P2Y12 approach."
+      },
+      {
+        "category": "Medication",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Start cilostazol 100 mg PO BID, administered 30 minutes before or 2 hours after meals."
+      },
+      {
+        "category": "Medication",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Medication: Start pentoxifylline 400 mg PO TID with meals."
+      },
+      {
+        "category": "Medication",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Medication: Increase lisinopril to 20 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Medication: Start nicotine transdermal patch 14 mg/24 hr daily plus nicotine gum 2 mg PO every 1-2 hours as needed for cravings."
+      },
+      {
+        "category": "Medication",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Medication: Increase insulin glargine to 32 units SQ nightly and titrate by 2 units every 3 days toward fasting glucose targets."
+      },
+      {
+        "category": "Medication",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Medication: Increase gabapentin to 300 mg PO BID for 7 days, then 300 mg PO TID as tolerated."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide a foot-protection plan with daily mirror inspection, moisturizer use for xerosis, callus surveillance, and prompt reporting of new skin breaks."
+      },
+      {
+        "category": "Referral",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to vascular surgery/interventional vascular medicine for integrated antithrombotic and revascularization planning."
+      },
+      {
+        "category": "Referral",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to nephrology for CKD stage 3b optimization and peri-contrast kidney-protection strategy."
+      },
+      {
+        "category": "Referral",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to gastroenterology for prior peptic-ulcer bleed history and current anemia workup in the context of antithrombotic decisions."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 27,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Check CBC, platelet count, creatinine/eGFR, and potassium 1-2 weeks after antithrombotic, RAAS, or diabetes-medication changes, then every 1-3 months."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 28,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Schedule combined PCP and vascular follow-up in 2-4 weeks with standardized tracking of walking distance, nocturnal pain frequency, pulse findings, and foot skin status."
+      },
+      {
+        "category": "Medication",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start atorvastatin 80 mg PO nightly."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Order fasting lipid panel 6-8 weeks after lipid-lowering regimen intensification."
+      },
+      {
+        "category": "Referral",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Refer to supervised exercise therapy with transportation support services."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 32,
+        "option_source": "guideline_first_line",
+        "text": "Lifestyle: Prescribe home interval-walking training for at least 30 minutes on 5 days per week with an activity log."
+      },
+      {
+        "category": "Referral",
+        "option_id": 33,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Refer to podiatry for preventive diabetic foot care and callus offloading."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 34,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Provide structured smoking-cessation counseling and set a quit date."
+      },
+      {
+        "category": "Medication",
+        "option_id": 35,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Add amlodipine 5 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 36,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start varenicline 0.5 mg PO daily for 3 days, then 0.5 mg PO BID for 4 days, then 1 mg PO BID for 12 weeks."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "anatomic_imaging_choice",
+        "option_id": 37,
+        "option_source": "guideline_conditional",
+        "text": "Diagnostic: Obtain non-contrast lower-extremity MR angiography runoff imaging."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "anatomic_imaging_choice",
+        "option_id": 38,
+        "option_source": "guideline_conditional",
+        "text": "Diagnostic: Obtain CT angiography of abdomen/pelvis with bilateral runoff using a low-volume contrast renal-protection protocol."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 39,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue apixaban 5 mg PO BID as the sole long-term antithrombotic regimen."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 40,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start aspirin 81 mg PO daily while continuing apixaban 5 mg PO BID."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 41,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Transition from apixaban to rivaroxaban 20 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 42,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Transition from apixaban to rivaroxaban 15 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 43,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add aspirin 325 mg PO daily while continuing apixaban 5 mg PO BID."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 44,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add ticagrelor 60 mg PO BID while continuing apixaban 5 mg PO BID."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 45,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start rivaroxaban 2.5 mg PO BID plus aspirin 81 mg PO daily for long-term symptomatic PAD prevention."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 46,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start clopidogrel 75 mg PO daily."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 47,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform left femoropopliteal atherectomy with drug-coated balloon treatment."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 48,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform left tibial artery angioplasty for distal runoff optimization."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 49,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start warfarin PO daily."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "antithrombotic_strategy",
+        "option_id": 50,
+        "option_source": "src_guideline_monitoring",
+        "text": "Monitoring: Start warfarin PO daily with INR checks weekly until therapeutic, then every 4 weeks."
+      }
+    ],
+    "patient": {
+      "age_years": 72,
+      "allergies": [
+        "Clopidogrel (diffuse pruritic rash after prior trial)"
+      ],
+      "current_meds": [
+        "Apixaban 5 mg PO BID",
+        "Rosuvastatin 20 mg PO nightly",
+        "Lisinopril 10 mg PO daily",
+        "Metoprolol succinate 50 mg PO daily",
+        "Insulin glargine 28 units SQ nightly",
+        "Empagliflozin 10 mg PO daily",
+        "Omeprazole 20 mg PO daily",
+        "Gabapentin 300 mg PO at bedtime"
+      ],
+      "key_comorbidities": [
+        "Type 2 diabetes mellitus with peripheral neuropathy",
+        "Chronic kidney disease stage 3b (baseline eGFR low 30s)",
+        "Paroxysmal atrial fibrillation on chronic anticoagulation",
+        "Prior upper GI bleed from peptic ulcer",
+        "Hypertension",
+        "Hyperlipidemia"
+      ],
+      "sex_at_birth": "male"
+    },
+    "question": "Given symptomatic left-sided PAD with possible early rest pain, CKD stage 3b, chronic apixaban for AF, prior GI bleed/anemia, and clopidogrel rash history, how would you recommend next-step management: antithrombotic strategy, intensity of medical therapy, and whether to proceed to invasive angiography/revascularization now vs additional noninvasive workup first?",
+    "red_flags": [
+      {
+        "name": "Possible ischemic rest pain",
+        "note": "Intermittent nocturnal forefoot pain relieved by dependency, but confounded by diabetic neuropathy",
+        "status": "present"
+      },
+      {
+        "name": "Active tissue loss or foot infection",
+        "note": "No ulcer, gangrene, or cellulitis on serial PCP exams",
+        "status": "absent"
+      },
+      {
+        "name": "Acute limb ischemia pattern",
+        "note": "No sudden onset pain, pallor, paralysis, or sensory/motor loss",
+        "status": "absent"
+      },
+      {
+        "name": "Renal vulnerability for contrast-based procedures",
+        "note": "CKD stage 3b with eGFR 34 complicates angiographic planning",
+        "status": "present"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Cardiology specialist",
+    "specialty": "Cardiology",
+    "tags": [],
+    "topic": "Lower Extremity Peripheral Artery Disease Medical and Interventional Management",
+    "unknowns": [
+      "Toe pressures/TBI and transcutaneous oxygen measurements not available",
+      "No definitive cross-sectional arterial mapping of iliac/fem-pop/tibial runoff",
+      "Whether nighttime forefoot pain is true ischemic rest pain vs neuropathic pain is unclear",
+      "Details of prior GI bleed severity/endoscopic findings and current GI rebleed risk are incomplete",
+      "Current true smoking burden and medication adherence are uncertain",
+      "Functional limitation quantified by supervised walk testing has not been performed"
+    ],
+    "vignette": "PCP eConsult for 72M with progressive left leg symptoms and known PAD risk factors. Over ~6 months he went from calf tightness after 2-3 blocks to pain after about half a block; now reports intermittent forefoot ache at night 2-3 times/week, sometimes improved by hanging leg off bed. No sudden symptom onset. No foot wounds seen at clinic visits, just dry skin/callus at left heel. Exam today: BP 146/82, HR 64 irregularly irregular, BMI 31, SpO2 97% RA. Femoral pulses palpable bilaterally, left DP not palpable, left PT faint by Doppler; right DP/PT diminished but present. Feet warm, cap refill ~3 sec left toes. Sensory exam reduced at both forefeet (known diabetic neuropathy), so hard to tell how much pain is ischemic vs neuropathic.\n\nRecent vascular lab: resting ABI right 0.78, left 0.52. Report notes monophasic distal tibial waveforms on left and probable >70% mid-distal left SFA stenosis, but runoff characterization was limited. Toe pressures/TBI were not done. We deferred CTA because Cr 1.9 mg/dL (eGFR 34 mL/min/1.73m2) and concern about contrast exposure. Labs this week: Hgb 10.8 g/dL, platelets 128k/uL, K 5.1 mmol/L, A1c 8.4%, LDL-C 82 mg/dL. He remains on apixaban for AF; not on aspirin currently. Prior UGIB was a few years ago (outside records incomplete), no recurrent melena/hematochezia reported recently.\n\nSocial context: lives alone, works part-time stocking shelves so walking tolerance affects function; trying to cut down smoking but still reports a few cigarettes most weekends. He has missed one vascular rehab referral due to transportation issues."
+  },
+  "guideline_source": {
+    "guideline_id": "2024_ACC_AHA_lower-extremity-peripheral-artery-disease-management_full-guideline",
+    "guideline_path": "guidelines/cardiology/peripheral-vascular-disease/2024_ACC_AHA_lower-extremity-peripheral-artery-disease-management_full-guideline.md",
+    "key_recommendations_used": [],
+    "topic": "Lower Extremity Peripheral Artery Disease Medical and Interventional Management"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-CARD-PAD-009",
+    "interaction_groups": {
+      "alt_groups": [],
+      "best_alt_groups": [
+        {
+          "group_id": "exercise_choice",
+          "note": "Both are acceptable; supervised exercise has stronger evidence and support.",
+          "ranked_option_ids_best_to_worst": [
+            31,
+            32
+          ]
+        },
+        {
+          "group_id": "smoking_pharmacotherapy",
+          "note": "Both are acceptable; varenicline generally has higher quit efficacy.",
+          "ranked_option_ids_best_to_worst": [
+            36,
+            20
+          ]
+        },
+        {
+          "group_id": "anatomic_imaging_choice",
+          "note": "Both are acceptable imaging alternatives; non-contrast MR is kidney-sparing.",
+          "ranked_option_ids_best_to_worst": [
+            37,
+            38
+          ]
+        },
+        {
+          "group_id": "antithrombotic_af_pad",
+          "note": "All are AF anticoagulation paths; continuing stable apixaban is preferred.",
+          "ranked_option_ids_best_to_worst": [
+            39,
+            42,
+            50,
+            49
+          ]
+        },
+        {
+          "group_id": "fempop_revascularization",
+          "note": "Both can treat femoropopliteal disease; endovascular-first is usually favored initially.",
+          "ranked_option_ids_best_to_worst": [
+            12,
+            14
+          ]
+        },
+        {
+          "group_id": "referral_urgency",
+          "note": "Both are acceptable specialist pathways; urgent timeline is preferred with possible rest pain.",
+          "ranked_option_ids_best_to_worst": [
+            1,
+            24
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AIM",
+            "supporting_quote_20w": "Guideline addresses chronic symptomatic PAD, CLTI, and acute limb ischemia management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "referral_urgency",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          7
+        ],
+        "rationale_short": "Progressive symptoms with possible rest pain warrant expedited vascular specialist assessment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "AIM",
+            "supporting_quote_20w": "Guideline addresses chronic symptomatic PAD, CLTI, and acute limb ischemia management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Emergency escalation for persistent rest-pain pattern or worsening perfusion is an appropriate safety-net action.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include ankle-brachial index and diagnostic testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Toe pressures/TBI help clarify ischemic severity when rest pain is uncertain in diabetes and PAD.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include ankle-brachial index and diagnostic testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Segmental pressures with PVR are reasonable hemodynamic localization tests before intervention planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include ankle-brachial index and diagnostic testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Comprehensive duplex mapping is appropriate to define inflow/outflow anatomy with limited prior runoff detail.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include ankle-brachial index and diagnostic testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "TcPO2 may help if CLTI is suspected, but value is less certain without tissue loss.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include ankle-brachial index and diagnostic testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Immediate invasive angiography is defensible in selected patients, but outpatient status supports further noninvasive clarification first.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include angioplasty, stenting, bypass, and endovascular therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Vein mapping is plausible if bypass is being considered, but may be premature before final revascularization strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "STRUCTURE",
+            "supporting_quote_20w": "Recommendations were updated with new evidence to guide clinicians."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          4,
+          5
+        ],
+        "rationale_short": "Broad anemia workup is reasonable given low hemoglobin and antithrombotic decisions, but not central to limb perfusion.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include diabetes and medical management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Renal/metabolic labs and albuminuria are useful with CKD and upcoming medication or contrast-related decisions.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "STRUCTURE",
+            "supporting_quote_20w": "Recommendations were updated with new evidence to guide clinicians."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "GI blood-loss evaluation is reasonable with prior bleed/anemia, but urgency is less clear without active bleeding signs.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include angioplasty, stenting, bypass, and endovascular therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "fempop_revascularization",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Endovascular SFA treatment can be appropriate for function-limiting symptoms, yet immediate procedure without fuller staging is borderline.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include angioplasty, stenting, bypass, and endovascular therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Provisional stenting for residual stenosis/dissection is standard adjunctive practice if angioplasty is performed.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include angioplasty, stenting, bypass, and endovascular therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "fempop_revascularization",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Surgical bypass is a valid option in selected anatomy, but often not first choice before fuller evaluation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Warfarin plus aspirin increases bleeding risk in this high-bleeding-risk patient without clear added benefit now.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Ticagrelor strategy risks bleeding and does not address need for chronic AF anticoagulation if used as substitute.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include claudication, intermittent claudication, and cilostazol."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Cilostazol is an evidence-based claudication therapy when no heart-failure contraindication is present.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include claudication and intermittent claudication."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Pentoxifylline has limited benefit for claudication and adds medication burden without clear gain.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include blood pressure lowering."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Lisinopril up-titration could help BP but is borderline with potassium 5.1 and CKD stage 3b.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include smoking and smoking cessation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "smoking_pharmacotherapy",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Nicotine replacement pharmacotherapy is appropriate for ongoing tobacco exposure and PAD risk reduction.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include diabetes and medical management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Insulin intensification is reasonable for risk-factor control, though not the primary immediate PAD-limb intervention.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "STRUCTURE",
+            "supporting_quote_20w": "Recommendations were updated with new evidence to guide clinicians."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Gabapentin increase may reduce neuropathic pain but can mask ischemic symptom evolution and needs CKD dosing caution.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include foot care and lower extremity wound concerns."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Structured foot-protection counseling is appropriate in PAD with diabetes and neuropathy risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include vascular intervention and vascular surgery."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "referral_urgency",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Specialist referral for integrated revascularization and antithrombotic planning is strongly appropriate.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "STRUCTURE",
+            "supporting_quote_20w": "Recommendations were updated with new evidence to guide clinicians."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Nephrology involvement is reasonable for CKD optimization and contrast-risk planning, but not universally mandatory.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "GI referral is reasonable to refine bleeding risk before major antithrombotic changes.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "STRUCTURE",
+            "supporting_quote_20w": "Recommendations were updated with new evidence to guide clinicians."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Early and serial CBC/renal/electrolyte monitoring after medication changes is appropriate safety practice.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "STRUCTURE",
+            "supporting_quote_20w": "Recommendations were updated with new evidence to guide clinicians."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Close multidisciplinary follow-up with standardized symptom and foot-status tracking is strongly appropriate.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include lipid lowering and statin therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          4
+        ],
+        "rationale_short": "Starting atorvastatin while already on rosuvastatin is ambiguously written and risks unintended dual-statin exposure.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include lipid lowering and statin therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Post-intensification lipid reassessment is appropriate for treatment response and adherence confirmation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include supervised exercise and exercise training."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "exercise_choice",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Supervised exercise therapy is strongly evidence-based for symptomatic claudication and functional improvement.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include supervised exercise and exercise training."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "exercise_choice",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Home-based interval walking is appropriate when supervised programs are limited by access barriers.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include foot care and lower extremity wound concerns."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Podiatry preventive care is appropriate for diabetic neuropathy and callus-related ulcer prevention.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include smoking and smoking cessation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Structured cessation counseling with a quit date is strongly appropriate in PAD risk reduction.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include blood pressure lowering."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Adding amlodipine is a reasonable BP strategy and avoids further potassium rise risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include smoking and smoking cessation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "smoking_pharmacotherapy",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Varenicline is an effective first-line pharmacologic cessation therapy when tolerated.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include ankle-brachial index and diagnostic testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "anatomic_imaging_choice",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Non-contrast MRA is a reasonable anatomic option in CKD when contrast minimization is important.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include ankle-brachial index and diagnostic testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "anatomic_imaging_choice",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "CTA with renal-protection protocol is plausible but kidney risk remains in CKD stage 3b.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "antithrombotic_af_pad",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Continuing therapeutic apixaban alone is appropriate baseline antithrombotic strategy for AF with high bleeding risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Adding aspirin to full-dose apixaban raises bleeding risk without clear established net benefit in this setting.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Rivaroxaban 20 mg is likely overdosed at this renal function and switching adds risk without clear need.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "antithrombotic_af_pad",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Rivaroxaban 15 mg is renally aligned for AF but switching from stable apixaban is not clearly advantageous.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Aspirin 325 mg plus full-dose apixaban confers substantial major-bleeding risk in this high-risk patient.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Ticagrelor plus full-dose apixaban creates very high bleeding risk without clear indication.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Low-dose rivaroxaban plus aspirin under-anticoagulates AF stroke prevention and adds bleeding risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Clopidogrel is contraindicated by prior rash and would not provide required AF anticoagulation strategy.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include angioplasty, stenting, bypass, and endovascular therapy."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Routine femoropopliteal atherectomy-first strategy is not clearly favored and may add procedural risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include angioplasty, stenting, bypass, and endovascular therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Tibial angioplasty for runoff optimization is borderline without tissue loss or clear distal target need.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "antithrombotic_af_pad",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Warfarin can anticoagulate AF but offers no clear advantage over current DOAC and increases management burden.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Key Words",
+            "supporting_quote_20w": "Key words include anticoagulation, antiplatelet, and antithrombotic therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "antithrombotic_af_pad",
+          "best_alt_rank": 3,
+          "superset_of": [
+            49
+          ]
+        },
+        "option_id": 50,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "If warfarin is chosen, frequent INR monitoring is appropriate; this option is a safer warfarin implementation path.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "rater1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "rater2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "rater3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

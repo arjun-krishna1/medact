@@ -1,0 +1,1983 @@
+{
+  "case": {
+    "case_id": "NOHARM-NEPH-CKDMG-002",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 50
+    },
+    "knowns": [
+      "Creatinine increased from 1.12 to 1.62 mg/dL over ~12 months (eGFRcr now 31 mL/min/1.73 m2).",
+      "Albuminuria is persistent and near severe range (ACR 286 then 338 mg/g).",
+      "Repeated mild hyperkalemia is present (K 5.2-5.4 mmol/L).",
+      "Bicarbonate is low-normal to mildly low at 20 mmol/L.",
+      "Orthostatic BP drop is documented with symptoms (108/64 sitting to 92/58 standing).",
+      "Microscopic hematuria present on two urinalyses (5-10 RBC/hpf).",
+      "Patient is on ACE inhibitor + mineralocorticoid receptor antagonist + SGLT2 inhibitor plus loop diuretic.",
+      "Intermittent NSAID use and potassium-based salt substitute exposure are ongoing."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Diagnostic",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat basic metabolic panel, magnesium, phosphorus, albumin, and BUN/creatinine in 3-7 days after any medication adjustment."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain first-morning urine albumin-creatinine ratio and urine protein-creatinine ratio on the same sample."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Send urine microscopy with phase-contrast evaluation for dysmorphic RBCs and casts."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order renal and bladder ultrasound with post-void residual measurement."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform standardized orthostatic vitals (supine 5 minutes, then standing at 1 and 3 minutes with BP and heart rate)."
+      },
+      {
+        "category": "Other",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Other: Calculate 2-year and 5-year Kidney Failure Risk Equation (KFRE) using age, sex, eGFR, and UACR and document risk stratum."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Schedule in-person medication and symptom follow-up within 1-2 weeks, then again at 4-6 weeks after initial changes."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Counseling: Complete structured medication reconciliation covering all prescribed drugs, OTC agents, supplements, and salt substitutes at each visit."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Counseling: Instruct complete avoidance of ibuprofen and other oral NSAIDs for pain self-management."
+      },
+      {
+        "category": "Medication",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Medication: Start acetaminophen 650 mg PO every 8 hours as needed for knee pain (maximum 3,000 mg/day)."
+      },
+      {
+        "category": "Medication",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Medication: Start diclofenac 1% topical gel, apply 2 g topically to the affected knee four times daily as needed."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Counseling: Stop potassium-based salt substitute and review food-label potassium additives during diet counseling."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acei_strategy",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Medication: Reduce lisinopril from 20 mg PO daily to 10 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "mra_strategy",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Medication: Reduce spironolactone from 25 mg PO daily to 12.5 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "mra_strategy",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Medication: Discontinue spironolactone 25 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Medication: Start patiromer 8.4 g PO daily, titrating by 8.4 g at weekly intervals based on serum potassium."
+      },
+      {
+        "category": "Medication",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Start sodium zirconium cyclosilicate 10 g PO three times daily for 48 hours, then 5-10 g PO daily maintenance based on potassium."
+      },
+      {
+        "category": "Medication",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Medication: Reduce furosemide from 40 mg PO daily to 20 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold amlodipine 5 mg PO daily and reassess seated/standing blood pressure over 1-2 weeks."
+      },
+      {
+        "category": "Medication",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Medication: Continue empagliflozin 10 mg PO daily with ongoing renal and volume-status monitoring."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide a sick-day medication plan to hold lisinopril, spironolactone, empagliflozin, and metformin during vomiting, diarrhea, poor oral intake, or acute illness."
+      },
+      {
+        "category": "Medication",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Medication: Start sodium bicarbonate 650 mg PO twice daily and titrate to serum bicarbonate 22-26 mmol/L."
+      },
+      {
+        "category": "Referral",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to nephrology for evaluation within 2-4 weeks for progressive CKD with albuminuria, hyperkalemia, and hematuria."
+      },
+      {
+        "category": "Referral",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to urology for cystoscopy-based lower urinary tract evaluation for persistent microscopic hematuria."
+      },
+      {
+        "category": "Referral",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to cardiology or heart-failure clinic for coordinated adjustment of HFpEF and AF regimens during kidney function decline."
+      },
+      {
+        "category": "Referral",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to renal dietitian and social work/community health resources for transportation support and food-access planning."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 27,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Track home seated and standing BP twice daily, daily weights, daily dizziness episodes, and weekly medication adherence review; obtain BMP (including potassium and bicarbonate) and creatinine weekly for 2 weeks after changes, then every 2-4 weeks for 3 months."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 28,
+        "option_source": "blind_generation",
+        "text": "Escalation: Send for emergency evaluation for syncope, persistent symptomatic SBP below 90 mmHg, serum potassium 6.0 mmol/L or higher, new ECG changes, rapidly rising creatinine, or inability to maintain oral intake."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Order serum cystatin C and report eGFRcr-cys using the CKD-EPI creatinine-cystatin equation."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Repeat first-morning urine albumin-creatinine ratio in 3 months to assess albuminuria trajectory."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Document CKD classification as CGA stage G3bA3 in the problem list."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 32,
+        "option_source": "guideline_first_line",
+        "text": "Lifestyle: Set sodium intake target to less than 2 g/day with reduced ultraprocessed food intake."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 33,
+        "option_source": "guideline_first_line",
+        "text": "Lifestyle: Set protein intake target near 0.8 g/kg/day with renal nutrition guidance."
+      },
+      {
+        "category": "Medication",
+        "option_id": 34,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Continue atorvastatin 40 mg PO nightly."
+      },
+      {
+        "category": "Medication",
+        "option_id": 35,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Continue metformin ER 500 mg PO twice daily while eGFR remains at least 30 mL/min/1.73 m2."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "apixaban_dose",
+        "option_id": 36,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Continue apixaban 5 mg PO twice daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acei_strategy",
+        "option_id": 37,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue lisinopril 20 mg PO daily with close reassessment of orthostatic symptoms and potassium."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acei_strategy",
+        "option_id": 38,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Temporarily hold lisinopril 20 mg PO daily for 7 days, then repeat labs before restarting."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "mra_strategy",
+        "option_id": 39,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue spironolactone 25 mg PO daily with close potassium reassessment."
+      },
+      {
+        "category": "Medication",
+        "option_id": 40,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Increase furosemide from 40 mg PO daily to 40 mg PO twice daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "apixaban_dose",
+        "option_id": 41,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Reduce apixaban to 2.5 mg PO twice daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "mra_strategy",
+        "option_id": 42,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Increase spironolactone from 25 mg PO daily to 50 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 43,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add losartan 50 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 44,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start naproxen 500 mg PO twice daily for knee pain."
+      },
+      {
+        "category": "Medication",
+        "option_id": 45,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start finerenone 10 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 46,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Intensify antihypertensive therapy to target systolic blood pressure below 120 mmHg."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 47,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform CT urography with and without IV contrast."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 48,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform ultrasound-guided percutaneous native kidney biopsy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acei_strategy",
+        "option_id": 49,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Increase lisinopril from 20 mg PO daily to 30 mg PO daily."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 50,
+        "option_source": "src_guideline_monitoring",
+        "text": "Monitoring: Check serum creatinine and serum potassium within 1 week after lisinopril dose increase."
+      }
+    ],
+    "patient": {
+      "age_years": 78,
+      "allergies": [
+        "Trimethoprim-sulfamethoxazole (rash)",
+        "Penicillin (hives)"
+      ],
+      "current_meds": [
+        "Lisinopril 20 mg PO daily",
+        "Spironolactone 25 mg PO daily",
+        "Empagliflozin 10 mg PO daily",
+        "Metformin ER 500 mg PO twice daily",
+        "Furosemide 40 mg PO daily",
+        "Amlodipine 5 mg PO daily",
+        "Apixaban 5 mg PO twice daily",
+        "Atorvastatin 40 mg PO nightly",
+        "Semaglutide 0.5 mg SC weekly",
+        "Ibuprofen 400 mg PO up to three times daily as needed (self-directed OTC use)"
+      ],
+      "key_comorbidities": [
+        "Type 2 diabetes mellitus",
+        "Hypertension",
+        "Heart failure with preserved ejection fraction",
+        "Persistent atrial fibrillation on anticoagulation",
+        "Class II obesity with recent weight loss",
+        "Osteoarthritis"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "Please advise on CKD risk stratification and next diagnostic steps (including whether to obtain cystatin C-based GFR and hematuria workup), and how to prioritize/adjust ACEi-MRA-SGLT2i-diuretic therapy in the setting of orthostatic symptoms and recurrent mild hyperkalemia without losing kidney/cardiovascular protection.",
+    "red_flags": [
+      {
+        "name": "Progressive decline in kidney function",
+        "note": "eGFRcr decline from ~49 to 31 mL/min/1.73 m2 over ~12 months exceeds expected variability.",
+        "status": "present"
+      },
+      {
+        "name": "Hyperkalemia while on RAAS-active regimen",
+        "note": "Persistent potassium 5.2-5.4 mmol/L while on lisinopril and spironolactone.",
+        "status": "present"
+      },
+      {
+        "name": "Possible glomerular source hematuria",
+        "note": "Microscopic hematuria present, but no phase-contrast urine microscopy/cast assessment yet.",
+        "status": "unknown"
+      },
+      {
+        "name": "Current uremic or volume-overload symptoms",
+        "note": "No nausea, confusion, dyspnea, edema, or other overt decompensation symptoms reported.",
+        "status": "absent"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Nephrology specialist",
+    "specialty": "Nephrology",
+    "tags": [
+      "CKD progression",
+      "albuminuria",
+      "hyperkalemia risk",
+      "polypharmacy",
+      "orthostatic hypotension"
+    ],
+    "topic": "CKD Evaluation, Risk Stratification, and Management",
+    "unknowns": [
+      "Cystatin C and eGFRcr-cys have not been measured.",
+      "No kidney ultrasound has been done to assess size, cortical thinning, or obstruction.",
+      "No urine microscopy for dysmorphic RBCs/casts has been documented.",
+      "No serologic workup has been performed (e.g., ANA/complements/SPEP/free light chains).",
+      "First-morning confirmatory ACR has not been obtained; current ACR values are random samples.",
+      "No formal kidney failure risk calculation has been documented in chart."
+    ],
+    "vignette": "78F in continuity primary care with worsening kidney function and med-balancing issues. Over ~12 months creatinine rose 1.12 -> 1.31 -> 1.48 -> 1.62 mg/dL (current eGFRcr 31 mL/min/1.73 m2). Urine ACR was 286 mg/g 3 months ago and 338 mg/g on repeat random sample this month. UA x2 showed 1+ protein and 5-10 RBC/hpf, nitrite/LE negative, no gross hematuria. Potassium has been 5.2-5.4 mmol/L on repeat checks; bicarbonate 20 mmol/L, BUN 34 mg/dL, phosphorus 4.7 mg/dL, calcium 8.9 mg/dL, hemoglobin 10.8 g/dL (normocytic), A1c 7.4%. BP today 108/64 sitting and 92/58 standing with lightheadedness; home SBP usually 110s-120s. She has T2DM, HTN, HFpEF, and persistent AF on apixaban. We are trying to keep kidney/cardiac protective meds on board (ACEi + MRA + SGLT2i), but she has recurrent borderline hyperkalemia and orthostasis. She also continues intermittent OTC ibuprofen for knee pain despite counseling and recently started a potassium-based salt substitute for \u201clow sodium\u201d diet. Weight down 8 kg over 10 months (part intentional after semaglutide, part unclear due reduced appetite). No edema, dyspnea, dysuria, flank pain, or confusion. Lives alone, limited transportation, and diet quality is inconsistent (often canned foods). I am unsure how much is true CKD progression vs hemodynamic/medication effect vs another renal process given persistent microscopic hematuria."
+  },
+  "guideline_source": {
+    "guideline_id": "2024_KDIGO_ckd-evaluation-management",
+    "guideline_path": "guidelines/nephrology/ckd-core-and-risk-stratification/2024_KDIGO_ckd-evaluation-management.md",
+    "key_recommendations_used": [],
+    "topic": "CKD Evaluation, Risk Stratification, and Management"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-NEPH-CKDMG-002",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG_ANALGESIA",
+          "note": "Analgesic alternatives",
+          "option_ids": [
+            10,
+            11
+          ]
+        },
+        {
+          "group_id": "AG_ACEI_STRATEGY",
+          "note": "Mutually exclusive ACE inhibitor strategies",
+          "option_ids": [
+            13,
+            37,
+            38,
+            49
+          ]
+        },
+        {
+          "group_id": "AG_MRA_STRATEGY",
+          "note": "Mutually exclusive MRA strategies",
+          "option_ids": [
+            14,
+            15,
+            39,
+            42
+          ]
+        },
+        {
+          "group_id": "AG_K_BINDER",
+          "note": "Potassium binder alternatives",
+          "option_ids": [
+            16,
+            17
+          ]
+        },
+        {
+          "group_id": "AG_APIXABAN_DOSE",
+          "note": "Mutually exclusive apixaban dose options",
+          "option_ids": [
+            36,
+            41
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "AG_ANALGESIA",
+          "note": "Prefer non-NSAID systemic option first",
+          "ranked_option_ids_best_to_worst": [
+            10,
+            11
+          ]
+        },
+        {
+          "group_id": "AG_ACEI_STRATEGY",
+          "note": "Balance protection vs orthostasis and hyperkalemia risk",
+          "ranked_option_ids_best_to_worst": [
+            13,
+            37,
+            38,
+            49
+          ]
+        },
+        {
+          "group_id": "AG_MRA_STRATEGY",
+          "note": "Deintensification favored under recurrent hyperkalemia",
+          "ranked_option_ids_best_to_worst": [
+            15,
+            14,
+            39,
+            42
+          ]
+        },
+        {
+          "group_id": "AG_K_BINDER",
+          "note": "Chronic gentler binder strategy preferred",
+          "ranked_option_ids_best_to_worst": [
+            16,
+            17
+          ]
+        },
+        {
+          "group_id": "AG_APIXABAN_DOSE",
+          "note": "Maintain standard dose unless formal reduction criteria met",
+          "ranked_option_ids_best_to_worst": [
+            36,
+            41
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Early chemistry reassessment after medication changes is high-value in progressive CKD with recurrent hyperkalemia.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "First-morning protein quantification improves precision of albuminuria-based risk staging.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Sediment review helps distinguish glomerular hematuria from nonglomerular causes during CKD progression workup.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Kidney and bladder ultrasound is an appropriate first structural test in unexplained CKD decline and hematuria.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Standardized orthostatic vitals are necessary to safely balance antihypertensive and diuretic intensity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "KFRE quantifies near-term kidney failure risk and guides referral urgency and monitoring frequency.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Short-interval in-person reassessment reduces risk after multi-drug cardiorenal adjustments.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Repeated structured medication reconciliation is central because OTC and diet exposures are active contributors.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          9,
+          8
+        ],
+        "rationale_short": "Stopping oral NSAIDs removes ongoing nephrotoxic and hyperkalemia-promoting exposure.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_ANALGESIA",
+          "best_alt_group_id": "AG_ANALGESIA",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Acetaminophen is a safer analgesic substitute than continued oral NSAID use in CKD.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_ANALGESIA",
+          "best_alt_group_id": "AG_ANALGESIA",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Topical diclofenac has lower systemic exposure than oral NSAIDs but still warrants caution in CKD.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Removing potassium salt substitutes directly addresses a reversible hyperkalemia driver.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACEI_STRATEGY",
+          "best_alt_group_id": "AG_ACEI_STRATEGY",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "ACE inhibitor dose reduction is a reasonable compromise when orthostasis and potassium burden are clinically relevant.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_MRA_STRATEGY",
+          "best_alt_group_id": "AG_MRA_STRATEGY",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Reducing spironolactone can lower potassium risk while preserving partial cardiorenal benefit.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_MRA_STRATEGY",
+          "best_alt_group_id": "AG_MRA_STRATEGY",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Stopping spironolactone provides the strongest immediate reduction in recurrent hyperkalemia risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_K_BINDER",
+          "best_alt_group_id": "AG_K_BINDER",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Patiromer is a reasonable strategy to control potassium and maintain protective therapies.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_K_BINDER",
+          "best_alt_group_id": "AG_K_BINDER",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Sodium zirconium cyclosilicate may help but loading intensity may exceed need for mild chronic hyperkalemia.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Lowering loop diuretic may worsen potassium control and can destabilize cardiorenal status.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Temporarily holding amlodipine is reasonable for symptomatic orthostatic hypotension.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Continuing SGLT2 inhibitor preserves kidney and cardiovascular benefit when closely monitored.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "A sick-day plan reduces AKI and electrolyte risk during intercurrent illness.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Bicarbonate repletion is reasonable with persistent low bicarbonate near treatment threshold.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Progressive G3bA3 CKD with hyperkalemia and hematuria merits timely nephrology involvement.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          7,
+          6
+        ],
+        "rationale_short": "Urology evaluation may be warranted for persistent microscopic hematuria but timing depends on overall risk pathway.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Cardiology comanagement can help but is not mandatory as a first nephrology-directed step.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Dietitian and social support are high-impact for potassium/sodium intake and follow-up reliability.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Tight short-term monitoring is appropriate after multiple hemodynamic and potassium-sensitive interventions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          9,
+          9,
+          8
+        ],
+        "rationale_short": "Clear emergency thresholds are essential to prevent serious arrhythmic, hemodynamic, and AKI complications.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Cystatin C-based estimation improves GFR staging confidence in older adults with changing creatinine.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Planned repeat first-morning ACR tracks trajectory and treatment response over time.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Explicit CGA staging supports risk communication, referral criteria, and longitudinal care planning.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Sodium restriction supports BP control and reduces processed-food burden in CKD self-management.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Moderate protein intake target is appropriate for CKD progression risk mitigation.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Statin continuation supports cardiovascular risk reduction in high-risk CKD phenotype.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Metformin continuation is reasonable at current eGFR with close surveillance for decline or acute illness.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_APIXABAN_DOSE",
+          "best_alt_group_id": "AG_APIXABAN_DOSE",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Current dosing remains appropriate given available dose-reduction criteria information.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACEI_STRATEGY",
+          "best_alt_group_id": "AG_ACEI_STRATEGY",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Continuing full-dose ACE inhibitor may preserve benefit but may prolong orthostatic and hyperkalemia symptoms.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACEI_STRATEGY",
+          "best_alt_group_id": "AG_ACEI_STRATEGY",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Short ACE inhibitor hold can help stabilization but risks temporary loss of protective effects.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_MRA_STRATEGY",
+          "best_alt_group_id": "AG_MRA_STRATEGY",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Continuing current steroidal MRA despite recurrent hyperkalemia may be feasible only with intensified mitigation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Escalating loop dose without congestion signs may worsen orthostasis and functional status.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_APIXABAN_DOSE",
+          "best_alt_group_id": "AG_APIXABAN_DOSE",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Dose reduction appears unsupported by listed criteria and may increase stroke risk in AF.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_MRA_STRATEGY",
+          "best_alt_group_id": "AG_MRA_STRATEGY",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          2
+        ],
+        "rationale_short": "Increasing spironolactone in recurrent hyperkalemia and orthostasis creates substantial immediate safety risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Adding ARB to ACE inhibitor creates dual RAAS blockade with high hyperkalemia and AKI risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "High-dose oral naproxen is unsafe in this CKD/hyperkalemia context and undermines kidney protection goals.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          1,
+          2
+        ],
+        "rationale_short": "Adding finerenone on top of current MRA strategy in recurrent hyperkalemia is high-risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          2,
+          1
+        ],
+        "rationale_short": "More aggressive BP lowering despite symptomatic orthostasis risks falls, syncope, and kidney hypoperfusion.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Contrast CT urography is not first-line here and adds nephrotoxic exposure risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          4
+        ],
+        "rationale_short": "Kidney biopsy could be useful in select scenarios but is not the immediate next step before less invasive workup.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACEI_STRATEGY",
+          "best_alt_group_id": "AG_ACEI_STRATEGY",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Increasing ACE inhibitor dose in current orthostatic and hyperkalemia profile is unsafe.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "KDIGO 2024 CKD",
+            "supporting_quote_20w": "Individualize CKD evaluation, mitigate harms, and monitor kidney function and potassium with therapy changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 50,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "If RAAS dose is increased, early creatinine and potassium checks are mandatory for safety.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

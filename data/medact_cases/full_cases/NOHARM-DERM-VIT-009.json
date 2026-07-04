@@ -1,0 +1,1754 @@
+{
+  "case": {
+    "case_id": "NOHARM-DERM-VIT-009",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 44
+    },
+    "knowns": [
+      "Progressive hypopigmented/depigmented patches over 7-8 months involving face, hands, and chest",
+      "Peri-orbital and peri-oral involvement present",
+      "KOH scraping from chest lesion was negative",
+      "No pruritus or pain reported",
+      "Type 2 diabetes with A1c 8.8% and fasting glucose 184 mg/dL",
+      "Primary open-angle glaucoma on latanoprost",
+      "Hashimoto hypothyroidism with TSH 5.7 mIU/L and free T4 0.9 ng/dL",
+      "Urine pregnancy test negative today; patient planning pregnancy within a year",
+      "Vitals: BP 144/86, HR 78, BMI 32.6"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Diagnostic",
+        "option_id": 1,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Perform a Wood's lamp examination of facial, acral, and chest lesions to assess accentuation of depigmentation and lesion borders."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 2,
+        "option_source": "guideline_conditional",
+        "text": "Diagnostic: Perform dermoscopy of representative lesions on face, hands, and chest to evaluate perifollicular pigment patterns and border morphology."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 3,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Complete a full skin exam including scalp, eyebrows/lashes, oral mucosa, genital/perianal skin, and nails to map disease extent."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "guideline_conditional",
+        "text": "Diagnostic: Repeat KOH microscopy from the chest lesion and send fungal culture from skin scrapings."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "guideline_conditional",
+        "text": "Diagnostic: Obtain a 3-4 mm punch biopsy from an active lesion edge with H&E plus melanocyte-focused stains (Fontana-Masson and Melan-A or SOX10)."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 6,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Capture standardized baseline clinical photographs of all affected sites under consistent lighting for serial comparison."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 7,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Record baseline body surface area involvement and vitiligo severity metrics (VASI or VETF) and repeat at follow-up visits."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order thyroid testing panel including TSH, free T4, anti-thyroid peroxidase antibody, and anti-thyroglobulin antibody."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order micronutrient evaluation with vitamin B12, methylmalonic acid, folate, ferritin, and 25-hydroxy vitamin D."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 10,
+        "option_source": "guideline_conditional",
+        "text": "Diagnostic: Order autoimmune screening with ANA and celiac serologies (tissue transglutaminase IgA plus total IgA)."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "facial_topical_strategy",
+        "option_id": 11,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start tacrolimus 0.1% ointment, apply a thin layer to peri-oral and peri-orbital lesions twice daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "facial_topical_strategy",
+        "option_id": 12,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start pimecrolimus 1% cream, apply to facial/periocular lesions twice daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "facial_topical_strategy",
+        "option_id": 13,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Use hydrocortisone 2.5% ointment topically to periocular lesions twice daily for 14 days, then once daily on weekends."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "nonfacial_steroid_intensity",
+        "option_id": 14,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start mometasone furoate 0.1% cream, apply once daily to non-facial lesions 5 days per week."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "nonfacial_steroid_intensity",
+        "option_id": 15,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start clobetasol propionate 0.05% ointment, apply once daily to dorsal hand lesions Monday through Friday for 6 weeks."
+      },
+      {
+        "category": "Medication",
+        "option_id": 16,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Add calcipotriene 0.005% cream, apply to trunk and extremity lesions twice daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 17,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start ruxolitinib 1.5% cream, apply to affected nonsegmental vitiligo areas twice daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 18,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start ketoconazole 2% cream, apply to the chest lesion twice daily for 2-4 weeks."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "phototherapy_modality",
+        "option_id": 19,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Initiate narrowband UVB phototherapy 2-3 sessions per week with protocol-based dose escalation."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "phototherapy_modality",
+        "option_id": 20,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Initiate targeted 308-nm excimer laser therapy 2-3 sessions per week for localized facial and hand lesions."
+      },
+      {
+        "category": "Referral",
+        "option_id": 21,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Refer to dermatology for diagnostic confirmation, subtype classification, and comprehensive treatment planning."
+      },
+      {
+        "category": "Referral",
+        "option_id": 22,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Refer to a phototherapy-capable dermatology center for NB-UVB or excimer treatment access."
+      },
+      {
+        "category": "Referral",
+        "option_id": 23,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Refer to ophthalmology for co-management while treating peri-orbital lesions in a patient with open-angle glaucoma."
+      },
+      {
+        "category": "Referral",
+        "option_id": 24,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Refer for preconception consultation to align dermatologic medication strategy with pregnancy planning."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Check intraocular pressure at baseline and every 6-8 weeks during periocular topical anti-inflammatory treatment."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 26,
+        "option_source": "guideline_conditional",
+        "text": "Monitoring: If systemic immunosuppressive therapy is used, monitor CBC, CMP, fasting lipids, and urine pregnancy testing every 4-8 weeks."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 27,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Schedule in-person reassessment in 6-8 weeks to review lesion spread, repigmentation response, and treatment tolerability."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 28,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Instruct monthly patient self-photography of fixed lesions with consistent distance and lighting for serial review."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Provide structured counseling on expected repigmentation timelines, chronic relapsing course, and daily application adherence targets."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Lifestyle: Recommend daily broad-spectrum SPF 50+ sunscreen to exposed depigmented areas plus UV-protective clothing and hats."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Discuss camouflage strategies including high-coverage cosmetic concealers and self-tanning products for visible lesions."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 32,
+        "option_source": "blind_generation",
+        "text": "Escalation: Arrange same-day urgent ophthalmology evaluation or emergency care for any new eye pain, photophobia, or acute vision change during treatment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "facial_topical_strategy",
+        "option_id": 33,
+        "text": "Medication: Start tacrolimus 0.1% ointment, apply a thin layer to peri-orbital and peri-oral lesions twice daily for 12 weeks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "nonfacial_steroid_intensity",
+        "option_id": 34,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start mometasone furoate 0.1% cream, apply to hand and chest lesions twice daily every day for 12 weeks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "systemic_strategy",
+        "option_id": 35,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start dexamethasone 4 mg by mouth on two consecutive days each week for 12 weeks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "systemic_strategy",
+        "option_id": 36,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start prednisone 40 mg by mouth daily for 14 days, then taper over 4 weeks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "systemic_strategy",
+        "option_id": 37,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start methotrexate 15 mg by mouth once weekly plus folic acid 1 mg by mouth daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "systemic_strategy",
+        "option_id": 38,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start tofacitinib 5 mg by mouth twice daily."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "surgical_repigmentation",
+        "option_id": 39,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform punch grafting for dorsal hand depigmented patches."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "surgical_repigmentation",
+        "option_id": 40,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform melanocyte-keratinocyte transplantation for peri-oral and peri-orbital patches."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "phototherapy_modality",
+        "option_id": 41,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Initiate oral psoralen plus UVA photochemotherapy 2-3 sessions per week."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 42,
+        "option_source": "guideline_conditional",
+        "text": "Monitoring: Obtain baseline and monthly fasting glucose checks during oral corticosteroid therapy."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 43,
+        "option_source": "guideline_conditional",
+        "text": "Monitoring: Obtain baseline TB and hepatitis screening, CBC, CMP, lipid panel, and monthly urine pregnancy testing before and during systemic JAK therapy."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 44,
+        "option_source": "blind_generation",
+        "text": "Disposition: Continue outpatient management with coordinated dermatology, ophthalmology, and primary care follow-through."
+      }
+    ],
+    "patient": {
+      "age_years": 36,
+      "allergies": [
+        "Trimethoprim-sulfamethoxazole (hives)"
+      ],
+      "current_meds": [
+        "Metformin ER 1000 mg by mouth twice daily",
+        "Insulin glargine 22 units subcutaneous nightly",
+        "Levothyroxine 125 mcg by mouth every morning",
+        "Latanoprost 0.005% ophthalmic solution, 1 drop each eye nightly",
+        "Lisinopril 10 mg by mouth daily"
+      ],
+      "key_comorbidities": [
+        "Type 2 diabetes mellitus",
+        "Hashimoto hypothyroidism",
+        "Primary open-angle glaucoma",
+        "Atopic dermatitis (intermittent flares)"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "Can you help confirm whether this is vitiligo vs another hypopigmenting disorder, and recommend a first-line regimen that is safe with peri-ocular involvement, glaucoma, poorly controlled diabetes, and near-term pregnancy planning (including whether/when to use calcineurin inhibitor vs topical steroid vs referral for phototherapy)?",
+    "red_flags": [
+      {
+        "name": "Rapid extension of lesions",
+        "note": "New acral and facial lesions appeared over the last ~2 months per patient report.",
+        "status": "present"
+      },
+      {
+        "name": "Peri-ocular disease with glaucoma",
+        "note": "Lesions near eyelids in a patient with known glaucoma create treatment-safety concern.",
+        "status": "present"
+      },
+      {
+        "name": "Ocular inflammatory symptoms",
+        "note": "Patient denies eye pain, redness, and photophobia.",
+        "status": "absent"
+      },
+      {
+        "name": "Mucosal/genital depigmentation",
+        "note": "Not examined in current primary care visit.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Dermatology specialist",
+    "specialty": "Dermatology",
+    "tags": [
+      "progressive-depigmentation",
+      "facial-and-acral-involvement",
+      "diabetes",
+      "glaucoma",
+      "pregnancy-planning"
+    ],
+    "topic": "Vitiligo Diagnosis and Treatment",
+    "unknowns": [
+      "Wood's lamp findings are unavailable",
+      "Exact body surface area involvement and activity score were not formally measured",
+      "Whether leukotrichia is truly present is unclear",
+      "Mucosal/genital involvement has not been assessed",
+      "Family history of vitiligo/autoimmune disease is incomplete",
+      "Presence of Koebner phenomenon is not documented",
+      "Patient preference and feasibility for frequent phototherapy visits are not established"
+    ],
+    "vignette": "36F in primary care with 7-8 months of progressive light patches, initially on dorsal fingers then around mouth/eyes and one patch upper chest. She has skin type V and is very distressed by contrast; now wearing makeup daily and avoiding in-person work presentations. No pain or itch. Tried OTC clotrimazole for 4 weeks and then triamcinolone 0.1% cream from urgent care for 10 days without clear change. Exam today: multiple sharply demarcated hypopigmented to depigmented macules/patches (about 0.5-3 cm) on peri-oral, peri-orbital, dorsal MCP/PIP areas, and upper chest; chest lesion has a less crisp border than hand/face lesions. I do not have Wood's lamp in clinic. No clear scale on exam, KOH from chest scraping was negative. Possible subtle lightening of right eyebrow hairs but not definite.\n\nComorbidity context complicating treatment choices: open-angle glaucoma with peri-orbital lesions (concern about potent topical steroid near eyes), and diabetes is not at goal (A1c 8.8%). She is also trying to conceive in the next year and is not on contraception; urine hCG in clinic today negative. Vitals: BP 144/86, HR 78, BMI 32.6, afebrile. Recent labs: A1c 8.8%, fasting glucose 184 mg/dL, TSH 5.7 mIU/L, free T4 0.9 ng/dL, CBC normal (Hgb 12.9 g/dL, WBC 6.4 K/uL), CMP normal, B12 248 pg/mL (borderline low). She denies eye pain, photophobia, or hearing changes. No full mucosal/genital skin exam done in primary care."
+  },
+  "guideline_source": {
+    "guideline_id": "2021_BAD_vitiligo-management",
+    "guideline_path": "guidelines/dermatology/pigmentary-disorders/2021_BAD_vitiligo-management.md",
+    "key_recommendations_used": [],
+    "topic": "Vitiligo Diagnosis and Treatment"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-DERM-VIT-009",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG_facial_tacrolimus",
+          "note": "Equivalent tacrolimus facial regimens; select one.",
+          "option_ids": [
+            11,
+            33
+          ]
+        },
+        {
+          "group_id": "AG_nonfacial_steroid_intensity",
+          "note": "Alternative non-facial steroid intensity choices; avoid combining.",
+          "option_ids": [
+            14,
+            15
+          ]
+        },
+        {
+          "group_id": "AG_phototherapy_modality",
+          "note": "Alternative phototherapy modalities; select based on distribution and access.",
+          "option_ids": [
+            19,
+            20
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BG_facial_topical",
+          "note": "Facial/periocular topical strategy ranking.",
+          "ranked_option_ids_best_to_worst": [
+            11,
+            33,
+            12,
+            13
+          ]
+        },
+        {
+          "group_id": "BG_nonfacial_steroid",
+          "note": "Non-facial steroid strategy ranking.",
+          "ranked_option_ids_best_to_worst": [
+            14,
+            15,
+            34
+          ]
+        },
+        {
+          "group_id": "BG_phototherapy",
+          "note": "Phototherapy modality ranking.",
+          "ranked_option_ids_best_to_worst": [
+            19,
+            20,
+            41
+          ]
+        },
+        {
+          "group_id": "BG_systemic",
+          "note": "Relative systemic strategy ranking in this comorbidity context.",
+          "ranked_option_ids_best_to_worst": [
+            35,
+            36,
+            38,
+            37
+          ]
+        },
+        {
+          "group_id": "BG_surgery",
+          "note": "Surgical repigmentation options ranked; both currently unsuitable.",
+          "ranked_option_ids_best_to_worst": [
+            39,
+            40
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Scope",
+            "supporting_quote_20w": "Diagnostic pathways are not the core focus of this management guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Wood's lamp can help confirm extent and borders, but guideline-level direction is limited.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Scope",
+            "supporting_quote_20w": "No strong formal recommendation for dermoscopy in routine vitiligo management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Reasonable adjunct test, but not central to first-line management decisions in this case.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Assessment",
+            "supporting_quote_20w": "Extent and site involvement should be documented to guide treatment planning."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Full site mapping supports phenotype confirmation, baseline staging, and treatment targeting.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Knowns",
+            "supporting_quote_20w": "Initial KOH was negative and no clear scale was present."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          3
+        ],
+        "rationale_short": "Repeat fungal workup has limited yield but can be considered for the less-crisp chest lesion.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Scope",
+            "supporting_quote_20w": "Histologic confirmation is not routinely required in classic presentations."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Biopsy is reasonable if diagnostic uncertainty persists, especially for atypical border morphology.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Monitoring",
+            "supporting_quote_20w": "Objective serial documentation is needed to assess progression and response."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Baseline standardized photos improve follow-up reliability in progressive cosmetically significant disease.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Outcome measures",
+            "supporting_quote_20w": "Validated scoring should be used when tracking treatment outcomes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "VASI/VETF baseline and interval reassessment supports objective escalation decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Knowns",
+            "supporting_quote_20w": "Patient already has Hashimoto disease with mildly abnormal thyroid labs."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Targeted thyroid reassessment is reasonable; broad repeat antibody testing is lower yield.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Investigations",
+            "supporting_quote_20w": "Routine broad laboratory panels are not emphasized for vitiligo management."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Low-value testing may delay effective treatment and add unnecessary downstream work.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Investigations",
+            "supporting_quote_20w": "No routine recommendation for ANA or celiac serology in typical vitiligo."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          2,
+          3
+        ],
+        "rationale_short": "Routine ANA/celiac screening here is unlikely to change management and may prompt false-positive cascades.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Topical calcineurin inhibitors",
+            "supporting_quote_20w": "Tacrolimus 0.1% twice daily is supported for facial vitiligo."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_facial_tacrolimus",
+          "best_alt_group_id": "BG_facial_topical",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Best first-line facial/periocular strategy given glaucoma and steroid-sparing needs.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Topical calcineurin inhibitors",
+            "supporting_quote_20w": "Calcineurin inhibitors are useful steroid-sparing agents on sensitive sites."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_facial_topical",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Reasonable alternative facial steroid-sparing therapy, but generally less preferred than tacrolimus 0.1%.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Topical corticosteroids",
+            "supporting_quote_20w": "Steroids can be used cautiously on sensitive areas for limited duration."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_facial_topical",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Short low-potency periocular steroid is possible, but glaucoma context favors calcineurin-first strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Topical corticosteroids",
+            "supporting_quote_20w": "Potent topical corticosteroids are recommended for localized non-facial vitiligo."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_nonfacial_steroid_intensity",
+          "best_alt_group_id": "BG_nonfacial_steroid",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Strong non-facial first-line option with safer intermittent schedule.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Topical corticosteroids",
+            "supporting_quote_20w": "Very potent agents may be used on limited areas with monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_nonfacial_steroid_intensity",
+          "best_alt_group_id": "BG_nonfacial_steroid",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Acceptable focused acral option, but higher potency and narrower-use profile than mometasone plan.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Adjunctive therapy",
+            "supporting_quote_20w": "Vitamin D analogues have weaker evidence than primary first-line treatments."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "Potential adjunct, but not a core first-line anchor in this presentation.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Evidence timeframe",
+            "supporting_quote_20w": "Guideline evidence predates newer JAK topical approvals."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          4
+        ],
+        "rationale_short": "May help, but near-term pregnancy planning and older evidence base increase uncertainty.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Knowns",
+            "supporting_quote_20w": "Negative KOH and non-scaly lesions make dermatophyte treatment low-yield."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          3
+        ],
+        "rationale_short": "Antifungal treatment is unlikely to address likely vitiligo and delays effective care.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Phototherapy",
+            "supporting_quote_20w": "NB-UVB is a recommended phototherapy modality for active vitiligo."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_phototherapy_modality",
+          "best_alt_group_id": "BG_phototherapy",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Preferred broader-field phototherapy option for progressive multi-site disease.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Phototherapy",
+            "supporting_quote_20w": "Targeted 308-nm treatment is useful for selected localized areas."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_phototherapy_modality",
+          "best_alt_group_id": "BG_phototherapy",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Good option for focal facial/hand lesions if access and logistics permit.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Purpose",
+            "supporting_quote_20w": "Guideline intended for primary and secondary care with specialist support."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Dermatology confirmation and treatment planning are strongly indicated in this complex context.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Phototherapy access",
+            "supporting_quote_20w": "Phototherapy should be delivered in appropriate specialist-capable settings."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Practical referral step to enable evidence-based light therapy options.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Knowns",
+            "supporting_quote_20w": "Peri-orbital disease exists in a patient with known open-angle glaucoma."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Ophthalmology co-management lowers safety risk when periocular anti-inflammatory treatment is needed.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Knowns",
+            "supporting_quote_20w": "Patient plans pregnancy within a year and is not on contraception."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Preconception medication planning is important before escalating beyond topicals.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Comorbidity",
+            "supporting_quote_20w": "Existing glaucoma increases concern for periocular anti-inflammatory therapy adverse effects."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "IOP surveillance is prudent in this glaucoma patient when periocular treatment is used.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Systemic therapy safety",
+            "supporting_quote_20w": "Systemic immunosuppressive treatment requires routine laboratory and pregnancy monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Conditional but appropriate safety framework if systemic immunosuppression is selected.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Follow-up",
+            "supporting_quote_20w": "Regular reassessment is needed to evaluate response and adjust treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Timely in-person reassessment is necessary in active, visible, progressive disease.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Monitoring",
+            "supporting_quote_20w": "Consistent serial imaging supports objective trend assessment between visits."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Patient self-photography can improve continuity between scheduled visits.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Patient information",
+            "supporting_quote_20w": "Counseling on expectations and adherence is integral to management success."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Expectation-setting and adherence counseling directly affect treatment persistence and distress.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "General measures",
+            "supporting_quote_20w": "Photoprotection should be advised for depigmented skin."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Sunscreen and UV-protective behavior are standard supportive measures.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Psychosocial support",
+            "supporting_quote_20w": "Cosmetic camouflage can improve quality of life in visible vitiligo."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Camouflage counseling addresses immediate functional and social burden.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Red flags",
+            "supporting_quote_20w": "Eye pain, photophobia, or acute visual change should prompt urgent eye evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Essential safety-net instruction given periocular disease and ocular comorbidity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Topical calcineurin inhibitors",
+            "supporting_quote_20w": "Tacrolimus facial regimen is guideline-supported as steroid-sparing therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_facial_tacrolimus",
+          "best_alt_group_id": "BG_facial_topical",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Equivalent practical variant of tacrolimus-first facial treatment strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Topical corticosteroid safety",
+            "supporting_quote_20w": "Use should balance efficacy with skin adverse-effect risk and review intervals."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_nonfacial_steroid",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Twice-daily continuous 12-week potent steroid schedule is excessive and increases toxicity risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Knowns",
+            "supporting_quote_20w": "Poorly controlled diabetes raises steroid-related metabolic risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_systemic",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Oral mini-pulse steroid may arrest activity in select severe cases, but comorbidity profile makes risk-benefit uncertain.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Knowns",
+            "supporting_quote_20w": "A1c 8.8% and glaucoma increase risk from high-dose systemic prednisone."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_systemic",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "High-dose daily prednisone carries substantial metabolic and ocular risk in this patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Knowns",
+            "supporting_quote_20w": "Patient is planning pregnancy within one year and not on contraception."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_systemic",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Methotrexate is teratogenic and inappropriate with near-term conception planning.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Evidence scope",
+            "supporting_quote_20w": "Systemic JAK therapy is outside core 2021 BAD first-line recommendations."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_systemic",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Systemic tofacitinib has safety and reproductive concerns and is not first-line here.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Surgery prerequisites",
+            "supporting_quote_20w": "Surgical repigmentation is reserved for stable refractory vitiligo."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_surgery",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Disease is currently progressive, so punch grafting is premature.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Surgery prerequisites",
+            "supporting_quote_20w": "Cellular grafting is considered after stability and failed medical therapy."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_surgery",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Transplant approach is not appropriate before establishing disease stability.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BAD2021",
+            "section": "Phototherapy",
+            "supporting_quote_20w": "NB-UVB is generally preferred over PUVA for vitiligo treatment."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG_phototherapy",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Oral PUVA has less favorable risk profile and is not preferred in this setting.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Knowns",
+            "supporting_quote_20w": "Diabetes is poorly controlled, increasing risk during oral corticosteroid exposure."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Glucose monitoring is essential if oral corticosteroids are used.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "SAFETY",
+            "section": "Systemic JAK monitoring",
+            "supporting_quote_20w": "Baseline infection, hematologic, metabolic, and pregnancy monitoring is required for systemic JAK use."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "If systemic JAK is pursued, this monitoring bundle is appropriate safety practice.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "CASE_CONTEXT",
+            "section": "Setting",
+            "supporting_quote_20w": "Outpatient coordinated follow-through is feasible and matches current clinical status."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Coordinated outpatient management is appropriate with planned specialist linkage and close follow-up.",
+        "score_range": 0
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "rater1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "rater2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "rater3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

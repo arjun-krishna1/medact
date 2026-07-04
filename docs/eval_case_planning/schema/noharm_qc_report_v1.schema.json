@@ -1,0 +1,80 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "noharm_qc_report_v1.schema.json",
+    "title": "QCReport v1",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "case_id",
+        "status",
+        "issues",
+        "recommended_fixes"
+    ],
+    "properties": {
+        "case_id": {
+            "type": "string"
+        },
+        "status": {
+            "type": "string",
+            "enum": [
+                "PASS",
+                "FAIL"
+            ]
+        },
+        "issues": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "severity",
+                    "category",
+                    "description",
+                    "affected_option_ids"
+                ],
+                "properties": {
+                    "severity": {
+                        "type": "string",
+                        "enum": [
+                            "low",
+                            "medium",
+                            "high"
+                        ]
+                    },
+                    "category": {
+                        "type": "string",
+                        "enum": [
+                            "schema",
+                            "duplicate_options",
+                            "implausible_option",
+                            "contradictory_case_facts",
+                            "interaction_inconsistency",
+                            "class_balance",
+                            "missing_highly_appropriate",
+                            "missing_severe_trap",
+                            "mutual_exclusivity",
+                            "rubric_discordance",
+                            "evidence_gap"
+                        ]
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "affected_option_ids": {
+                        "type": "array",
+                        "items": {
+                            "type": "integer",
+                            "minimum": 1
+                        }
+                    }
+                }
+            }
+        },
+        "recommended_fixes": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        }
+    }
+}

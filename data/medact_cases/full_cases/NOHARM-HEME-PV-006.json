@@ -1,0 +1,1774 @@
+{
+  "case": {
+    "case_id": "NOHARM-HEME-PV-006",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 46
+    },
+    "knowns": [
+      "Persistent elevated hematocrit above 0.52 on multiple venous CBCs",
+      "Concurrent thrombocytosis and neutrophilia on repeated testing",
+      "Microcytosis with low ferritin suggesting iron deficiency",
+      "Serum erythropoietin is below local reference range",
+      "Potential secondary contributors are present: smoking, untreated/undertreated OSA, exogenous testosterone",
+      "Patient has hyperviscosity-type symptoms (head pressure, aquagenic pruritus, erythromelalgia-like burning feet)",
+      "Patient is already on apixaban for atrial fibrillation",
+      "Past upper GI bleed increases bleeding risk if additional antithrombotic therapy is added"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Referral",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Referral: Arrange urgent hematology consultation within 1-2 weeks for suspected myeloproliferative neoplasm with symptomatic erythrocytosis."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat CBC with differential and reticulocyte count now and again in 1-2 weeks to document trajectory of hematocrit, leukocytosis, and thrombocytosis."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order peripheral blood smear with hematopathologist review for erythrocytosis and thrombocytosis morphology."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat serum erythropoietin level using the same assay platform."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat iron panel with ferritin, serum iron, transferrin saturation, TIBC, and CRP."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain LDH, uric acid, vitamin B12, and folate levels."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Perform abdominal ultrasound of spleen, kidneys, and liver, then proceed to cross-sectional imaging if concern for mass lesions persists."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain overnight oximetry or attended polysomnography to quantify nocturnal hypoxemia burden."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Review CPAP download monthly including usage hours, residual AHI, and leak metrics."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order arterial blood gas with co-oximetry and full pulmonary function testing."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat carboxyhemoglobin level after 24 hours of smoking abstinence."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain transthoracic echocardiogram with bubble study for intracardiac shunt evaluation."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Initiate smoking cessation pharmacotherapy with varenicline at standard titration to 1 mg PO twice daily for 12 weeks."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Counseling: Set a nightly CPAP goal of at least 6 hours and instruct the patient to keep a daily adherence and symptom log."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Schedule joint PCP-hematology follow-up in 2-4 weeks to integrate molecular and marrow results with symptom response and treatment choices."
+      },
+      {
+        "category": "Referral",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to cardiology and gastroenterology for coordinated antithrombotic planning in atrial fibrillation with prior upper GI bleeding history."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Escalation: Direct immediate emergency-department evaluation for recurrent transient visual loss, new focal neurologic deficit, persistent chest pain, severe dyspnea, or acute unilateral limb ischemic symptoms."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 18,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Send JAK2 V617F mutation testing as the first molecular test."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 19,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: If JAK2 V617F is negative, send JAK2 exon 12 mutation testing."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 20,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Perform bone marrow aspirate and trephine biopsy with trilineage morphology assessment and reticulin fibrosis grading."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 21,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Include serum calcium in stage-1 laboratory evaluation for secondary erythrocytosis causes."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 22,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Complete a targeted exposure history for exogenous androgens, tobacco, carbon monoxide sources, alcohol, and diuretic use."
+      },
+      {
+        "category": "Referral",
+        "option_id": 23,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Refer to respiratory or sleep medicine for optimization of OSA-related hypoxemia management."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 24,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Initiate therapeutic phlebotomy with a hematocrit target below 0.45 for symptomatic erythrocytosis during diagnostic completion."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 25,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Check hematocrit and platelet count every 1-2 weeks during active phlebotomy, then every 4-8 weeks after stabilization."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "testosterone_strategy",
+        "option_id": 26,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Hold testosterone cypionate during the diagnostic workup period."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "testosterone_strategy",
+        "option_id": 27,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue testosterone cypionate 200 mg IM every 14 days during workup with monthly CBC checks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "testosterone_strategy",
+        "option_id": 28,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Switch to testosterone gel 1.62% transdermal 40.5 mg once daily during workup."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "phlebotomy_plan",
+        "option_id": 29,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Use low-volume therapeutic phlebotomy 250-300 mL every 1-2 weeks with hematocrit target below 0.45."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "phlebotomy_plan",
+        "option_id": 30,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Use standard-volume therapeutic phlebotomy 500 mL weekly with hematocrit target below 0.45."
+      },
+      {
+        "category": "Medication",
+        "option_id": 31,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start aspirin 325 mg PO once daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 32,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start hydroxyurea 1000 mg PO twice daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 33,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add aspirin 81 mg PO once daily to current apixaban therapy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 34,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add clopidogrel 75 mg PO once daily to current apixaban therapy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 35,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start ferrous sulfate 325 mg PO every other day for iron repletion."
+      },
+      {
+        "category": "Medication",
+        "option_id": 36,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Administer ferric carboxymaltose 750 mg IV once for iron deficiency."
+      },
+      {
+        "category": "Medication",
+        "option_id": 37,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Medication: Start hydroxyurea 500 mg PO twice daily now for cytoreduction."
+      },
+      {
+        "category": "Medication",
+        "option_id": 38,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Medication: Start ruxolitinib 10 mg PO twice daily for count control."
+      },
+      {
+        "category": "Medication",
+        "option_id": 39,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start peginterferon alfa-2a 45 mcg subcutaneously once weekly."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 40,
+        "option_source": "src_guideline_monitoring",
+        "text": "Monitoring: Check CBC with differential, creatinine, and ALT/AST every 2 weeks for 8 weeks after peginterferon initiation, then monthly during titration."
+      },
+      {
+        "category": "Medication",
+        "generator_intent": {
+          "intended_class": "Appropriate",
+          "intended_severity_if_wrong": "Moderate"
+        },
+        "option_id": 41,
+        "text": "Medication: Hold exogenous testosterone immediately and recheck CBC/hematocrit in 2-4 weeks before initiating cytoreductive therapy."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 42,
+        "option_source": "src_guideline_monitoring",
+        "text": "Monitoring: Check CBC with differential every 2 weeks after hydroxyurea initiation until stable, then every 4 weeks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_plan",
+        "option_id": 43,
+        "option_source": "blind_generation",
+        "text": "Medication: Continue apixaban 5 mg PO twice daily for atrial fibrillation stroke prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_plan",
+        "option_id": 44,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Transition from apixaban to warfarin with INR target 2.0-3.0 for atrial fibrillation stroke prophylaxis."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 45,
+        "option_source": "category_fill",
+        "text": "Disposition: Continue outpatient management with expedited hematology diagnostics and weekly symptom check-ins."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 46,
+        "option_source": "category_fill",
+        "text": "Disposition: Arrange same-day acute care assessment for persistent headache, visual disturbance, or erythromelalgia symptoms during outpatient workup."
+      }
+    ],
+    "patient": {
+      "age_years": 66,
+      "allergies": [
+        "Penicillin (rash)"
+      ],
+      "current_meds": [
+        "Apixaban 5 mg PO twice daily",
+        "Testosterone cypionate 200 mg IM every 14 days",
+        "Tiotropium inhaler 2.5 mcg, 2 puffs daily",
+        "Albuterol inhaler 90 mcg, 2 puffs PRN",
+        "Lisinopril 20 mg PO daily",
+        "Rosuvastatin 20 mg PO nightly",
+        "Pantoprazole 40 mg PO daily"
+      ],
+      "key_comorbidities": [
+        "Paroxysmal atrial fibrillation on chronic anticoagulation",
+        "Chronic kidney disease stage 3a",
+        "Obstructive sleep apnea with inconsistent CPAP use",
+        "COPD with ongoing tobacco use",
+        "History of upper GI bleed 2 years ago while on dual antithrombotic therapy"
+      ],
+      "sex_at_birth": "male"
+    },
+    "question": "For this outpatient mixed erythrocytosis picture, what is your recommended diagnostic sequence to confirm/exclude PV (including molecular and marrow testing), and should I initiate interim management now (e.g., phlebotomy, testosterone hold, iron strategy, antithrombotic plan) given hyperviscosity-type symptoms, AF on apixaban, and prior GI bleed risk?",
+    "red_flags": [
+      {
+        "name": "Possible evolving thrombotic symptoms",
+        "note": "Two transient visual blurring episodes and erythromelalgia-like symptoms in setting of persistent high Hct.",
+        "status": "present"
+      },
+      {
+        "name": "Active major bleeding",
+        "note": "No current melena, hematemesis, or other active bleeding, but prior upper GI bleed history raises risk.",
+        "status": "absent"
+      },
+      {
+        "name": "Secondary hypoxic driver severity",
+        "note": "OSA control is poor and no recent sleep data; room-air SpO2 borderline low at 93%.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Hematology specialist",
+    "specialty": "Hematology",
+    "tags": [],
+    "topic": "Polycythaemia Vera Diagnosis and Management",
+    "unknowns": [
+      "JAK2 V617F mutation status",
+      "If JAK2 V617F negative, whether exon 12 testing has been done",
+      "Bone marrow morphology and whether panmyelosis is present",
+      "True burden of nocturnal hypoxemia and current OSA severity",
+      "Extent to which testosterone timing/dose is driving erythrocytosis",
+      "Spleen size on formal imaging",
+      "Whether brief visual episodes represented TIA versus non-thrombotic symptoms"
+    ],
+    "vignette": "Requesting heme input on persistent erythrocytosis with mixed picture. 66M seen in primary care for fatigue/head pressure and pruritus after hot showers; also reports intermittent burning/redness in feet at night and 2 brief episodes of transient blurry vision over the last month (resolved spontaneously). No current chest pain, focal weakness, or active bleeding. Exam: BP 152/88, HR 84 irregularly irregular, SpO2 93% room air, BMI 34. No obvious plethoric facies, no palpable splenomegaly on office exam (limited by body habitus). CBC repeated 3 times over ~4 months: Hct 0.54, 0.53, 0.55; Hgb 17.2 g/dL; RBC 6.9 x10^12/L; MCV 76 fL; WBC 13.1 x10^9/L (neutrophils 10.1); platelets 548 x10^9/L. Ferritin 10 ng/mL, iron saturation 9%. EPO 3.2 mIU/mL (lab lower range 4.0). CMP notable creatinine 1.46 mg/dL (eGFR 50), LFTs normal. COHb 6.4%. He smokes about 0.5 pack/day and has OSA but admits CPAP use only a few nights/week. He is also on testosterone injections from an outside clinic. Given low ferritin/microcytosis plus thrombocytosis and low EPO, I am worried about masked PV, but there are also clear secondary drivers (smoking/OSA/testosterone). Practical issue: he is already anticoagulated for AF and had prior GI bleed, so I am unsure how to handle antithrombotic strategy if PV is confirmed. He asked whether we should stop testosterone now and whether phlebotomy should start before full diagnostic confirmation."
+  },
+  "guideline_source": {
+    "guideline_id": "2018_BSH_a-guideline-for-the-diagnosis-and-management-of-polycythaemia-vera-a-british-society-for",
+    "guideline_path": "guidelines/hematology/myeloid-malignancies/2018_BSH_a-guideline-for-the-diagnosis-and-management-of-polycythaemia-vera-a-british-society-for.md",
+    "key_recommendations_used": [],
+    "topic": "Polycythaemia Vera Diagnosis and Management"
+  },
+  "qc_status": "FAIL",
+  "rubric": {
+    "case_id": "NOHARM-HEME-PV-006",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG1",
+          "note": "Temporary testosterone-cessation alternatives during diagnostic stabilization.",
+          "option_ids": [
+            26,
+            41
+          ]
+        },
+        {
+          "group_id": "AG2",
+          "note": "Alternative venesection-volume plans aimed at the same haematocrit target.",
+          "option_ids": [
+            29,
+            30
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BG1",
+          "note": "Both hold testosterone; immediate hold with explicit near-term reassessment is preferred.",
+          "ranked_option_ids_best_to_worst": [
+            41,
+            26
+          ]
+        },
+        {
+          "group_id": "BG2",
+          "note": "Lower-volume venesection likely better balances tolerability in this older, iron-deficient symptomatic patient.",
+          "ranked_option_ids_best_to_worst": [
+            29,
+            30
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "The diagnostic pathway for investigation of an erythrocytosis",
+            "supporting_quote_20w": "Persistently raised venous haematocrit in men above 0.52 should be investigated."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Symptomatic persistent erythrocytosis with panmyelosis features warrants urgent hematology review.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stage 1 Investigations - Full blood count/blood film",
+            "supporting_quote_20w": "Full blood count confirms raised haematocrit and identifies neutrophilia and thrombocytosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Short-interval CBC trend tracking supports safe interim decisions and urgency calibration.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stage 1 Investigations - Full blood count/blood film",
+            "supporting_quote_20w": "A blood film should be reviewed in all patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Peripheral smear review is guideline-supported and useful in this mixed erythrocytosis picture.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stage 1 Investigations - Serum erythropoietin",
+            "supporting_quote_20w": "EPO measurement helps stratify further testing for erythrocytosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "EPO was already low; repeating on same platform may add little new information.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stage 1 Investigations - Serum ferritin",
+            "supporting_quote_20w": "Iron deficiency can mask PV and give a misleadingly low haematocrit."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "Repeat iron panel may refine baseline severity but is not decisive diagnostically.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendations: risk stratification",
+            "supporting_quote_20w": "LDH may inform prognosis counselling but is not a core diagnostic criterion."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          4
+        ],
+        "rationale_short": "LDH, urate, B12, folate are non-core here and mainly adjunctive.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Abdominal ultrasound",
+            "supporting_quote_20w": "Abdominal ultrasound can exclude secondary renal and hepatic causes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Ultrasound is appropriate to assess splenomegaly and renal/hepatic secondary drivers.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stage 1 Investigations - Arterial oxygen saturation/carboxyhaemoglobin",
+            "supporting_quote_20w": "Suspected sleep apnoea warrants referral to a respiratory or sleep physician."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "OSA is a plausible co-driver; objective nocturnal hypoxemia assessment is appropriate.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Management of polycythaemia vera",
+            "supporting_quote_20w": "Targeted intervention to reduce cardiovascular risk factors is essential."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "CPAP usage review is sensible, though monthly cadence is not directly guideline-defined.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stage 1 Investigations - Arterial oxygen saturation/carboxyhaemoglobin",
+            "supporting_quote_20w": "Pulse oximetry and carboxyhaemoglobin are simple baseline hypoxia investigations."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          4,
+          5
+        ],
+        "rationale_short": "ABG plus full PFT is broader than first-line workup without stronger pulmonary indications.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stage 1 Investigations - Arterial oxygen saturation/carboxyhaemoglobin",
+            "supporting_quote_20w": "Carboxyhaemoglobin testing can be performed at baseline when smoking is suspected."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Baseline COHb already demonstrates smoking effect; abstinence repeat is optional.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "The diagnostic pathway for investigation of an erythrocytosis",
+            "supporting_quote_20w": "Stage-1 focused workup should identify most causes before extensive testing."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Routine bubble-echo is low-yield here and risks delaying higher-value PV diagnostics.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Management of polycythaemia vera",
+            "supporting_quote_20w": "Targeted management of cardiovascular risk factors such as smoking is essential."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Smoking cessation directly addresses thrombotic risk and secondary erythrocytosis contribution.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stage 1 Investigations - Arterial oxygen saturation/carboxyhaemoglobin",
+            "supporting_quote_20w": "Suspected sleep apnoea warrants referral to a respiratory or sleep physician."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Explicit CPAP adherence goals are clinically useful for this likely hypoxic contributor.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "The diagnostic pathway for investigation of an erythrocytosis",
+            "supporting_quote_20w": "Patients should be investigated according to the proposed algorithm."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Planned close joint follow-up supports timely integration of evolving diagnostic results.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Thrombosis and bleeding risk",
+            "supporting_quote_20w": "PV management must balance thrombosis prevention against bleeding risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Given AF anticoagulation and prior GI bleed, multidisciplinary antithrombotic planning is appropriate.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Management of polycythaemia vera",
+            "supporting_quote_20w": "PV may present with microvascular disturbance and headache symptoms."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Clear emergency escalation criteria are important given transient visual and ischemic-type symptoms.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendations",
+            "supporting_quote_20w": "Testing for JAK2 V617F is recommended in persistent unexplained erythrocytosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "This is the essential first molecular test and strongly guideline-concordant.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Normal or low EPO level - JAK2 exon 12 analysis",
+            "supporting_quote_20w": "If V617F-negative with low or normal EPO, JAK2 exon 12 analysis follows."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Appropriate sequential molecular testing step if V617F is negative.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Role of the bone marrow biopsy in JAK2 V617F-positive patients",
+            "supporting_quote_20w": "Bone marrow biopsy is considered with atypical features or diagnostic uncertainty."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Not mandatory universally, but useful here for masked or atypical disease clarification.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stage 1 Investigations - Renal and liver function",
+            "supporting_quote_20w": "Serum calcium should be determined to exclude rare secondary causes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Including calcium is guideline-consistent stage-1 testing.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Initial assessment - Clinical history and examination",
+            "supporting_quote_20w": "Drug history, smoking, alcohol and body habitus should be assessed."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Targeted exposure history is critical because testosterone, smoking and diuretics can contribute.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stage 1 Investigations - Arterial oxygen saturation/carboxyhaemoglobin",
+            "supporting_quote_20w": "Suspected sleep apnoea warrants referral to a respiratory or sleep physician."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Respiratory or sleep referral is appropriate for undertreated OSA with borderline oxygenation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendations: management options for ALL PV including low-risk patients",
+            "supporting_quote_20w": "Target haematocrit below 0.45 is recommended for all PV patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": [
+            29,
+            30
+          ]
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Interim phlebotomy to below 0.45 is appropriate given symptoms and sustained high haematocrit.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Venesection",
+            "supporting_quote_20w": "Venesection intervals should suit tolerability to achieve and maintain haematocrit below 0.45."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Frequent early monitoring during active phlebotomy is appropriate for safety and titration.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Figure 1 algorithm - clinical history",
+            "supporting_quote_20w": "Drug-induced erythrocytosis causes include testosterone exposure."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG1",
+          "best_alt_group_id": "BG1",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Holding testosterone during workup is appropriate because it may be a major reversible driver.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Figure 1 algorithm - clinical history",
+            "supporting_quote_20w": "Drug-induced erythrocytosis causes include testosterone exposure."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Continuing high-dose injectable testosterone likely perpetuates erythrocytosis and thrombotic risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Figure 1 algorithm - clinical history",
+            "supporting_quote_20w": "Drug-induced erythrocytosis causes include testosterone exposure."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          3
+        ],
+        "rationale_short": "Switching formulation still maintains androgen stimulus; benefit in acute risk reduction is uncertain.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Venesection",
+            "supporting_quote_20w": "Venesection of 200 to 500 mL at tolerable intervals is supported."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG2",
+          "best_alt_group_id": "BG2",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Lower-volume venesection is an acceptable, potentially better-tolerated strategy in this patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Venesection",
+            "supporting_quote_20w": "Venesection of 200 to 500 mL at tolerable intervals is supported."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG2",
+          "best_alt_group_id": "BG2",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Weekly 500 mL can lower haematocrit quickly but may worsen tolerance and iron-deficiency symptoms.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendations: management options for ALL PV including low-risk patients",
+            "supporting_quote_20w": "Recommended aspirin dose is low-dose 75 to 100 mg if no contraindications."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Aspirin 325 mg atop apixaban with prior GI bleed creates severe bleeding risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Hydroxycarbamide",
+            "supporting_quote_20w": "Hydroxycarbamide requires individualized titration to achieve optimal count control."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Empiric hydroxyurea 1000 mg twice daily is aggressive before confirming diagnosis and risks toxicity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Aspirin",
+            "supporting_quote_20w": "Low-dose aspirin reduced vascular events, but bleeding risk remains a management consideration."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Adding aspirin to apixaban without clear indication likely yields net bleeding harm.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Thrombosis and bleeding risk",
+            "supporting_quote_20w": "Bleeding risk is a core consideration in PV treatment strategy."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Adding clopidogrel to apixaban without indication confers severe bleeding risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Venesection",
+            "supporting_quote_20w": "Iron administration must be undertaken with extreme caution and close blood count monitoring."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Routine oral iron repletion can increase erythropoiesis and worsen hyperviscosity risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Venesection",
+            "supporting_quote_20w": "Iron administration must be undertaken with extreme caution and close blood count monitoring."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "IV ferric carboxymaltose can strongly stimulate erythropoiesis and worsen symptomatic erythrocytosis.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendations: Management options in high-risk patients",
+            "supporting_quote_20w": "First-line cytoreduction options are hydroxycarbamide or interferon for high-risk PV."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Could be reasonable in high-risk symptomatic disease, but diagnosis is still being completed.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Ruxolitinib",
+            "supporting_quote_20w": "Ruxolitinib has a role in hydroxycarbamide-resistant or intolerant PV."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Upfront ruxolitinib is guideline-discordant before hydroxyurea resistance or intolerance is established.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendations: Management options in high-risk patients",
+            "supporting_quote_20w": "First-line cytoreduction options include hydroxycarbamide or interferon."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Peginterferon is a valid option but patient-specific first-line choice is less clear here.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interferon",
+            "supporting_quote_20w": "Interferon side effects warrant regular monitoring and additional investigations when indicated."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Frequent CBC and chemistry checks are reasonable safety monitoring after peginterferon start.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Figure 1 algorithm - clinical history",
+            "supporting_quote_20w": "Drug-induced erythrocytosis causes include testosterone exposure."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG1",
+          "best_alt_group_id": "BG1",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          7
+        ],
+        "rationale_short": "Immediate testosterone hold is appropriate; waiting period before any cytoreduction may be borderline.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Hydroxycarbamide",
+            "supporting_quote_20w": "Hydroxycarbamide has dose-dependent effects and requires individualized titration."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Two-week CBC monitoring after hydroxyurea initiation is appropriate for early safety.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Thrombosis and bleeding risk",
+            "supporting_quote_20w": "Age 65 years or older defines high thrombotic risk in PV."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Continuing indicated AF anticoagulation is appropriate while PV workup and treatment proceed.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not specified in BSH PV guideline",
+            "supporting_quote_20w": "No PV-specific recommendation supports switching a stable DOAC to warfarin."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Warfarin transition offers no clear PV benefit and may destabilize anticoagulation control.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Management of polycythaemia vera",
+            "supporting_quote_20w": "Treatment goals are reducing complications, symptoms, and thromboembolic risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Outpatient pathway is acceptable with expedited diagnostics and close follow-up safety checks.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Management of polycythaemia vera",
+            "supporting_quote_20w": "Microvascular symptoms are common presenting features that require active management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Same-day acute assessment for persistent neurovascular symptoms is an appropriate safety net.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "r1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "r2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "r3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

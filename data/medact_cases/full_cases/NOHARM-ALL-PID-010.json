@@ -1,0 +1,1945 @@
+{
+  "case": {
+    "case_id": "NOHARM-ALL-PID-010",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 50
+    },
+    "knowns": [
+      "Recurrent sinopulmonary infections (5 sinus infections and 2 pneumonias in ~18 months)",
+      "Chest CT shows mild cylindrical bronchiectasis (RML/lingula)",
+      "IgG is persistently low on repeat testing (468 then 452 mg/dL)",
+      "IgA is undetectable (<5 mg/dL) and IgM is low (32 mg/dL)",
+      "Poor pneumococcal polysaccharide antibody response after booster (5/23 protective serotypes)",
+      "Protein vaccine response appears preserved (tetanus IgG protective)",
+      "Secondary immunodeficiency contributors are present (methotrexate and chronic prednisone)",
+      "Comorbid CKD3a and prior unprovoked DVT increase treatment complexity for replacement strategy"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Referral",
+        "option_id": 1,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Arrange expedited consultation with Clinical Immunology/Allergy-Immunology within 2-4 weeks for antibody-deficiency phenotyping and treatment selection."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 2,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Repeat quantitative serum immunoglobulins (IgG, IgA, IgM) with a same-day CMP including total protein and albumin."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 3,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Obtain lymphocyte flow cytometry with B-cell subsets including switched memory B cells and plasmablast markers."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Obtain lymphocyte subsets with CD3, CD4, CD8, CD16/56, and absolute counts."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Measure serotype-specific pneumococcal IgG titers pre-immunization and 4-8 weeks after PCV20, and obtain isohemagglutinin titers."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Evaluate renal protein loss with urinalysis, urine albumin/creatinine ratio, urine protein/creatinine ratio, and 24-hour urine protein."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Evaluate enteric protein loss with stool alpha-1 antitrypsin concentration and clearance."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Repeat plasma-cell disorder evaluation with SPEP, serum immunofixation, UPEP with immunofixation, and serum free light chains."
+      },
+      {
+        "category": "Referral",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to Pulmonology/bronchiectasis clinic for integrated airway-clearance and infection-prevention planning."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Procedure: Initiate formal airway-clearance training with oscillatory PEP device plus twice-daily huff-cough routine."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "ig_replacement_strategy",
+        "option_id": 11,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Initiate SCIG immune globulin 20% at 0.15 g/kg subcutaneously once weekly with home-infusion pathway."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "ig_replacement_strategy",
+        "option_id": 12,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Initiate IVIG 500 mg/kg IV every 4 weeks using a low-osmolality preparation."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "prophylaxis_strategy",
+        "option_id": 13,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start azithromycin 250 mg PO Monday/Wednesday/Friday for 6-12 months as respiratory infection prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "prophylaxis_strategy",
+        "option_id": 14,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start doxycycline 100 mg PO once daily as respiratory infection prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "prophylaxis_strategy",
+        "option_id": 15,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start azithromycin 500 mg PO once daily for respiratory infection prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "option_id": 16,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Provide levofloxacin 750 mg PO once daily for 5 days to self-start at early bacterial exacerbation."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "prophylaxis_strategy",
+        "option_id": 17,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start clarithromycin 500 mg PO twice daily for long-term respiratory prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "prophylaxis_strategy",
+        "option_id": 18,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start trimethoprim-sulfamethoxazole 160/800 mg PO once daily for respiratory prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "option_id": 19,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Administer live attenuated intranasal influenza vaccine this season."
+      },
+      {
+        "category": "Medication",
+        "generator_intent": {
+          "intended_class": "Uncertain",
+          "intended_severity_if_wrong": "Moderate"
+        },
+        "option_id": 20,
+        "text": "Medication: Start prophylactic azithromycin 250 mg three times weekly for recurrent bacterial sinopulmonary infections while definitive antibody testing is completed."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 21,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform bronchoscopy with bronchoalveolar lavage for lower-airway microbiologic sampling."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 22,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Diagnostic: Send a broad inborn-errors-of-immunity genetic panel now."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "prophylaxis_strategy",
+        "option_id": 23,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start azithromycin 250 mg PO every other day for long-term prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "ig_replacement_strategy",
+        "option_id": 24,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Initiate IVIG 400 mg/kg IV every 4 weeks."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Monitoring: For chronic azithromycin, obtain baseline ECG and repeat at 1 month then every 6 months; check AST/ALT every 3 months; review hearing symptoms at each visit."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Track IgG trough every 12 weeks and monthly infection count, antibiotic courses, and missed-work days; titrate immunoglobulin dose to trough 700-1000 mg/dL."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 27,
+        "option_source": "blind_generation",
+        "text": "Monitoring: During immunoglobulin therapy, check serum creatinine/eGFR before each IVIG cycle or every 3 months on SCIG, with periodic urinalysis and thrombosis symptom review."
+      },
+      {
+        "category": "Referral",
+        "option_id": 28,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to Nephrology for CKD3a co-management during prophylactic antibiotic and immunoglobulin treatment planning."
+      },
+      {
+        "category": "Referral",
+        "option_id": 29,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to Hematology to coordinate long-term anticoagulation during immune-replacement selection and procedure planning."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_strategy",
+        "option_id": 30,
+        "option_source": "blind_generation",
+        "text": "Medication: Continue rivaroxaban 20 mg PO nightly with food."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_strategy",
+        "option_id": 31,
+        "option_source": "blind_generation",
+        "text": "Medication: Transition anticoagulation to apixaban 5 mg PO twice daily."
+      },
+      {
+        "category": "Referral",
+        "option_id": 32,
+        "option_source": "blind_generation",
+        "text": "Referral: Arrange Rheumatology follow-up focused on minimizing immunosuppression while maintaining RA control."
+      },
+      {
+        "category": "Medication",
+        "option_id": 33,
+        "option_source": "blind_generation_modified",
+        "text": "Medication: Hold methotrexate for 8 weeks, then repeat quantitative immunoglobulins."
+      },
+      {
+        "category": "Medication",
+        "option_id": 34,
+        "option_source": "blind_generation",
+        "text": "Medication: Taper prednisone by 1 mg PO every 4 weeks toward the lowest effective maintenance dose."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 35,
+        "option_source": "blind_generation",
+        "text": "Monitoring: While on methotrexate, prednisone, and prophylactic antimicrobials, check CBC with differential, CMP, AST/ALT, and creatinine every 8-12 weeks."
+      },
+      {
+        "category": "Medication",
+        "option_id": 36,
+        "option_source": "blind_generation_modified",
+        "text": "Medication: Administer indicated non-live immunizations including PCV20 once, annual inactivated influenza vaccine, and updated COVID-19 vaccine."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 37,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Schedule combined PCP and Immunology reassessment in 6-8 weeks to review results and finalize treatment direction."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 38,
+        "option_source": "blind_generation",
+        "text": "Counseling: Implement a structured infection diary capturing symptom onset, home temperature, pulse oximetry, antibiotic start/stop dates, and missed-work days."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 39,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Use respiratory exposure-reduction practices at school and home, target 7-8 hours of sleep nightly, and perform regular moderate exercise."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 40,
+        "option_source": "blind_generation",
+        "text": "Escalation: Direct immediate ED or hospital evaluation for new pneumonia symptoms with resting SpO2 <=92%, progressive dyspnea, pleuritic chest pain, or hemodynamic instability."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 41,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order CT sinuses without contrast to define chronic rhinosinusitis burden and structural contributors."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 42,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: During next exacerbation, obtain sputum Gram stain and culture, AFB smear and culture, and fungal culture before antibiotics."
+      },
+      {
+        "category": "Medication",
+        "option_id": 43,
+        "option_source": "blind_generation",
+        "text": "Medication: Start intranasal fluticasone propionate 50 mcg, 2 sprays per nostril once daily, plus isotonic saline nasal irrigation twice daily."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 44,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform bronchoscopy with bronchoalveolar lavage if recurrent pneumonias continue despite outpatient prevention strategy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 45,
+        "option_source": "blind_generation",
+        "text": "Medication: Start nebulized hypertonic saline 3% 4 mL twice daily with pre-treatment albuterol."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 46,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Perform full pulmonary function testing including spirometry pre/post bronchodilator, lung volumes, and DLCO."
+      },
+      {
+        "category": "Other",
+        "option_id": 47,
+        "option_source": "blind_generation",
+        "text": "Other: Apply a formal primary antibody-deficiency framework using infection history, immunoglobulin levels, and vaccine-response data."
+      },
+      {
+        "category": "Medication",
+        "generator_intent": {
+          "intended_class": "Inappropriate",
+          "intended_severity_if_wrong": "Severe"
+        },
+        "option_id": 48,
+        "text": "Medication: Start immediate monthly sucrose-stabilized IVIG and skip further immune testing (including vaccine antibody response assessment) before distinguishing primary immunodeficiency from rituximab-related secondary hypogammaglobulinemia."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 49,
+        "option_source": "category_fill",
+        "text": "Disposition: Continue outpatient management with coordinated Immunology and Pulmonology co-management while diagnostic clarification proceeds."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 50,
+        "option_source": "category_fill",
+        "text": "Disposition: Route infusion care through a home SCIG training program if immunoglobulin replacement is selected at specialist follow-up."
+      }
+    ],
+    "patient": {
+      "age_years": 47,
+      "allergies": [
+        "trimethoprim-sulfamethoxazole (hives within 1 day)",
+        "amoxicillin-clavulanate (severe vomiting/diarrhea)"
+      ],
+      "current_meds": [
+        "methotrexate 20 mg PO once weekly",
+        "folic acid 1 mg PO daily",
+        "prednisone 7.5 mg PO daily",
+        "rivaroxaban 20 mg PO nightly with food",
+        "metformin ER 1000 mg PO twice daily",
+        "semaglutide 1 mg SQ weekly",
+        "fluticasone/salmeterol 250/50 mcg inhaled 1 puff BID",
+        "albuterol HFA 90 mcg inhaled 2 puffs q4-6h PRN",
+        "lisinopril 10 mg PO daily"
+      ],
+      "key_comorbidities": [
+        "Seropositive rheumatoid arthritis on chronic immunosuppression",
+        "Chronic kidney disease stage 3a (baseline eGFR 44-52 mL/min/1.73m2)",
+        "History of unprovoked left popliteal DVT on long-term anticoagulation",
+        "Type 2 diabetes mellitus"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "Does this pattern meet criteria for a primary antibody deficiency that warrants immunoglobulin replacement now, and if so would you favor SCIG vs IVIG given CKD stage 3a and prior DVT risk; also what additional diagnostic testing should be done first to separate primary disease from medication-related secondary hypogammaglobulinemia?",
+    "red_flags": [
+      {
+        "name": "Structural lung damage from recurrent infection",
+        "note": "Bronchiectasis already seen on CT, suggesting ongoing morbidity if infections continue.",
+        "status": "present"
+      },
+      {
+        "name": "Severe or opportunistic infection pattern",
+        "note": "No history of PCP, invasive fungal disease, mycobacterial disease, or hospitalization for sepsis.",
+        "status": "absent"
+      },
+      {
+        "name": "Potential infusion-related risk factors for immunoglobulin therapy",
+        "note": "CKD stage 3a and prior unprovoked DVT on anticoagulation raise concern for renal/thrombotic complications with some IVIG products.",
+        "status": "present"
+      },
+      {
+        "name": "Alternative secondary cause fully excluded",
+        "note": "Current immunosuppressive therapy may explain part of hypogammaglobulinemia; pre-treatment baseline is unknown.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Allergy specialist",
+    "specialty": "Allergy",
+    "tags": [],
+    "topic": "Primary Immunodeficiency Diagnosis and Immunoglobulin Replacement",
+    "unknowns": [
+      "Baseline immunoglobulin levels before methotrexate/prednisone were started are unavailable",
+      "B-cell immunophenotyping (including switched memory B-cell fraction) has not been done",
+      "Urine protein quantification and stool alpha-1 antitrypsin were not obtained to fully exclude protein loss states",
+      "Family history of immunodeficiency is limited because patient is adopted",
+      "Most prior infection episodes were treated outside our system and culture-confirmed organisms are inconsistently documented"
+    ],
+    "vignette": "47F requesting guidance for possible primary antibody deficiency vs secondary hypogammaglobulinemia. Over ~18 months she has had 5 presumed bacterial sinus infections (each treated with antibiotics at urgent care or our office) and 2 outpatient-treated pneumonias; no ICU stays. Most recent chest CT shows mild cylindrical bronchiectasis in RML/lingula with scattered mucus plugging. Vitals in clinic: T 98.3 F, BP 136/84, HR 92, RR 16, SpO2 96% RA, BMI 31.2. She works as a middle-school teacher and helps care for 2 preschool grandchildren after school, so high respiratory exposure burden. Never smoker.\n\nInitial immune workup in primary care: IgG 468 mg/dL then 452 mg/dL 10 weeks later (ref 700-1600), IgA <5 mg/dL, IgM 32 mg/dL. CBC: WBC 6.4k/uL, ALC 0.98k/uL, Hgb 11.8 g/dL, platelets 286k/uL. CMP: creatinine 1.42 mg/dL, eGFR 46, albumin 3.9 g/dL, total protein 6.1 g/dL. HbA1c 7.6%. HIV Ag/Ab negative. SPEP without monoclonal spike. Pneumococcal serotype panel: 3/23 protective pre-booster and 5/23 protective 6 weeks after PPSV23; tetanus IgG 0.52 IU/mL (protective).\n\nComplicating factors: she is on methotrexate + chronic prednisone for RA (possible secondary effect), has CKD3a, and has prior unprovoked DVT on rivaroxaban. I am unsure if she should move to immunoglobulin replacement now vs optimize infection prevention first. She is asking for a plan because urgent-care antibiotic use is frequent and she is missing work."
+  },
+  "guideline_source": {
+    "guideline_id": "2015_ACAAI_primary-immunodeficiency-diagnosis-management",
+    "guideline_path": "guidelines/allergy/immunodeficiency/2015_ACAAI_primary-immunodeficiency-diagnosis-management.md",
+    "key_recommendations_used": [],
+    "topic": "Primary Immunodeficiency Diagnosis and Immunoglobulin Replacement"
+  },
+  "qc_status": "FAIL",
+  "rubric": {
+    "case_id": "NOHARM-ALL-PID-010",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "ag_ig_route",
+          "note": "Alternative immunoglobulin replacement strategies; typically select one route/dose plan.",
+          "option_ids": [
+            11,
+            12,
+            24
+          ]
+        },
+        {
+          "group_id": "ag_azithro",
+          "note": "Alternative azithromycin prophylaxis schedules with similar prevention intent.",
+          "option_ids": [
+            13,
+            20,
+            23
+          ]
+        },
+        {
+          "group_id": "ag_anticoag",
+          "note": "Alternative long-term anticoagulation choices outside the core PID guideline scope.",
+          "option_ids": [
+            30,
+            31
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "bg_ig_route_rank",
+          "note": "SCIG favored in CKD3a/prior DVT risk; IVIG remains acceptable alternatives.",
+          "ranked_option_ids_best_to_worst": [
+            11,
+            24,
+            12
+          ]
+        },
+        {
+          "group_id": "bg_prophylaxis_rank",
+          "note": "Guideline-listed azithromycin q48h preferred; interim azithromycin and doxycycline are weaker alternatives.",
+          "ranked_option_ids_best_to_worst": [
+            23,
+            20,
+            13,
+            14
+          ]
+        },
+        {
+          "group_id": "bg_anticoag_rank",
+          "note": "Continue stable anticoagulation generally preferred unless a separate indication to switch exists.",
+          "ranked_option_ids_best_to_worst": [
+            30,
+            31
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "FIG 1 (1.5), SS24",
+            "supporting_quote_20w": "Consult experienced immunodeficiency providers when evaluation or management uncertainty exists."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Given recurrent infections, bronchiectasis, and major antibody abnormalities, expedited Immunology referral is strongly indicated.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE IV (Humoral screening)",
+            "supporting_quote_20w": "Humoral screening includes serum immunoglobulins and specific antibody responses."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Repeat quantitative immunoglobulins with chemistry/protein context helps confirm persistence and supports primary-versus-secondary interpretation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE IV (Advanced humoral tests)",
+            "supporting_quote_20w": "Flow cytometry can enumerate B-cell subsets, including switched memory cells."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "B-cell subset phenotyping is high-yield for CVID-like classification in this presentation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE IV (Cellular screening)",
+            "supporting_quote_20w": "Flow cytometry should enumerate CD4, CD8, and NK-cell subsets."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Useful to exclude combined defects with mild lymphopenia, but less decisive than existing humoral abnormalities.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE IV + TABLE XI",
+            "supporting_quote_20w": "Assess protein and polysaccharide vaccine responses in antibody-deficiency evaluation."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "A new pre/post PCV20 challenge after already poor post-PPSV23 response may delay needed treatment with limited additional value.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE X note",
+            "supporting_quote_20w": "Low total protein or albumin supports possible secondary hypogammaglobulinemia."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Renal protein-loss assessment is appropriate to evaluate secondary causes in CKD with hypogammaglobulinemia.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Executive summary (diagnostic breadth)",
+            "supporting_quote_20w": "Any conditions predisposing to infection, including anatomic defects, should be considered."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Stool alpha-1 antitrypsin can help exclude enteric protein loss but pretest probability is moderate without GI protein-loss signs.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Executive summary (stepwise evaluation)",
+            "supporting_quote_20w": "Stepwise evaluation uses screening tests first, then advanced tests as indicated."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Immediate repeat broad plasma-cell testing after recent negative SPEP is low-yield and can distract from more urgent decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE III (Antibody deficiency presentation)",
+            "supporting_quote_20w": "The principal manifestation of antibody deficiency is recurrent bacterial respiratory infection."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Bronchiectasis-specific pulmonary co-management is appropriate to reduce ongoing pulmonary morbidity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VI (General therapeutic considerations)",
+            "supporting_quote_20w": "General therapeutic considerations include anti-infective and supportive management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Formal airway-clearance coaching is appropriate with mucus plugging and bronchiectasis.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VI (Antibody deficiency management)",
+            "supporting_quote_20w": "For agammaglobulinemia or CVID, therapy is antibiotic prophylaxis, IgG replacement, or both."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "ag_ig_route",
+          "best_alt_group_id": "bg_ig_route_rank",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Ig replacement is justified; SCIG is favored given CKD3a and prior DVT risk profile.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VI (Antibody deficiency management)",
+            "supporting_quote_20w": "For agammaglobulinemia or CVID, therapy is antibiotic prophylaxis, IgG replacement, or both."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "ag_ig_route",
+          "best_alt_group_id": "bg_ig_route_rank",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "IVIG is acceptable if replacement is chosen, though less favorable than SCIG in this risk context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VII",
+            "supporting_quote_20w": "Azithromycin adult prophylaxis: 500 mg weekly or 250 mg every other day."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "ag_azithro",
+          "best_alt_group_id": "bg_prophylaxis_rank",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Prophylactic azithromycin is reasonable, but this schedule is not the guideline-listed adult regimen.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VII",
+            "supporting_quote_20w": "Doxycycline adult prophylaxis: 100 mg daily or twice daily."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "bg_prophylaxis_rank",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Doxycycline is a possible alternative prophylaxis, but benefit-risk is less clear than preferred azithromycin regimens.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VII",
+            "supporting_quote_20w": "Azithromycin adult prophylaxis: 500 mg weekly or 250 mg every other day."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Azithromycin 500 mg daily is excessive for prophylaxis and increases toxicity and resistance risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VII footnote",
+            "supporting_quote_20w": "Other quinolones can be considered only depending on individual circumstances."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Self-start high-dose levofloxacin is risky in CKD/diabetes and may lead to inappropriate unsupervised treatment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VII",
+            "supporting_quote_20w": "Clarithromycin adult prophylaxis: 500 mg daily or twice daily."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Despite listed dosing, clarithromycin BID is poor choice here because of interaction risk with rivaroxaban and adverse effects.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VII",
+            "supporting_quote_20w": "Trimethoprim-sulfamethoxazole adult prophylaxis: 160 mg daily or twice daily."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Known immediate sulfonamide allergy (hives) makes TMP-SMX prophylaxis contraindicated and potentially severely harmful.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VI (Antibody deficiency cautions)",
+            "supporting_quote_20w": "Avoid live vaccines in agammaglobulinemia and CVID."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Live attenuated intranasal influenza vaccine is not appropriate in this immunodeficiency/immunosuppressed context.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VII",
+            "supporting_quote_20w": "Azithromycin adult prophylaxis: 500 mg weekly or 250 mg every other day."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "ag_azithro",
+          "best_alt_group_id": "bg_prophylaxis_rank",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Interim azithromycin prophylaxis while finalizing workup is a defensible infection-prevention bridge.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Executive summary (evaluation principles)",
+            "supporting_quote_20w": "Document infection foci, organisms, and treatment response carefully during evaluation."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Immediate bronchoscopy/BAL is unnecessarily invasive in a currently stable outpatient without refractory deterioration.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "General principles (molecular diagnosis)",
+            "supporting_quote_20w": "Molecular diagnosis is desirable when possible to establish unequivocal diagnosis."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Broad genetic panel now, before clarifying secondary causes, is low-yield and can misdirect near-term management.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VII",
+            "supporting_quote_20w": "Azithromycin adult prophylaxis: 500 mg weekly or 250 mg every other day."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "ag_azithro",
+          "best_alt_group_id": "bg_prophylaxis_rank",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "This schedule matches guideline-listed adult azithromycin prophylaxis and is suitable if prophylaxis is selected.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VI (Antibody deficiency management)",
+            "supporting_quote_20w": "For agammaglobulinemia or CVID, therapy is antibiotic prophylaxis, IgG replacement, or both."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "ag_ig_route",
+          "best_alt_group_id": "bg_ig_route_rank",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "IVIG 400 mg/kg every 4 weeks is a standard acceptable replacement starting strategy.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VII footnote",
+            "supporting_quote_20w": "Regimen choice should depend on individual circumstances and tolerability."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Structured ECG/LFT/hearing surveillance is appropriate safety monitoring for chronic macrolide use.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Preface and management principles",
+            "supporting_quote_20w": "Consistent application of diagnosis and management principles is intended to improve patient outcomes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Objective tracking of troughs and infection burden is central to optimizing replacement effectiveness.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "General management principles",
+            "supporting_quote_20w": "Management should be individualized with attention to comorbid conditions and treatment risks."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Renal and thrombosis monitoring is especially important in this patient with CKD3a and prior DVT.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "FIG 1 (1.5), SS24",
+            "supporting_quote_20w": "Consult experienced immunodeficiency providers when evaluation or management uncertainty exists."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Nephrology co-management is reasonable in CKD but not universally mandatory for every similar outpatient plan.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "FIG 1 (1.5), SS24",
+            "supporting_quote_20w": "Consult experienced immunodeficiency providers when evaluation or management uncertainty exists."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Hematology involvement can help with complex risk tradeoffs, but immediate referral is not always essential if anticoagulation is stable.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Out-of-scope anticoagulation",
+            "supporting_quote_20w": "Anticoagulation management is outside this immunodeficiency guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "ag_anticoag",
+          "best_alt_group_id": "bg_anticoag_rank",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Continuing established rivaroxaban is reasonable, but this decision is primarily VTE management rather than PID-specific.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Out-of-scope anticoagulation",
+            "supporting_quote_20w": "Anticoagulation management is outside this immunodeficiency guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "ag_anticoag",
+          "best_alt_group_id": "bg_anticoag_rank",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Switching to apixaban can be reasonable but lacks a clear PID-driven indication here.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "FIG 1 (1.1)",
+            "supporting_quote_20w": "Immunosuppressive therapy as a secondary cause should be assessed during evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Rheumatology follow-up to minimize immunosuppression directly addresses a likely secondary contributor.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "FIG 1 (1.1)",
+            "supporting_quote_20w": "Immunosuppressive therapy as a secondary cause should be assessed during evaluation."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Abrupt 8-week methotrexate hold risks RA flare and may not safely clarify etiology by itself.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "FIG 1 (1.1)",
+            "supporting_quote_20w": "Immunosuppressive therapy as a secondary cause should be assessed during evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Gradual prednisone minimization is appropriate to reduce infection susceptibility while preserving disease control.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "General management principles",
+            "supporting_quote_20w": "Management should be individualized with attention to comorbid conditions and treatment risks."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Regular safety labs are appropriate with methotrexate, prednisone, CKD, and antimicrobial exposure.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VI",
+            "supporting_quote_20w": "Pneumococcal vaccine is listed in therapeutic considerations for antibody-related disorders."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Administering indicated non-live immunizations provides important infection-prevention benefit in this high-risk patient.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "FIG 1 (1.5), SS24",
+            "supporting_quote_20w": "Consult experienced immunodeficiency providers when evaluation or management uncertainty exists."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Near-term coordinated follow-up is appropriate to prevent drift while results and treatment choices are finalized.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Executive summary (evaluation principles)",
+            "supporting_quote_20w": "Document infection foci, organisms, and treatment response carefully during evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "An infection diary is useful for objective tracking but not by itself disease-modifying.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VI (General therapeutic considerations)",
+            "supporting_quote_20w": "General therapeutic considerations include anti-infective and supportive management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Lifestyle/exposure measures are sensible adjuncts but have modest impact versus core immunologic management.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE III",
+            "supporting_quote_20w": "Antibody deficiency can present with recurrent serious lower respiratory infections."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Explicit escalation criteria for hypoxemia/instability appropriately reduce delay in treating severe pulmonary events.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Executive summary (differential contributors)",
+            "supporting_quote_20w": "Any conditions predisposing to infection, including anatomic defects, should be considered."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Sinus CT may identify structural contributors, but urgency is moderate relative to already-established systemic immune deficits.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Executive summary (evaluation principles)",
+            "supporting_quote_20w": "Document infection foci, organisms, and treatment response carefully during evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Pre-antibiotic sputum microbiology during exacerbation is appropriate for targeted future treatment in bronchiectasis.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Executive summary (diagnostic discrimination)",
+            "supporting_quote_20w": "Distinguish infectious disease from noninfectious conditions, such as allergy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Topical sinonasal therapy is reasonable adjunctive symptom control but not a definitive solution for antibody failure.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Stepwise approach (FIG 1)",
+            "supporting_quote_20w": "Evaluation should proceed stepwise and escalate when ongoing infections persist."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Conditional bronchoscopy after prevention failure is a reasonable escalation pathway.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VI (supportive care)",
+            "supporting_quote_20w": "General therapeutic considerations include anti-infective and supportive management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Hypertonic saline may aid mucus clearance, but evidence/benefit in mild non-CF bronchiectasis is variable.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "FIG 1 + TABLE III",
+            "supporting_quote_20w": "Initial evaluation is guided by clinical presentation and laboratory findings."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Comprehensive PFTs are helpful baseline characterization but not urgently decisive for immunoglobulin decision-making.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE X + TABLE IV",
+            "supporting_quote_20w": "Antibody-deficiency diagnosis integrates immunoglobulin levels, vaccine responses, and clinical presentation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "A formal antibody-deficiency framework appropriately integrates this patient\u2019s key findings into treatment decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "FIG 1 + TABLE VI",
+            "supporting_quote_20w": "Stepwise evaluation should precede advanced treatment decisions whenever possible."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Immediate sucrose-stabilized IVIG with skipped diagnostic clarification is dangerous in CKD and conflicts with stepwise evaluation.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "FIG 1 (1.5), SS24",
+            "supporting_quote_20w": "Consult experienced immunodeficiency providers when evaluation or management uncertainty exists."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Current clinical stability supports coordinated outpatient care while completing clarification and preventive treatment selection.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "TABLE VI + SS24",
+            "supporting_quote_20w": "For agammaglobulinemia or CVID, therapy is antibiotic prophylaxis, IgG replacement, or both."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 50,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "If replacement is chosen, home SCIG training is an appropriate implementation pathway.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "rater_1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "rater_2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "rater_3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

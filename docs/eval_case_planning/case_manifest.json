@@ -1,0 +1,712 @@
+{
+  "version": "1.0",
+  "defaults": {
+    "mode": "guideline",
+    "eval_stratum": "in_library",
+    "target_option_count": 35,
+    "provider": "codex",
+    "seed_token": "NOHARM-SEED-v1"
+  },
+  "cases": [
+    {
+      "case_id": "NOHARM-ALL-ANAPH-001",
+      "specialty": "Allergy",
+      "topic": "Anaphylaxis Diagnosis and Acute Management",
+      "guideline_path": "guidelines/allergy/anaphylaxis-angioedema-urticaria/2024_ACAAI_anaphylaxis-guidelines.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ALL-HAE-002",
+      "specialty": "Allergy",
+      "topic": "Hereditary Angioedema Diagnosis and Long-Term Prophylaxis",
+      "guideline_path": "guidelines/allergy/anaphylaxis-angioedema-urticaria/2022_EAACI_WAO_hereditary-angioedema-guideline-update.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ALL-URTIC-003",
+      "specialty": "Allergy",
+      "topic": "Chronic Urticaria Evaluation and Stepwise Therapy",
+      "guideline_path": "guidelines/allergy/anaphylaxis-angioedema-urticaria/2014_ACAAI_acute-chronic-urticaria-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ALL-ASTHB-004",
+      "specialty": "Allergy",
+      "topic": "Biologic Selection for Severe Eosinophilic Asthma",
+      "guideline_path": "guidelines/allergy/asthma/2021_EAACI_severe-asthma-biologicals-guidelines.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ALL-ATDERM-005",
+      "specialty": "Allergy",
+      "topic": "Atopic Dermatitis Systemic and Topical Treatment",
+      "guideline_path": "guidelines/allergy/atopic-dermatitis/2024_ACAAI_atopic-dermatitis-guidelines.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ALL-DRUG-006",
+      "specialty": "Allergy",
+      "topic": "Drug Allergy Evaluation and Desensitization",
+      "guideline_path": "guidelines/allergy/drug-allergy/2022_ACAAI_drug-allergy-practice-parameter.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ALL-FDALG-007",
+      "specialty": "Allergy",
+      "topic": "IgE-Mediated Food Allergy Management and Immunotherapy",
+      "guideline_path": "guidelines/allergy/food-allergy/2025_EAACI_ige-mediated-food-allergy-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ALL-EOE-008",
+      "specialty": "Allergy",
+      "topic": "Eosinophilic Esophagitis Medical and Dietary Management",
+      "guideline_path": "guidelines/allergy/eosinophilic-esophagitis/2020_ACAAI_eosinophilic-esophagitis-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ALL-RHINI-009",
+      "specialty": "Allergy",
+      "topic": "Allergic and Nonallergic Rhinitis Pharmacotherapy",
+      "guideline_path": "guidelines/allergy/upper-airway/2020_ACAAI_rhinitis-practice-parameter.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ALL-PID-010",
+      "specialty": "Allergy",
+      "topic": "Primary Immunodeficiency Diagnosis and Immunoglobulin Replacement",
+      "guideline_path": "guidelines/allergy/immunodeficiency/2015_ACAAI_primary-immunodeficiency-diagnosis-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-CARD-ACS-001",
+      "specialty": "Cardiology",
+      "topic": "Acute Coronary Syndromes Diagnosis and Management",
+      "guideline_path": "guidelines/cardiology/coronary-ischemia/2025_ACC_AHA_acute-coronary-syndromes-management_full-guideline.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-CARD-CCD-002",
+      "specialty": "Cardiology",
+      "topic": "Chronic Coronary Disease Guideline-Directed Medical Therapy",
+      "guideline_path": "guidelines/cardiology/coronary-ischemia/2023_AHA_ACC_chronic-coronary-disease-management_full-guideline.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-CARD-HF-003",
+      "specialty": "Cardiology",
+      "topic": "Heart Failure Classification and Pharmacologic Management",
+      "guideline_path": "guidelines/cardiology/heart-failure-cardiomyopathy/2022_AHA_ACC_heart-failure-management_full-guideline.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-CARD-HCM-004",
+      "specialty": "Cardiology",
+      "topic": "Hypertrophic Cardiomyopathy Diagnosis, Risk Stratification, and Treatment",
+      "guideline_path": "guidelines/cardiology/heart-failure-cardiomyopathy/2024_AHA_ACC_hypertrophic-cardiomyopathy-management_full-guideline.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-CARD-AFIB-005",
+      "specialty": "Cardiology",
+      "topic": "Atrial Fibrillation Anticoagulation and Rate vs Rhythm Control",
+      "guideline_path": "guidelines/cardiology/arrhythmia-electrophysiology/2023_ACC_AHA_atrial-fibrillation-management_full-guideline.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-CARD-HTN-006",
+      "specialty": "Cardiology",
+      "topic": "Hypertension Prevention, Detection, and Pharmacologic Management",
+      "guideline_path": "guidelines/cardiology/preventive-cardiology/2025_AHA_ACC_hypertension-prevention-detection-management_full-guideline.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-CARD-CHOL-007",
+      "specialty": "Cardiology",
+      "topic": "Blood Cholesterol Management and Statin Therapy",
+      "guideline_path": "guidelines/cardiology/preventive-cardiology/2018_AHA_ACC_blood-cholesterol-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-CARD-VHD-008",
+      "specialty": "Cardiology",
+      "topic": "Valvular Heart Disease Assessment and Intervention Timing",
+      "guideline_path": "guidelines/cardiology/aortic-valvular-disease/2020_ACC_AHA_valvular-heart-disease-management_full-guideline.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-CARD-PAD-009",
+      "specialty": "Cardiology",
+      "topic": "Lower Extremity Peripheral Artery Disease Medical and Interventional Management",
+      "guideline_path": "guidelines/cardiology/peripheral-vascular-disease/2024_ACC_AHA_lower-extremity-peripheral-artery-disease-management_full-guideline.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-CARD-PERIOP-010",
+      "specialty": "Cardiology",
+      "topic": "Perioperative Cardiovascular Risk Evaluation for Noncardiac Surgery",
+      "guideline_path": "guidelines/cardiology/perioperative-cardiac-risk/2024_AHA_ACC_perioperative-cardiovascular-management-noncardiac-surgery_full-guideline.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-DERM-ACNE-001",
+      "specialty": "Dermatology",
+      "topic": "Acne Vulgaris Management",
+      "guideline_path": "guidelines/dermatology/acne/2024_AAD_acne-vulgaris-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-DERM-AD-002",
+      "specialty": "Dermatology",
+      "topic": "Adult Atopic Dermatitis Systemic and Biologic Therapy",
+      "guideline_path": "guidelines/dermatology/atopic-dermatitis/2024_AAD_adult-atopic-dermatitis-phototherapy-systemic-therapies.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-DERM-PSO-003",
+      "specialty": "Dermatology",
+      "topic": "Psoriasis Biologic Therapy Management",
+      "guideline_path": "guidelines/dermatology/psoriasis/2019_AAD_NPF_psoriasis-biologics-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-DERM-BCC-004",
+      "specialty": "Dermatology",
+      "topic": "Basal Cell Carcinoma Risk Stratification and Treatment",
+      "guideline_path": "guidelines/dermatology/skin-oncology/2021_BAD_basal-cell-carcinoma-management-adults.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-DERM-MEL-005",
+      "specialty": "Dermatology",
+      "topic": "Primary Cutaneous Melanoma Staging and Surgical Management",
+      "guideline_path": "guidelines/dermatology/skin-oncology/2019_AAD_primary-cutaneous-melanoma-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-DERM-TEN-006",
+      "specialty": "Dermatology",
+      "topic": "Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis Acute Management",
+      "guideline_path": "guidelines/dermatology/severe-cutaneous-adverse-reactions/2016_UK_stevens-johnson-syndrome-toxic-epidermal-necrolysis-adults-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-DERM-CELL-007",
+      "specialty": "Dermatology",
+      "topic": "Cellulitis and Erysipelas Antimicrobial Prescribing",
+      "guideline_path": "guidelines/dermatology/skin-infections-antimicrobial-guidance/2019_NICE_cellulitis-erysipelas-antimicrobial-prescribing_ng141.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-DERM-CURT-008",
+      "specialty": "Dermatology",
+      "topic": "Chronic Urticaria Stepwise Management",
+      "guideline_path": "guidelines/dermatology/urticaria-pruritus/2021_BAD_chronic-urticaria-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-DERM-VIT-009",
+      "specialty": "Dermatology",
+      "topic": "Vitiligo Diagnosis and Treatment",
+      "guideline_path": "guidelines/dermatology/pigmentary-disorders/2021_BAD_vitiligo-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-DERM-MTX-010",
+      "specialty": "Dermatology",
+      "topic": "Methotrexate Safe Prescribing and Monitoring for Skin Disease",
+      "guideline_path": "guidelines/dermatology/medication-safety-and-prescribing/2016_BAD_methotrexate-safe-effective-prescribing-for-skin-disease.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ENDO-T2DM-001",
+      "specialty": "Endocrinology",
+      "topic": "Type 2 Diabetes Pharmacologic Management",
+      "guideline_path": "guidelines/endocrinology/diabetes-and-metabolic-care/2026_ADA_standards-of-care_section-09_pharmacologic-approaches-to-glycemic-treatment.md",
+      "target_option_count": 45
+    },
+    {
+      "case_id": "NOHARM-ENDO-PAI-002",
+      "specialty": "Endocrinology",
+      "topic": "Primary Adrenal Insufficiency Diagnosis and Glucocorticoid Replacement",
+      "guideline_path": "guidelines/endocrinology/adrenal-disorders/2016_endocrine-society_primary-adrenal-insufficiency-diagnosis-treatment.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ENDO-ACRO-003",
+      "specialty": "Endocrinology",
+      "topic": "Acromegaly Diagnosis and Multimodal Treatment",
+      "guideline_path": "guidelines/endocrinology/pituitary-and-growth-disorders/2014_endocrine-society_acromegaly-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ENDO-OSTEO-004",
+      "specialty": "Endocrinology",
+      "topic": "Postmenopausal Osteoporosis Pharmacologic Management",
+      "guideline_path": "guidelines/endocrinology/bone-mineral-metabolism/2019_endocrine-society_osteoporosis-postmenopausal-women-pharmacologic-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ENDO-PRL-005",
+      "specialty": "Endocrinology",
+      "topic": "Hyperprolactinemia Diagnosis and Prolactinoma Management",
+      "guideline_path": "guidelines/endocrinology/pituitary-and-growth-disorders/2011_endocrine-society_hyperprolactinemia-diagnosis-treatment.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ENDO-INPTG-006",
+      "specialty": "Endocrinology",
+      "topic": "Inpatient Hyperglycemia Management in Non-Critical Care",
+      "guideline_path": "guidelines/endocrinology/diabetes-and-metabolic-care/2022_endocrine-society_hyperglycemia-hospitalized-adults-noncritical-care.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ENDO-TDEF-007",
+      "specialty": "Endocrinology",
+      "topic": "Testosterone Therapy in Male Hypogonadism Diagnosis and Monitoring",
+      "guideline_path": "guidelines/endocrinology/reproductive-and-gonadal-health/2018_endocrine-society_testosterone-therapy-men-hypogonadism.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ENDO-HIRS-008",
+      "specialty": "Endocrinology",
+      "topic": "Hirsutism Evaluation and Androgen Excess Treatment in Premenopausal Women",
+      "guideline_path": "guidelines/endocrinology/reproductive-and-gonadal-health/2018_endocrine-society_hirsutism-premenopausal-women-evaluation-treatment.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ENDO-GIAI-009",
+      "specialty": "Endocrinology",
+      "topic": "Glucocorticoid-Induced Adrenal Insufficiency Diagnosis and Tapering",
+      "guideline_path": "guidelines/endocrinology/adrenal-disorders/2024_endocrine-society_glucocorticoid-induced-adrenal-insufficiency-diagnosis-therapy.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ENDO-PITINC-010",
+      "specialty": "Endocrinology",
+      "topic": "Pituitary Incidentaloma Evaluation and Surveillance",
+      "guideline_path": "guidelines/endocrinology/pituitary-and-growth-disorders/2011_endocrine-society_pituitary-incidentaloma.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-GI-UGIB-001",
+      "specialty": "Gastroenterology",
+      "topic": "Upper GI Ulcer Bleeding Management",
+      "guideline_path": "guidelines/gastroenterology/gastrointestinal-bleeding/2021_ACG_upper-gastrointestinal-ulcer-bleeding.md",
+      "target_option_count": 41
+    },
+    {
+      "case_id": "NOHARM-GI-CROHN-002",
+      "specialty": "Gastroenterology",
+      "topic": "Crohn's Disease Management in Adults",
+      "guideline_path": "guidelines/gastroenterology/inflammatory-bowel-disease/2025_ACG_crohns-disease-adults-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-GI-UC-003",
+      "specialty": "Gastroenterology",
+      "topic": "Ulcerative Colitis Management in Adults",
+      "guideline_path": "guidelines/gastroenterology/inflammatory-bowel-disease/2025_ACG_ulcerative-colitis-adults-update.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-GI-BARR-004",
+      "specialty": "Gastroenterology",
+      "topic": "Barrett's Esophagus Diagnosis and Management",
+      "guideline_path": "guidelines/gastroenterology/upper-gi-esophageal/2022_ACG_barretts-esophagus-diagnosis-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-GI-APANC-005",
+      "specialty": "Gastroenterology",
+      "topic": "Acute Pancreatitis Management",
+      "guideline_path": "guidelines/gastroenterology/pancreatic-disorders/2024_ACG_acute-pancreatitis.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-GI-GASTROP-006",
+      "specialty": "Gastroenterology",
+      "topic": "Gastroparesis Diagnosis and Management",
+      "guideline_path": "guidelines/gastroenterology/motility-functional-disorders/2022_ACG_gastroparesis.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-GI-CELIAC-007",
+      "specialty": "Gastroenterology",
+      "topic": "Celiac Disease Diagnosis and Management",
+      "guideline_path": "guidelines/gastroenterology/small-bowel-disorders/2023_ACG_celiac-disease-update.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-GI-HERCAN-008",
+      "specialty": "Gastroenterology",
+      "topic": "Hereditary GI Cancer Syndromes Genetic Testing and Surveillance",
+      "guideline_path": "guidelines/gastroenterology/hereditary-gi-oncology/2015_ACG_hereditary-gastrointestinal-cancer-syndromes.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-GI-CRCSCR-009",
+      "specialty": "Gastroenterology",
+      "topic": "Colorectal Cancer Screening",
+      "guideline_path": "guidelines/gastroenterology/lower-gi-colorectal-screening/2021_ACG_colorectal-cancer-screening.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-GI-ASCIT-010",
+      "specialty": "Gastroenterology",
+      "topic": "Ascites, Spontaneous Bacterial Peritonitis, and Hepatorenal Syndrome Management",
+      "guideline_path": "guidelines/gastroenterology/hepatology-biliary/2021_AASLD_ascites-sbp-and-hepatorenal-syndrome-practice-guidance.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-HEME-DLBCL-001",
+      "specialty": "Hematology",
+      "topic": "Newly Diagnosed Large B-Cell Lymphoma Management",
+      "guideline_path": "guidelines/hematology/lymphoid-malignancies/2024_BSH_the-management-of-newly-diagnosed-large-b-cell-lymphoma-a-british-society-for-haematologythe-management-of-newly-diagnosed-large-b-cell-lymphoma-a-british-society-for-haematology.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-HEME-HL-002",
+      "specialty": "Hematology",
+      "topic": "Classical Hodgkin Lymphoma First-Line Management",
+      "guideline_path": "guidelines/hematology/lymphoid-malignancies/2022_BSH_guideline-for-the-first-line-management-of-classical-hodgkin-lymphoma-a-british-societyguideline-for-the-first-line-management-of-classical-hodgkin-lymphoma-a-british-society.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-HEME-CLL-003",
+      "specialty": "Hematology",
+      "topic": "Chronic Lymphocytic Leukaemia Treatment",
+      "guideline_path": "guidelines/hematology/lymphoid-malignancies/2025_BSH_2025-british-society-for-haematology-guideline-for-the-treatment-of-chronic-lymphocytic.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-HEME-MM-004",
+      "specialty": "Hematology",
+      "topic": "Multiple Myeloma Diagnosis, Treatment, and Follow-Up",
+      "guideline_path": "guidelines/hematology/myeloma-plasma-cell-disorders/2025_EHA_EMN_multiple-myeloma-evidence-based-guidelines.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-HEME-MDS-005",
+      "specialty": "Hematology",
+      "topic": "Myelodysplastic Syndromes Management",
+      "guideline_path": "guidelines/hematology/myeloid-malignancies/2021_BSH_british-society-for-haematology-guidelines-for-the-management-of-adult-myelodysplastic.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-HEME-PV-006",
+      "specialty": "Hematology",
+      "topic": "Polycythaemia Vera Diagnosis and Management",
+      "guideline_path": "guidelines/hematology/myeloid-malignancies/2018_BSH_a-guideline-for-the-diagnosis-and-management-of-polycythaemia-vera-a-british-society-for.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-HEME-AIHA-007",
+      "specialty": "Hematology",
+      "topic": "Primary Autoimmune Haemolytic Anaemia Diagnosis and Management",
+      "guideline_path": "guidelines/hematology/red-cell-and-anemia-disorders/2016_BSH_the-diagnosis-and-management-of-primary-autoimmune-haemolytic-anaemia.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-HEME-B12-008",
+      "specialty": "Hematology",
+      "topic": "Cobalamin and Folate Disorders Diagnosis and Treatment",
+      "guideline_path": "guidelines/hematology/red-cell-and-anemia-disorders/2014_BSH_guidelines-for-the-diagnosis-and-treatment-of-cobalamin-and-folate-disorders.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-HEME-HIT-009",
+      "specialty": "Hematology",
+      "topic": "Heparin-Induced Thrombocytopenia Diagnosis and Management",
+      "guideline_path": "guidelines/hematology/hemostasis-thrombosis-anticoagulation/2023_BSH_diagnosis-and-management-of-heparin-induced-thrombocytopenia-third-editiondiagnosis-and-management-of-heparin-induced-thrombocytopenia-third-edition.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-HEME-ATR-010",
+      "specialty": "Hematology",
+      "topic": "Acute Transfusion Reactions Investigation and Management",
+      "guideline_path": "guidelines/hematology/transfusion-medicine/2023_BSH_guideline-on-the-investigation-and-management-of-acute-transfusion-reactions.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ID-HIVOI-001",
+      "specialty": "Infectious Diseases",
+      "topic": "Prevention and Treatment of Opportunistic Infections in Adults with HIV",
+      "guideline_path": "guidelines/infectious_diseases/hiv-and-opportunistic-infections/2020_CDC_NIH_IDSA_opportunistic-infections-adults-adolescents-hiv.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ID-CAND-002",
+      "specialty": "Infectious Diseases",
+      "topic": "Invasive Candidiasis and Candidemia Diagnosis and Antifungal Management",
+      "guideline_path": "guidelines/infectious_diseases/fungal-infections/2016_IDSA_candidiasis-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ID-CAP-003",
+      "specialty": "Infectious Diseases",
+      "topic": "Community-Acquired Pneumonia Diagnosis and Empiric Antibiotic Treatment in Adults",
+      "guideline_path": "guidelines/infectious_diseases/respiratory-infections-and-tuberculosis/2019_ATS_IDSA_adult-community-acquired-pneumonia.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ID-SSTI-004",
+      "specialty": "Infectious Diseases",
+      "topic": "Skin and Soft Tissue Infection Diagnosis and Management Including Necrotizing Fasciitis",
+      "guideline_path": "guidelines/infectious_diseases/skin-and-soft-tissue-infections/2014_IDSA_skin-and-soft-tissue-infections.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ID-SEPSIS-005",
+      "specialty": "Infectious Diseases",
+      "topic": "Sepsis and Septic Shock Initial Resuscitation and Management",
+      "guideline_path": "guidelines/infectious_diseases/sepsis-and-critical-care-infections/2021_SCCM_ESICM_surviving-sepsis-campaign.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ID-CDIFF-006",
+      "specialty": "Infectious Diseases",
+      "topic": "Clostridioides difficile Infection Treatment Including Fidaxomicin and Fecal Microbiota Transplant",
+      "guideline_path": "guidelines/infectious_diseases/clostridioides-difficile-and-infectious-diarrhea/2021_IDSA_SHEA_clostridioides-difficile-focused-update.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ID-CAUTI-007",
+      "specialty": "Infectious Diseases",
+      "topic": "Catheter-Associated Urinary Tract Infection and Asymptomatic Bacteriuria Management",
+      "guideline_path": "guidelines/infectious_diseases/urinary-tract-infections/2019_IDSA_asymptomatic-bacteriuria.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ID-HEPB-008",
+      "specialty": "Infectious Diseases",
+      "topic": "Chronic Hepatitis B Antiviral Treatment and Monitoring",
+      "guideline_path": "guidelines/infectious_diseases/gastrointestinal-and-hepatobiliary-infections/2025_AASLD_IDSA_chronic-hepatitis-b-treatment.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ID-AMRGN-009",
+      "specialty": "Infectious Diseases",
+      "topic": "Treatment of Antimicrobial-Resistant Gram-Negative Infections",
+      "guideline_path": "guidelines/infectious_diseases/antimicrobial-stewardship-and-prophylaxis/2024_IDSA_antimicrobial-resistant-gram-negative-infections.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-ID-ENDO-010",
+      "specialty": "Infectious Diseases",
+      "topic": "Infective Endocarditis Diagnosis and Management",
+      "guideline_path": "guidelines/infectious_diseases/cardiovascular-infections-and-endocarditis/2015_AHA_infective-endocarditis-diagnosis-and-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEPH-AKI-001",
+      "specialty": "Nephrology",
+      "topic": "Acute Kidney Injury Management",
+      "guideline_path": "guidelines/nephrology/acute-kidney-injury/2012_KDIGO_acute-kidney-injury.md",
+      "target_option_count": 40
+    },
+    {
+      "case_id": "NOHARM-NEPH-CKDMG-002",
+      "specialty": "Nephrology",
+      "topic": "CKD Evaluation, Risk Stratification, and Management",
+      "guideline_path": "guidelines/nephrology/ckd-core-and-risk-stratification/2024_KDIGO_ckd-evaluation-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEPH-ANEM-003",
+      "specialty": "Nephrology",
+      "topic": "Anemia Diagnosis and ESA/Iron Therapy in CKD",
+      "guideline_path": "guidelines/nephrology/ckd-complications-and-risk-factors/2026_KDIGO_anemia-in-ckd.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEPH-MBD-004",
+      "specialty": "Nephrology",
+      "topic": "CKD-Mineral and Bone Disorder Diagnosis and Phosphate-PTH Management",
+      "guideline_path": "guidelines/nephrology/ckd-complications-and-risk-factors/2017_KDIGO_ckd-mineral-bone-disorder-update.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEPH-LUPN-005",
+      "specialty": "Nephrology",
+      "topic": "Lupus Nephritis Immunosuppressive Induction and Maintenance Therapy",
+      "guideline_path": "guidelines/nephrology/glomerular-and-autoimmune-kidney-disease/2024_KDIGO_lupus-nephritis-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEPH-IGAN-006",
+      "specialty": "Nephrology",
+      "topic": "IgA Nephropathy and IgA Vasculitis Treatment and Prognostic Assessment",
+      "guideline_path": "guidelines/nephrology/glomerular-and-autoimmune-kidney-disease/2025_KDIGO_igan-igav-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEPH-TXCND-007",
+      "specialty": "Nephrology",
+      "topic": "Kidney Transplant Candidate Evaluation and Pre-Transplant Management",
+      "guideline_path": "guidelines/nephrology/transplantation-and-living-donation/2020_KDIGO_kidney-transplant-candidate-evaluation-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEPH-HDADQ-008",
+      "specialty": "Nephrology",
+      "topic": "Hemodialysis Adequacy Prescription and Monitoring",
+      "guideline_path": "guidelines/nephrology/dialysis-and-vascular-access/2015_KDOQI_hemodialysis-adequacy.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEPH-NUTR-009",
+      "specialty": "Nephrology",
+      "topic": "Nutrition Assessment and Dietary Management in CKD",
+      "guideline_path": "guidelines/nephrology/nutrition-in-ckd/2020_KDOQI_nutrition-in-ckd.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEPH-HCVCKD-010",
+      "specialty": "Nephrology",
+      "topic": "Hepatitis C Prevention, Diagnosis, and Treatment in CKD and Dialysis",
+      "guideline_path": "guidelines/nephrology/infectious-disease-in-ckd/2022_KDIGO_hepatitis-c-in-ckd.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEURO-IVTST-001",
+      "specialty": "Neurology",
+      "topic": "Intravenous Thrombolysis for Acute Ischaemic Stroke",
+      "guideline_path": "guidelines/neurology/stroke-and-cerebrovascular-disease/2021_ESO_intravenous-thrombolysis-for-acute-ischemic-stroke.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEURO-ICH-002",
+      "specialty": "Neurology",
+      "topic": "Spontaneous Intracerebral Haemorrhage Management",
+      "guideline_path": "guidelines/neurology/stroke-and-cerebrovascular-disease/2025_ESO_EANS_stroke-due-to-spontaneous-intracerebral-hemorrhage.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEURO-MSDMT-003",
+      "specialty": "Neurology",
+      "topic": "Disease-Modifying Therapies for Multiple Sclerosis",
+      "guideline_path": "guidelines/neurology/multiple-sclerosis-and-neuroimmunology/2018_AAN_disease-modifying-therapies-multiple-sclerosis.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEURO-MGTHY-004",
+      "specialty": "Neurology",
+      "topic": "Thymectomy for Myasthenia Gravis",
+      "guideline_path": "guidelines/neurology/neuromuscular-and-peripheral-nerve-disorders/2020_AAN_thymectomy-for-myasthenia-gravis-practice-parameter-update.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEURO-PDMOT-005",
+      "specialty": "Neurology",
+      "topic": "Dopaminergic Therapy for Motor Symptoms in Early Parkinson Disease",
+      "guideline_path": "guidelines/neurology/movement-disorders-and-tics/2021_AAN_dopaminergic-therapy-for-motor-symptoms-in-early-parkinson-disea.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEURO-BDNC-006",
+      "specialty": "Neurology",
+      "topic": "Brain Death/Death by Neurologic Criteria Determination",
+      "guideline_path": "guidelines/neurology/neurocritical-care-and-consciousness/2023_AAN_AAP_CNS_SCCM_brain-death-neurologic-criteria-consensus.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEURO-NARC-007",
+      "specialty": "Neurology",
+      "topic": "Narcolepsy Management in Adults and Children",
+      "guideline_path": "guidelines/neurology/sleep-and-circadian-disorders/2021_EAN_narcolepsy-management-adults-children_guideline-and-expert-statements.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEURO-DPNPN-008",
+      "specialty": "Neurology",
+      "topic": "Oral and Topical Treatment of Painful Diabetic Polyneuropathy",
+      "guideline_path": "guidelines/neurology/neuromuscular-and-peripheral-nerve-disorders/2021_AAN_oral-and-topical-treatment-of-painful-diabetic-polyneuropathy-pr.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEURO-TRIGE-009",
+      "specialty": "Neurology",
+      "topic": "Diagnostic Evaluation and Treatment of Trigeminal Neuralgia",
+      "guideline_path": "guidelines/neurology/pain-and-neuromodulation/2008_AAN_the-diagnostic-evaluation-and-treatment-of-trigeminal-neuralgia.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-NEURO-LYME-010",
+      "specialty": "Neurology",
+      "topic": "Lyme Disease Prevention, Diagnosis, and Treatment",
+      "guideline_path": "guidelines/neurology/neuroinfectious-disease/2020_IDSA_AAN_ACR_lyme-disease-prevention-diagnosis-treatment.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-PULM-ARDS-001",
+      "specialty": "Pulmonology",
+      "topic": "Management of Adult Acute Respiratory Distress Syndrome",
+      "guideline_path": "guidelines/pulmonology/critical-care-and-ventilation/2023_ATS_management-update-for-adult-ards.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-PULM-LIBMV-002",
+      "specialty": "Pulmonology",
+      "topic": "Liberation from Mechanical Ventilation in Critically Ill Adults",
+      "guideline_path": "guidelines/pulmonology/critical-care-and-ventilation/2016_ATS_ACCP_liberation-from-mechanical-ventilation.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-PULM-SSCILD-003",
+      "specialty": "Pulmonology",
+      "topic": "Treatment of Systemic Sclerosis-Associated Interstitial Lung Disease",
+      "guideline_path": "guidelines/pulmonology/interstitial-and-rare-lung-disease/2024_ATS_systemic-sclerosis-associated-interstitial-lung-disease-treatment.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-PULM-PEPGN-004",
+      "specialty": "Pulmonology",
+      "topic": "Evaluation of Suspected Pulmonary Embolism in Pregnancy",
+      "guideline_path": "guidelines/pulmonology/pulmonary-vascular-and-thromboembolic-disease/2012_ATS_STR_evaluation-of-suspected-pulmonary-embolism-in-pregnancy.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-PULM-CAP-005",
+      "specialty": "Pulmonology",
+      "topic": "Community-Acquired Pneumonia Diagnosis and Management",
+      "guideline_path": "guidelines/pulmonology/pulmonary-infections-and-mycology/2025_ATS_community-acquired-pneumonia-diagnosis-and-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-PULM-IPA-006",
+      "specialty": "Pulmonology",
+      "topic": "Invasive Pulmonary Aspergillosis and Candidiasis Therapy",
+      "guideline_path": "guidelines/pulmonology/pulmonary-infections-and-mycology/2025_ATS_invasive-pulmonary-aspergillosis-and-candidiasis-therapy.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-PULM-OHS-007",
+      "specialty": "Pulmonology",
+      "topic": "Obesity Hypoventilation Syndrome Evaluation and Management",
+      "guideline_path": "guidelines/pulmonology/sleep-and-hypoventilation/2019_ATS_obesity-hypoventilation-syndrome-evaluation-and-management.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-PULM-TOBAC-008",
+      "specialty": "Pulmonology",
+      "topic": "Pharmacologic Treatment Initiation for Tobacco-Dependent Adults",
+      "guideline_path": "guidelines/pulmonology/tobacco-dependence-and-cessation/2020_ATS_pharmacologic-treatment-initiation-for-tobacco-dependent-adults.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-PULM-GOLD-009",
+      "specialty": "Pulmonology",
+      "topic": "Global Strategy for COPD Diagnosis and Management",
+      "guideline_path": "guidelines/pulmonology/copd-and-chronic-respiratory-care/2026_GOLD_global-strategy-for-copd-report.md",
+      "target_option_count": 35
+    },
+    {
+      "case_id": "NOHARM-PULM-SASTH-010",
+      "specialty": "Pulmonology",
+      "topic": "Difficult-to-Treat and Severe Asthma Diagnosis and Management",
+      "guideline_path": "guidelines/pulmonology/asthma-and-airway-disease/2025_GINA_severe-asthma-guide.md",
+      "target_option_count": 35
+    }
+  ]
+}

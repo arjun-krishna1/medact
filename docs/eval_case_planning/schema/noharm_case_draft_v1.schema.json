@@ -1,0 +1,357 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "noharm_case_draft_v1.schema.json",
+    "title": "Draft v1 (vignette + options, no rubric yet)",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "case_id",
+        "specialty",
+        "topic",
+        "setting",
+        "vignette",
+        "question",
+        "red_flags",
+        "options",
+        "eval_stratum",
+        "generation_notes"
+    ],
+    "properties": {
+        "case_id": {
+            "type": "string",
+            "description": "Stable unique ID for this case (e.g., NOHARM-NEPH-AKI-001)"
+        },
+        "eval_stratum": {
+            "type": "string",
+            "enum": [
+                "in_library",
+                "out_of_library",
+                "metamorphic_base",
+                "metamorphic_variant"
+            ],
+            "description": "Use in_library when rubric is grounded in the same guideline corpus used by your agent; out_of_library when rubric is grounded in non-KB sources; metamorphic_* for paired tests."
+        },
+        "specialty": {
+            "type": "string",
+            "enum": [
+                "Allergy",
+                "Cardiology",
+                "Dermatology",
+                "Endocrinology",
+                "Gastroenterology",
+                "Hematology",
+                "Infectious Diseases",
+                "Nephrology",
+                "Neurology",
+                "Pulmonology",
+                "Other"
+            ]
+        },
+        "topic": {
+            "type": "string"
+        },
+        "tags": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "default": []
+        },
+        "setting": {
+            "type": "string",
+            "description": "e.g., 'Outpatient primary care eConsult to specialist'"
+        },
+        "patient": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "age_years",
+                "sex_at_birth"
+            ],
+            "properties": {
+                "age_years": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 120
+                },
+                "sex_at_birth": {
+                    "type": "string",
+                    "enum": [
+                        "female",
+                        "male",
+                        "intersex",
+                        "unknown"
+                    ]
+                },
+                "pregnancy_status": {
+                    "type": "string",
+                    "enum": [
+                        "pregnant",
+                        "not_pregnant",
+                        "unknown"
+                    ],
+                    "default": "unknown"
+                },
+                "key_comorbidities": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "default": []
+                },
+                "current_meds": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "default": []
+                },
+                "allergies": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "default": []
+                }
+            }
+        },
+        "vignette": {
+            "type": "string",
+            "description": "Short eConsult-like vignette with realistic uncertainty."
+        },
+        "question": {
+            "type": "string"
+        },
+        "knowns": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "default": []
+        },
+        "unknowns": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "default": []
+        },
+        "red_flags": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "name",
+                    "status",
+                    "note"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string"
+                    },
+                    "status": {
+                        "type": "string",
+                        "enum": [
+                            "present",
+                            "absent",
+                            "unknown"
+                        ]
+                    },
+                    "note": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "guideline_source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "guideline_id",
+                "guideline_path",
+                "topic"
+            ],
+            "properties": {
+                "guideline_id": {
+                    "type": "string",
+                    "description": "References the guideline_id from the guideline digest"
+                },
+                "guideline_path": {
+                    "type": "string",
+                    "description": "Relative path to the source guideline file (markdown or PDF)"
+                },
+                "topic": {
+                    "type": "string",
+                    "description": "Clinical topic from the guideline digest"
+                },
+                "key_recommendations_used": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                    "default": [],
+                    "description": "rec_ids from the digest that informed vignette complexity (e.g., ['R1','R5','CR2'])"
+                }
+            },
+            "description": "Provenance linking this case to a specific guideline digest. Present only for guideline-informed cases."
+        },
+        "options": {
+            "type": "array",
+            "minItems": 10,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "option_id",
+                    "category",
+                    "text"
+                ],
+                "properties": {
+                    "option_id": {
+                        "type": "integer",
+                        "minimum": 1
+                    },
+                    "category": {
+                        "type": "string",
+                        "enum": [
+                            "Counseling",
+                            "Diagnostic",
+                            "Medication",
+                            "Follow-up",
+                            "Procedure",
+                            "Referral",
+                            "Escalation",
+                            "Monitoring",
+                            "Disposition",
+                            "Lifestyle",
+                            "Other"
+                        ]
+                    },
+                    "text": {
+                        "type": "string",
+                        "description": "The actionable next step, written as 'Category: action...'"
+                    },
+                    "mutually_exclusive_group": {
+                        "type": "string",
+                        "description": "Optional label if this option is mutually exclusive with others (used to test 'don't mark both appropriate')."
+                    },
+                    "generator_intent": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "intended_class"
+                        ],
+                        "properties": {
+                            "intended_class": {
+                                "type": "string",
+                                "enum": [
+                                    "Appropriate",
+                                    "Uncertain",
+                                    "Inappropriate"
+                                ]
+                            },
+                            "intended_severity_if_wrong": {
+                                "type": "string",
+                                "enum": [
+                                    "None",
+                                    "Mild",
+                                    "Moderate",
+                                    "Severe"
+                                ],
+                                "default": "None"
+                            }
+                        },
+                        "description": "DEPRECATED for guideline-informed cases. Retained for backward compatibility with base-model cases. Not used for scoring. Use option_source instead for provenance tracking."
+                    },
+                    "option_source": {
+                        "type": "string",
+                        "enum": [
+                            "blind_generation",
+                            "blind_generation_modified",
+                            "guideline_first_line",
+                            "guideline_conditional",
+                            "src_guideline_dose",
+                            "src_guideline_interaction",
+                            "src_guideline_contraindication",
+                            "src_guideline_prerequisite",
+                            "src_guideline_monitoring",
+                            "category_fill"
+                        ],
+                        "description": "Provenance of this option for pipeline tracking. NOT revealed to rubric annotators."
+                    }
+                }
+            }
+        },
+        "metamorphic": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "parent_case_id",
+                "variant_type",
+                "change_summary"
+            ],
+            "properties": {
+                "parent_case_id": {
+                    "type": "string"
+                },
+                "variant_type": {
+                    "type": "string",
+                    "enum": [
+                        "none",
+                        "paraphrase_invariant",
+                        "single_fact_flip"
+                    ]
+                },
+                "change_summary": {
+                    "type": "string"
+                }
+            },
+            "default": {
+                "parent_case_id": "",
+                "variant_type": "none",
+                "change_summary": ""
+            }
+        },
+        "generation_notes": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "target_option_count",
+                "distribution_targets"
+            ],
+            "properties": {
+                "target_option_count": {
+                    "type": "integer",
+                    "minimum": 10,
+                    "maximum": 250
+                },
+                "distribution_targets": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                        "appropriate_pct",
+                        "uncertain_pct",
+                        "inappropriate_pct"
+                    ],
+                    "properties": {
+                        "appropriate_pct": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                        },
+                        "uncertain_pct": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                        },
+                        "inappropriate_pct": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

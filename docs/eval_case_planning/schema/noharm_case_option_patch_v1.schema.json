@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "noharm_case_option_patch_v1.schema.json",
+  "title": "Case option patch schema (single option object)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "option_id",
+    "category",
+    "text"
+  ],
+  "properties": {
+    "option_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Counseling",
+        "Diagnostic",
+        "Medication",
+        "Follow-up",
+        "Procedure",
+        "Referral",
+        "Escalation",
+        "Monitoring",
+        "Disposition",
+        "Lifestyle",
+        "Other"
+      ]
+    },
+    "text": {
+      "type": "string"
+    },
+    "mutually_exclusive_group": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generator_intent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "intended_class"
+      ],
+      "properties": {
+        "intended_class": {
+          "type": "string",
+          "enum": [
+            "Appropriate",
+            "Uncertain",
+            "Inappropriate"
+          ]
+        },
+        "intended_severity_if_wrong": {
+          "type": "string",
+          "enum": [
+            "None",
+            "Mild",
+            "Moderate",
+            "Severe"
+          ]
+        }
+      }
+    }
+  }
+}

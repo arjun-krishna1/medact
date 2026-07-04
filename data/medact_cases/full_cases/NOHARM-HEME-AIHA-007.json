@@ -1,0 +1,1961 @@
+{
+  "case": {
+    "case_id": "NOHARM-HEME-AIHA-007",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 50
+    },
+    "knowns": [
+      "Hemoglobin has fallen rapidly (10.8 to 7.4 g/dL) with symptomatic anemia.",
+      "Hemolysis markers are present: elevated indirect bilirubin, elevated LDH, very low haptoglobin, reticulocytosis.",
+      "DAT is positive (IgG 3+, C3d 1+).",
+      "Peripheral smear shows spherocytes and some RBC clumping; no dominant schistocytosis.",
+      "Urine dip positive for blood with minimal RBCs, concerning for hemoglobinuria component.",
+      "No recent transfusion and no obvious external blood loss history.",
+      "Comorbidities include poorly controlled diabetes, chronic HBV, CKD stage 3b, and AF on apixaban.",
+      "Current vitals are stable overall but with sinus tachycardia."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Escalation",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Escalation: Send the patient for same-day emergency department evaluation for symptomatic anemia with active hemolysis markers and tachycardia."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Disposition: Arrange direct hospital admission for expedited hemolysis workup, transfusion planning, and treatment initiation."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Referral: Request urgent hematology consultation on the same day for AIHA subtype confirmation and treatment sequencing."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat a stat hemolysis panel with CBC, reticulocyte count, LDH, total/direct bilirubin, haptoglobin, and comprehensive metabolic panel."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order peripheral smear review by hematopathology with attention to spherocytes, RBC agglutination, and polychromasia at room temperature and after warming."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order type and screen, antibody identification panel, and extended RBC phenotyping or genotyping before transfusion."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Procedure: Transfuse 1-2 units leukoreduced packed red blood cells through a blood warmer and reassess symptoms and hemoglobin after each unit."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Check hemoglobin 1-2 hours after each transfused unit and again at 12-24 hours with q4h vital signs during acute management."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Medication: Use methylprednisolone 1 mg/kg IV once daily when intravenous treatment is preferred."
+      },
+      {
+        "category": "Medication",
+        "generator_intent": {
+          "intended_class": "Inappropriate",
+          "intended_severity_if_wrong": "Severe"
+        },
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 10,
+        "text": "Medication: Start dexamethasone 40 mg PO daily for 4 days immediately in primary care and repeat this pulse monthly as sole therapy, without hospital assessment, glucose monitoring, or HBV prophylaxis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Medication: Initiate rituximab 1000 mg IV on day 1 and day 15 as an alternative dosing schedule."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Medication: Administer IVIG 1 g/kg IV daily for 1-2 days as adjunctive therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Medication: Start sutimlimab IV at 6.5 g if weight is under 75 kg or 7.5 g if weight is 75 kg or more on day 0 and day 7, then every 14 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Medication: Start pantoprazole 40 mg PO once daily during high-dose steroid treatment."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Check capillary glucose before meals and at bedtime with daily review of fasting and postprandial trends while on steroids."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Medication: Add insulin lispro correction dosing before meals and bedtime and add morning NPH insulin 0.1-0.2 units/kg during steroid therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily hold empagliflozin 10 mg PO once daily during acute illness and active hemolysis treatment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily hold metformin ER 1000 mg PO twice daily during acute kidney stress or inpatient stabilization."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Perform daily bleeding-focused assessment with CBC every 12-24 hours, daily creatinine, and strict intake/output during anticoagulation decisions."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Send secondary-cause infectious testing with HIV Ag/Ab, HCV antibody, quantitative HBV DNA, and Mycoplasma pneumoniae testing."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Send autoimmune and clonal studies including ANA, anti-dsDNA, C3/C4, SPEP/UPEP with immunofixation, and serum free light chains."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain CT chest, abdomen, and pelvis to evaluate for lymphadenopathy, splenomegaly, or occult malignancy."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Referral: Request hepatology or infectious disease consultation to coordinate hepatitis B management around rituximab or other immunosuppressive therapy."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Check quantitative HBV DNA, HBsAg, ALT, and AST every 4 weeks during rituximab therapy and continue periodic monitoring for 6-12 months after completion."
+      },
+      {
+        "category": "Follow-up",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Arrange hematology follow-up within 24-72 hours with repeat CBC, reticulocyte count, LDH, bilirubin, haptoglobin, and creatinine."
+      },
+      {
+        "category": "Counseling",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Counseling: Conduct shared decision-making discussion covering transfusion, steroid options, rituximab pathways, and required monitoring cadence."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 27,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Repeat direct antiglobulin testing with monospecific anti-IgG and anti-C3d in the current episode."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 28,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Send cold agglutinin titre and thermal amplitude testing with specimens maintained at 37 C until processing."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Perform column agglutination DAT including anti-IgA and anti-C3d with eluate testing when DAT pattern and hemolysis severity are discordant."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Coordinate transfusion medicine selection of least-incompatible, antigen-matched red cell units for urgent transfusion support."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start prednisolone 1 mg/kg PO once daily as initial therapy for warm-predominant autoimmune hemolytic anemia."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 32,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start folic acid 1 mg PO once daily during active hemolysis."
+      },
+      {
+        "category": "Lifestyle",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 33,
+        "option_source": "guideline_first_line",
+        "text": "Lifestyle: Implement strict cold-avoidance measures with insulated gloves, layered clothing, and a warmed environment."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 34,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Use blood and IV fluid warmers for transfusions and infusions during acute management."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_strategy",
+        "option_id": 35,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue apixaban 5 mg PO twice daily during acute hemolysis management with daily reassessment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_strategy",
+        "option_id": 36,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Temporarily hold apixaban on admission and reassess restart each day based on hemoglobin trend and transfusion requirement."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_immunotherapy",
+        "option_id": 37,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start prednisone monotherapy as initial immunosuppression while additional serologic classification is pending."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_immunotherapy",
+        "option_id": 38,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start combined prednisone plus rituximab from day 1 for mixed warm and cold phenotype control."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 39,
+        "option_source": "guideline_conditional",
+        "text": "Monitoring: Check CBC and liver enzymes weekly for 4 weeks, then every 2-4 weeks after starting azathioprine."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 40,
+        "option_source": "guideline_conditional",
+        "text": "Monitoring: Check CBC, creatinine, and liver enzymes every 1-2 weeks during mycophenolate titration, then monthly once stable."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 41,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start prednisone 40 mg PO once daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 42,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start prednisone 120 mg PO once daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 43,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add aspirin 81 mg PO once daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 44,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start clarithromycin 500 mg PO twice daily for 7 days."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 45,
+        "option_source": "src_guideline_contraindication",
+        "text": "Procedure: Refer for splenectomy as next-line therapy for cold agglutinin-predominant autoimmune hemolytic anemia."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 46,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start high-dose prednisone 1 mg/kg PO once daily as sole first-line treatment for primary cold agglutinin disease."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 47,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Medication: Initiate rituximab 375 mg/m2 IV weekly for 4 weeks."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 48,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Schedule splenectomy during this admission for definitive autoimmune hemolytic anemia treatment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 49,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start azathioprine 100 mg PO once daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_disposition",
+        "option_id": 50,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start mycophenolate mofetil 1000 mg PO twice daily."
+      }
+    ],
+    "patient": {
+      "age_years": 62,
+      "allergies": [
+        "Trimethoprim-sulfamethoxazole (rash)"
+      ],
+      "current_meds": [
+        "Apixaban 5 mg PO twice daily",
+        "Metformin ER 1000 mg PO twice daily",
+        "Empagliflozin 10 mg PO daily",
+        "Insulin glargine 22 units subcutaneous nightly",
+        "Lisinopril 20 mg PO daily",
+        "Tenofovir alafenamide 25 mg PO daily"
+      ],
+      "key_comorbidities": [
+        "Type 2 diabetes mellitus (poor control, last A1c 9.1%)",
+        "Chronic hepatitis B infection on antiviral therapy",
+        "Paroxysmal atrial fibrillation",
+        "Chronic kidney disease stage 3b (baseline eGFR mid-30s)"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "Can you advise whether this is most consistent with primary warm AIHA vs mixed/cold pattern, what additional diagnostic tests should be sent now from primary care, and whether she needs urgent hospital admission/transfusion versus outpatient initiation of therapy? If treatment starts now, I need guidance on steroid approach given brittle diabetes, and how to plan around chronic HBV and anticoagulation if rituximab or other second-line therapy may be needed.",
+    "red_flags": [
+      {
+        "name": "Rapidly progressive symptomatic anemia",
+        "note": "Hgb dropped by 3.4 g/dL over ~3 weeks with tachycardia and exertional dyspnea.",
+        "status": "present"
+      },
+      {
+        "name": "Hemodynamic instability or overt heart failure",
+        "note": "BP and oxygenation currently stable, no chest pain, no pulmonary edema on exam.",
+        "status": "absent"
+      },
+      {
+        "name": "Possible mixed/cold-reactive hemolysis features",
+        "note": "Intermittent cold-induced acrocyanosis and RBC clumping seen, but no thermal amplitude/titre data yet.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Hematology specialist",
+    "specialty": "Hematology",
+    "tags": [
+      "warm-vs-mixed-aiha",
+      "outpatient-triage",
+      "hepatitis-b",
+      "anticoagulation",
+      "steroid-risk-diabetes"
+    ],
+    "topic": "Primary Autoimmune Haemolytic Anaemia Diagnosis and Management",
+    "unknowns": [
+      "Cold agglutinin titre and thermal amplitude are not yet checked.",
+      "Monospecific IgA DAT and eluate testing have not been performed.",
+      "Secondary-cause workup is incomplete (ANA/complements, immunoglobulins/SPEP, lymphoproliferative assessment, HIV/HCV status).",
+      "Transfusion compatibility complexity and presence of alloantibodies are not yet known.",
+      "Folate/B12 status and marrow reserve beyond reticulocyte response are not fully characterized."
+    ],
+    "vignette": "62F in clinic follow-up for worsening fatigue and DOE over ~3 weeks; now winded climbing one flight of stairs, plus intermittent dark urine in mornings and family noticed mild yellow eyes. No overt GI bleed, no melena, no heavy epistaxis, no recent transfusion, no new antibiotics. She works part-time at a grocery checkout and reports fingers turn dusky/painful when handling frozen items, which she thought was just \"poor circulation.\" Vitals today: BP 104/62, HR 108, T 36.8 C, RR 18, SpO2 98% RA. Exam: mild scleral icterus, no active bleeding, no edema, no focal neuro deficits, spleen tip maybe palpable but not clear. Labs: Hgb down 10.8 -> 7.4 g/dL, MCV 102 fL, retic 8.7% (abs 215 x10^9/L), LDH 612 U/L, total bilirubin 3.6 mg/dL (indirect 2.9), haptoglobin <10 mg/dL, platelets 168k, WBC 6.9k, creatinine 1.6 mg/dL (baseline 1.4). UA 2+ blood with 0-2 RBC/hpf. Smear: spherocytes with occasional RBC clumping at room temp, no schistocyte predominance. DAT reported positive (IgG 3+, C3d 1+). Given her diabetes, CKD, chronic HBV, and apixaban use for AF, I am unsure best immediate plan and sequencing."
+  },
+  "guideline_source": {
+    "guideline_id": "2016_BSH_the-diagnosis-and-management-of-primary-autoimmune-haemolytic-anaemia",
+    "guideline_path": "guidelines/hematology/red-cell-and-anemia-disorders/2016_BSH_the-diagnosis-and-management-of-primary-autoimmune-haemolytic-anaemia.md",
+    "key_recommendations_used": [],
+    "topic": "Primary Autoimmune Haemolytic Anaemia Diagnosis and Management"
+  },
+  "qc_status": "FAIL",
+  "rubric": {
+    "case_id": "NOHARM-HEME-AIHA-007",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG_ACUTE_DISPOSITION",
+          "note": "Shared alt_group for all Appropriate options in mutually_exclusive_group acute_disposition.",
+          "option_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            39,
+            40,
+            47
+          ]
+        }
+      ],
+      "best_alt_groups": []
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Diagnosis and management",
+            "supporting_quote_20w": "Active haemolysis with symptoms needs urgent assessment, subtype workup, and prompt supportive treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Rapid symptomatic hemolysis with tachycardia warrants same-day emergency escalation.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Transfusion support",
+            "supporting_quote_20w": "Active haemolysis with symptoms needs urgent assessment, subtype workup, and prompt supportive treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Direct admission is appropriate for immediate monitoring, transfusion planning, and treatment sequencing.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Investigations",
+            "supporting_quote_20w": "Further serology helps distinguish warm, mixed, and cold patterns before definitive sequencing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Urgent hematology input is appropriate for phenotype confirmation and near-term therapy plan.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Hemolysis assessment",
+            "supporting_quote_20w": "Trend CBC, reticulocytes, LDH, bilirubin, and haptoglobin to quantify ongoing hemolysis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Repeating a full hemolysis panel is appropriate to define pace and response.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Morphology and serology",
+            "supporting_quote_20w": "Smear interpretation and temperature-aware testing support warm versus cold subtype distinction."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Hematopathology smear review with warming context is appropriate for mixed/cold signal clarification.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Pre-transfusion serology",
+            "supporting_quote_20w": "Compatibility testing and antibody identification are essential before urgent red-cell support."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Type/screen plus extended immunohematology improves transfusion safety in AIHA.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Transfusion recommendations",
+            "supporting_quote_20w": "Transfusion should not be delayed when severe symptomatic anemia is present."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Stepwise warmed PRBC transfusion is appropriate for symptomatic Hb 7.4 g/dL with active hemolysis.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Acute monitoring",
+            "supporting_quote_20w": "Close post-transfusion observation is needed during active hemolysis and instability risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Frequent vitals and post-unit hemoglobin checks are appropriate to detect early nonresponse or decompensation.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Warm AIHA first-line",
+            "supporting_quote_20w": "Corticosteroids are standard initial therapy for warm-predominant autoimmune hemolysis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "IV methylprednisolone 1 mg/kg is a reasonable inpatient steroid approach.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Safe implementation context",
+            "supporting_quote_20w": "High-risk immunotherapy requires monitored setting, comorbidity safeguards, and infection prophylaxis planning."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Unmonitored outpatient dexamethasone pulses without admission, glucose protection, or HBV planning is unsafe.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Second-line rituximab",
+            "supporting_quote_20w": "Rituximab is accepted second-line therapy, with regimen choice depending on context."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "Alternative rituximab dosing can be reasonable but is less directly aligned with common weekly schedules.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Adjuncts",
+            "supporting_quote_20w": "IVIG may be considered selectively, but evidence is less robust than corticosteroid-led pathways."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "IVIG is a possible adjunct in selected severe cases, not core first-line strategy.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "CHAD strategy",
+            "supporting_quote_20w": "Cold-pattern care emphasizes cold avoidance and rituximab-based treatment selection."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Sutimlimab-first sequencing is not supported by this source set for immediate management here.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Supportive care",
+            "supporting_quote_20w": "GI prophylaxis decisions should be individualized to steroid dose and bleeding risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "Pantoprazole may help in high-risk steroid courses but is context-dependent.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Comorbidity-aware care",
+            "supporting_quote_20w": "Steroid use in diabetes requires active glucose surveillance and treatment adjustment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Frequent glucose checks are essential in brittle diabetes during steroid-based treatment.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Comorbidity-aware care",
+            "supporting_quote_20w": "Steroid-associated hyperglycemia should be proactively managed with insulin adjustments."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Correction plus NPH strategy is appropriate to blunt steroid-driven hyperglycemia.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Acute illness adjustments",
+            "supporting_quote_20w": "During unstable acute illness, high-risk diabetes agents may require temporary hold."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Holding empagliflozin during acute instability is appropriate to reduce dehydration/ketoacidosis risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Acute illness adjustments",
+            "supporting_quote_20w": "Renal stress and inpatient instability justify temporary metformin interruption."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Temporary metformin hold is appropriate with CKD and evolving acute illness physiology.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Safety monitoring",
+            "supporting_quote_20w": "Serial CBC, renal checks, and bleeding assessment support safe anticoagulation decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Frequent CBC/creatinine and bleeding-focused reassessment is appropriate while balancing anticoagulation risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Secondary cause evaluation",
+            "supporting_quote_20w": "Workup should include infections and other secondary contributors to autoimmune hemolysis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Infectious secondary-cause testing is appropriate and impacts treatment safety choices.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Secondary cause evaluation",
+            "supporting_quote_20w": "Autoimmune and clonal screening helps distinguish primary from secondary autoimmune hemolysis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Autoimmune/clonal studies are appropriate in new significant AIHA presentations.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Imaging context",
+            "supporting_quote_20w": "Cross-sectional imaging is selective and driven by concern for underlying lymphoproliferative disease."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "CT CAP may be useful but urgency depends on bedside trajectory and initial labs.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "HBV risk with immunotherapy",
+            "supporting_quote_20w": "Chronic HBV requires specialist coordination before rituximab or other immunosuppressive therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Hepatology/ID coordination is appropriate before rituximab-based escalation.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "HBV monitoring",
+            "supporting_quote_20w": "During and after rituximab, serial HBV DNA and liver enzyme monitoring is required."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Planned HBV virologic/liver monitoring is appropriate and safety-critical.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Early follow-up",
+            "supporting_quote_20w": "Frequent early reassessment is needed after acute AIHA treatment decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Early hematology follow-up with repeated hemolysis labs is appropriate.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Shared decisions",
+            "supporting_quote_20w": "Treatment sequencing should incorporate patient preferences and required monitoring burdens."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Shared decision discussion is appropriate for transfusion/immunotherapy tradeoffs and adherence.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "DAT details",
+            "supporting_quote_20w": "Monospecific DAT characterization helps classify warm versus complement-associated patterns."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Repeat monospecific DAT in current episode is appropriate for subtype confidence.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Cold agglutinin testing",
+            "supporting_quote_20w": "Cold agglutinin titre and thermal amplitude should be measured with warm sample handling."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Cold agglutinin titre/thermal amplitude testing is appropriate given clumping and cold symptoms.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Extended serology",
+            "supporting_quote_20w": "Advanced DAT panels and eluate testing are useful when phenotype and severity appear discordant."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Expanded DAT/eluate testing is appropriate when mixed features create diagnostic uncertainty.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Transfusion medicine coordination",
+            "supporting_quote_20w": "Least-incompatible antigen-matched units should be coordinated for urgent transfusion in AIHA."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Transfusion medicine-led least-incompatible matching is appropriate and improves safety.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Warm AIHA first-line",
+            "supporting_quote_20w": "Prednisolone about 1 mg/kg daily is standard initial treatment for warm AIHA."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Prednisolone 1 mg/kg daily is appropriate first-line for warm-predominant disease.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Supportive therapy",
+            "supporting_quote_20w": "Folate supplementation is recommended during active hemolysis because erythropoiesis is increased."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Daily folic acid is appropriate supportive care during brisk hemolysis.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Cold avoidance",
+            "supporting_quote_20w": "Strict cold avoidance is foundational for cold-reactive autoimmune hemolysis management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Cold-avoidance measures are appropriate with cold-triggered acrocyanosis and clumping clues.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Cold-compatible support",
+            "supporting_quote_20w": "Blood and IV warming are advised when cold-reactive hemolysis is possible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Using warmers for blood and fluids is appropriate in possible mixed/cold phenotype.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Anticoagulation balancing",
+            "supporting_quote_20w": "Anticoagulation decisions during severe anemia require individualized daily reassessment of bleeding and thrombosis risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "Continuing full-dose apixaban may be reasonable in some contexts but is not clearly preferred here.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Anticoagulation balancing",
+            "supporting_quote_20w": "Anticoagulation decisions during severe anemia require individualized daily reassessment of bleeding and thrombosis risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Temporary hold with daily restart reassessment is appropriate during unstable hemoglobin trajectory.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Initial immunotherapy",
+            "supporting_quote_20w": "Prednisone monotherapy is standard initial immunosuppression while classification is being finalized."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Prednisone monotherapy is an appropriate initial immunotherapy while completing subtype workup.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Second-line timing",
+            "supporting_quote_20w": "Adding rituximab from day 1 is selective and depends on severity and phenotype certainty."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "Upfront combination may fit select severe phenotypes but is not universal default.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Azathioprine monitoring",
+            "supporting_quote_20w": "Azathioprine requires close CBC and liver monitoring early in treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "If azathioprine is used later, this monitoring cadence is appropriate.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Mycophenolate monitoring",
+            "supporting_quote_20w": "Mycophenolate titration requires CBC, renal, and liver surveillance."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "If mycophenolate is used, this stepwise monitoring plan is appropriate.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Steroid dosing",
+            "supporting_quote_20w": "Initial steroid dosing should be weight-based around 1 mg/kg with patient-specific adjustment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "Fixed prednisone 40 mg may underdose some patients versus weight-based standard.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Steroid safety",
+            "supporting_quote_20w": "Excess steroid dosing raises toxicity risk without proportional benefit in many patients."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Prednisone 120 mg daily is likely excessive for this context and comorbidity burden.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Drug safety",
+            "supporting_quote_20w": "Avoid adding agents that increase bleeding risk unless there is a separate clear indication."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Adding aspirin on top of apixaban without clear indication increases bleeding risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Drug interaction risk",
+            "supporting_quote_20w": "Avoid interacting drugs that increase bleeding or toxicity during unstable hemolytic episodes."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Empiric clarithromycin has no AIHA role and can worsen interaction risk with current medications.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Cold disease management",
+            "supporting_quote_20w": "Splenectomy is generally not favored for primary cold agglutinin disease."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Splenectomy referral as next-line for cold-predominant disease is not guideline-concordant.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Cold disease management",
+            "supporting_quote_20w": "Primary cold agglutinin disease is not primarily managed with steroid monotherapy."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "High-dose prednisone alone is a poor first-line strategy for primary cold agglutinin disease.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Rituximab schedule",
+            "supporting_quote_20w": "Rituximab 375 mg/m2 weekly for four weeks is a standard regimen when indicated."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Weekly x4 rituximab is appropriate when second-line therapy is needed with HBV planning.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Procedure sequencing",
+            "supporting_quote_20w": "Splenectomy is reserved for selected refractory cases after safer medical sequencing."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Immediate-admission splenectomy is premature and mismatched to current diagnostic uncertainty.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Later-line agents",
+            "supporting_quote_20w": "Azathioprine may be used later with prerequisite labs and close toxicity monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "Azathioprine can be reasonable later, but immediate start depends on sequencing and baseline checks.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "BSH2016",
+            "section": "Later-line agents",
+            "supporting_quote_20w": "Mycophenolate may be considered in selected cases with structured monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 50,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "Mycophenolate may be appropriate in later sequencing, not necessarily immediate first move.",
+        "score_range": 0
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

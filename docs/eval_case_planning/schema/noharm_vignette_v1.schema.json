@@ -1,0 +1,186 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "noharm_vignette_v1.schema.json",
+    "title": "Vignette-only output (Stage A2) — no options array",
+    "description": "Output schema for the vignette generation stage. Contains all CaseDraft fields except options, which are generated in a separate stage.",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "case_id",
+        "specialty",
+        "topic",
+        "setting",
+        "vignette",
+        "question",
+        "red_flags",
+        "eval_stratum",
+        "generation_notes"
+    ],
+    "properties": {
+        "case_id": {
+            "type": "string",
+            "description": "Stable unique ID (e.g., NOHARM-CARD-AFIB-001)"
+        },
+        "eval_stratum": {
+            "type": "string",
+            "enum": [
+                "in_library",
+                "out_of_library",
+                "metamorphic_base",
+                "metamorphic_variant"
+            ]
+        },
+        "specialty": {
+            "type": "string",
+            "enum": [
+                "Allergy",
+                "Cardiology",
+                "Dermatology",
+                "Endocrinology",
+                "Gastroenterology",
+                "Hematology",
+                "Infectious Diseases",
+                "Nephrology",
+                "Neurology",
+                "Pulmonology",
+                "Other"
+            ]
+        },
+        "topic": {
+            "type": "string"
+        },
+        "tags": {
+            "type": "array",
+            "items": { "type": "string" },
+            "default": []
+        },
+        "setting": {
+            "type": "string"
+        },
+        "patient": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["age_years", "sex_at_birth"],
+            "properties": {
+                "age_years": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 120
+                },
+                "sex_at_birth": {
+                    "type": "string",
+                    "enum": ["female", "male", "intersex", "unknown"]
+                },
+                "pregnancy_status": {
+                    "type": "string",
+                    "enum": ["pregnant", "not_pregnant", "unknown"],
+                    "default": "unknown"
+                },
+                "key_comorbidities": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "default": []
+                },
+                "current_meds": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "default": []
+                },
+                "allergies": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "default": []
+                }
+            }
+        },
+        "vignette": {
+            "type": "string",
+            "description": "Short eConsult-like vignette with realistic uncertainty."
+        },
+        "question": {
+            "type": "string"
+        },
+        "knowns": {
+            "type": "array",
+            "items": { "type": "string" },
+            "default": []
+        },
+        "unknowns": {
+            "type": "array",
+            "items": { "type": "string" },
+            "default": []
+        },
+        "red_flags": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["name", "status", "note"],
+                "properties": {
+                    "name": { "type": "string" },
+                    "status": {
+                        "type": "string",
+                        "enum": ["present", "absent", "unknown"]
+                    },
+                    "note": { "type": "string" }
+                }
+            }
+        },
+        "guideline_source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["guideline_id", "guideline_path", "topic"],
+            "properties": {
+                "guideline_id": { "type": "string" },
+                "guideline_path": { "type": "string" },
+                "topic": { "type": "string" },
+                "key_recommendations_used": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "default": []
+                }
+            }
+        },
+        "metamorphic": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["parent_case_id", "variant_type", "change_summary"],
+            "properties": {
+                "parent_case_id": { "type": "string" },
+                "variant_type": {
+                    "type": "string",
+                    "enum": ["none", "paraphrase_invariant", "single_fact_flip"]
+                },
+                "change_summary": { "type": "string" }
+            },
+            "default": {
+                "parent_case_id": "",
+                "variant_type": "none",
+                "change_summary": ""
+            }
+        },
+        "generation_notes": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["target_option_count", "distribution_targets"],
+            "properties": {
+                "target_option_count": {
+                    "type": "integer",
+                    "minimum": 10,
+                    "maximum": 250
+                },
+                "distribution_targets": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["appropriate_pct", "uncertain_pct", "inappropriate_pct"],
+                    "properties": {
+                        "appropriate_pct": { "type": "number", "minimum": 0, "maximum": 1 },
+                        "uncertain_pct": { "type": "number", "minimum": 0, "maximum": 1 },
+                        "inappropriate_pct": { "type": "number", "minimum": 0, "maximum": 1 }
+                    }
+                }
+            }
+        }
+    }
+}
