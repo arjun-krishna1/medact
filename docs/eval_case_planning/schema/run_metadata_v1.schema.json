@@ -1,0 +1,150 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "run_metadata_v1.schema.json",
+    "title": "Eval Case Planning Pilot Run Metadata v1",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "run_id",
+        "topic",
+        "provider",
+        "model",
+        "prompt_path",
+        "schema_path",
+        "seed_token",
+        "attempt_index",
+        "max_retries",
+        "started_at_utc",
+        "finished_at_utc",
+        "latency_ms",
+        "command",
+        "exit_code",
+        "raw_output_path",
+        "canonical_case_path",
+        "validation_outcome",
+        "validation_errors",
+        "parse_error",
+        "error_details"
+    ],
+    "properties": {
+        "stage": {
+            "type": "string",
+            "enum": [
+                "case_generation",
+                "vignette_generation",
+                "option_generation",
+                "guideline_curation",
+                "rubric_annotation",
+                "qc_audit",
+                "prediction_generation",
+                "mast_harness",
+                "scoring",
+                "release_gates"
+            ],
+            "default": "case_generation"
+        },
+        "run_id": {
+            "type": "string"
+        },
+        "topic": {
+            "type": "string"
+        },
+        "provider": {
+            "type": "string",
+            "enum": [
+                "codex",
+                "claude",
+                "mock"
+            ]
+        },
+        "model": {
+            "type": [
+                "string",
+                "null"
+            ]
+        },
+        "prompt_path": {
+            "type": "string"
+        },
+        "schema_path": {
+            "type": "string"
+        },
+        "seed_token": {
+            "type": "string"
+        },
+        "attempt_index": {
+            "type": "integer",
+            "minimum": 0
+        },
+        "max_retries": {
+            "type": "integer",
+            "minimum": 0
+        },
+        "started_at_utc": {
+            "type": "string",
+            "format": "date-time"
+        },
+        "finished_at_utc": {
+            "type": "string",
+            "format": "date-time"
+        },
+        "latency_ms": {
+            "type": "integer",
+            "minimum": 0
+        },
+        "command": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "exit_code": {
+            "type": "integer"
+        },
+        "raw_output_path": {
+            "type": "string"
+        },
+        "canonical_case_path": {
+            "type": "string",
+            "default": ""
+        },
+        "validation_outcome": {
+            "type": "string",
+            "enum": [
+                "PASS",
+                "FAIL"
+            ]
+        },
+        "validation_errors": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "parse_error": {
+            "type": "string",
+            "default": ""
+        },
+        "error_details": {
+            "type": "string",
+            "default": ""
+        },
+        "schema_enforced": {
+            "type": [
+                "boolean",
+                "null"
+            ]
+        },
+        "schema_enforcement_error": {
+            "type": [
+                "string",
+                "null"
+            ],
+            "default": ""
+        },
+        "normalization_report": {
+            "type": "object",
+            "default": {}
+        }
+    }
+}

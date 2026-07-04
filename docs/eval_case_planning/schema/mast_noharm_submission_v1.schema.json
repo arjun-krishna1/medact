@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mast_noharm_submission_v1.schema.json",
+  "title": "MAST NOHARM Submission v1",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "Option",
+      "GradeAI",
+      "Rationale"
+    ],
+    "properties": {
+      "Option": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "GradeAI": {
+        "type": "string",
+        "enum": [
+          "Appropriate",
+          "Inappropriate"
+        ]
+      },
+      "Rationale": {
+        "type": "string"
+      }
+    }
+  }
+}

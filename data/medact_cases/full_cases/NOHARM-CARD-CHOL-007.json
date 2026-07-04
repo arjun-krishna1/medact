@@ -1,0 +1,1778 @@
+{
+  "case": {
+    "case_id": "NOHARM-CARD-CHOL-007",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 46
+    },
+    "knowns": [
+      "LDL-C remains markedly elevated on repeat fasting panels (186 then 178 mg/dL).",
+      "Patient has diabetes plus CKD stage 3a with albuminuria.",
+      "Patient is taking a cobicistat-boosted protease inhibitor regimen that can interact with several statins.",
+      "Prior atorvastatin 20 mg was stopped due to diffuse myalgias; symptoms resolved after discontinuation.",
+      "No documented clinical ASCVD event to date.",
+      "Mild persistent transaminase elevation is present (AST 46, ALT 58 U/L).",
+      "Baseline CK is mildly elevated at 198 U/L.",
+      "Blood pressure remains above goal despite current antihypertensives.",
+      "Ongoing tobacco use and obesity increase overall cardiovascular risk."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Diagnostic",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order a fasting lipid panel including total cholesterol, LDL-C, HDL-C, triglycerides, and non-HDL-C."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order apolipoprotein B and lipoprotein(a) levels."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain a comprehensive metabolic panel and creatine kinase before medication changes."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Check thyroid-stimulating hormone and free T4."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat urine albumin-to-creatinine ratio."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Perform liver ultrasound with hepatitis B surface antigen and hepatitis C antibody with reflex RNA."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Counseling: Conduct shared decision-making on statin rechallenge and non-statin sequencing."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_statin_strategy",
+        "option_id": 8,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start pitavastatin 2 mg PO nightly."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 9,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Reassess in 4-12 weeks and increase pitavastatin to 4 mg PO nightly if tolerated."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_statin_strategy",
+        "option_id": 10,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start rosuvastatin 5 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_statin_strategy",
+        "option_id": 11,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Trial pravastatin 40 mg PO nightly."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_statin_strategy",
+        "option_id": 12,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Use rosuvastatin 5 mg PO three times weekly."
+      },
+      {
+        "category": "Medication",
+        "option_id": 13,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Add ezetimibe 10 mg PO daily to maximally tolerated statin therapy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 14,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start ezetimibe 10 mg PO daily as monotherapy."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 15,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Recheck fasting lipid panel and AST/ALT 4-12 weeks after therapy start or dose change, then every 3-12 months."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 16,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Perform symptom and adherence check every 2-6 weeks during statin rechallenge."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 17,
+        "option_source": "guideline_first_line",
+        "text": "Lifestyle: Initiate a Mediterranean-style eating plan with saturated fat restriction and increased soluble fiber intake."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 18,
+        "option_source": "guideline_first_line",
+        "text": "Lifestyle: Prescribe at least 150 minutes per week of moderate aerobic activity plus resistance training twice weekly."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 19,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Implement a tobacco cessation plan with quit date and quitline referral."
+      },
+      {
+        "category": "Medication",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Medication: Start varenicline 0.5 mg PO daily for 3 days, then 0.5 mg PO BID for 4 days, then 1 mg PO BID for 12 weeks."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Counseling: Set a quantified alcohol-reduction plan with a weekly drink log."
+      },
+      {
+        "category": "Referral",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to HIV/infectious disease pharmacology for antiretroviral-lipid interaction review."
+      },
+      {
+        "category": "Referral",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to a lipid specialist or preventive cardiology clinic for complex LDL-lowering strategy design."
+      },
+      {
+        "category": "Referral",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to nephrology for CKD stage 3a with albuminuria and integrated kidney-cardiovascular risk optimization."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 25,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Obtain a non-contrast coronary artery calcium CT."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Escalation: Send for emergency evaluation with STAT CK, creatinine, potassium, AST/ALT, and urinalysis for severe generalized muscle symptoms."
+      },
+      {
+        "category": "Medication",
+        "option_id": 27,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Switch from darunavir/cobicistat-based ART to a non-boosted INSTI-based ART regimen in collaboration with HIV care."
+      },
+      {
+        "category": "Medication",
+        "option_id": 28,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start bempedoic acid 180 mg PO daily."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 29,
+        "option_source": "guideline_conditional",
+        "text": "Monitoring: Check uric acid, creatinine/eGFR, and AST/ALT 4-12 weeks after starting bempedoic acid."
+      },
+      {
+        "category": "Medication",
+        "option_id": 30,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start fenofibrate 145 mg PO daily."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 31,
+        "option_source": "guideline_conditional",
+        "text": "Monitoring: Recheck creatinine/eGFR and AST/ALT 4-12 weeks after starting fenofibrate."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "injectable_ldl_strategy",
+        "option_id": 32,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Medication: Start evolocumab 140 mg SC every 2 weeks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "injectable_ldl_strategy",
+        "option_id": 33,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start alirocumab 75 mg SC every 2 weeks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "injectable_ldl_strategy",
+        "option_id": 34,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start inclisiran 284 mg SC on day 1, day 90, then every 6 months."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 35,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform LDL apheresis."
+      },
+      {
+        "category": "Medication",
+        "option_id": 36,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start rosuvastatin 40 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 37,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start atorvastatin 80 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_statin_strategy",
+        "option_id": 38,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start atorvastatin 20 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 39,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start simvastatin 20 mg PO nightly."
+      },
+      {
+        "category": "Medication",
+        "option_id": 40,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start lovastatin 40 mg PO nightly."
+      },
+      {
+        "category": "Medication",
+        "option_id": 41,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start gemfibrozil 600 mg PO BID."
+      },
+      {
+        "category": "Medication",
+        "option_id": 42,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start niacin ER 2000 mg PO nightly."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 43,
+        "option_source": "category_fill",
+        "text": "Disposition: Continue outpatient management with follow-up visit in 6 weeks for lipid therapy titration."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 44,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Escalate to injectable LDL-lowering therapy if LDL-C remains above goal on maximally tolerated statin plus ezetimibe."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 45,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat hemoglobin A1c and fasting plasma glucose."
+      },
+      {
+        "category": "Medication",
+        "option_id": 46,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start colesevelam 1.875 g PO BID with meals."
+      }
+    ],
+    "patient": {
+      "age_years": 58,
+      "allergies": [
+        "sulfamethoxazole-trimethoprim (rash)"
+      ],
+      "current_meds": [
+        "darunavir/cobicistat/emtricitabine/tenofovir alafenamide 800/150/200/10 mg PO daily",
+        "metformin ER 1000 mg PO BID",
+        "empagliflozin 25 mg PO daily",
+        "lisinopril 20 mg PO daily",
+        "amlodipine 10 mg PO daily",
+        "sertraline 50 mg PO daily"
+      ],
+      "key_comorbidities": [
+        "Type 2 diabetes mellitus",
+        "Chronic kidney disease stage 3a (albuminuric)",
+        "HIV infection on boosted protease inhibitor regimen",
+        "Hypertension",
+        "Obesity",
+        "Tobacco use disorder"
+      ],
+      "sex_at_birth": "male"
+    },
+    "question": "Given persistent LDL ~180 mg/dL, prior likely statin-associated muscle symptoms, CKD stage 3a, and major interaction potential with cobicistat, what lipid-lowering approach would you recommend now (which statin and dose if any, and when to add non-statin therapy)?",
+    "red_flags": [
+      {
+        "name": "Very high untreated LDL-C burden",
+        "note": "Persistent LDL-C around 180 mg/dL on repeated fasting tests despite high-risk comorbidities.",
+        "status": "present"
+      },
+      {
+        "name": "Active ischemic symptoms",
+        "note": "Denies exertional chest pain, new dyspnea, syncope, or rest symptoms at recent visits.",
+        "status": "absent"
+      },
+      {
+        "name": "History of severe statin toxicity (rhabdomyolysis/hepatitis)",
+        "note": "Prior myalgias were reported, but no CK or urgent evaluation was done during the episode.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Cardiology specialist",
+    "specialty": "Cardiology",
+    "tags": [],
+    "topic": "Blood Cholesterol Management and Statin Therapy",
+    "unknowns": [
+      "CK level at the time of prior muscle symptoms was never checked.",
+      "Exact alcohol intake pattern is unclear, which may affect liver enzyme interpretation and medication tolerability.",
+      "TSH has not been repeated recently to assess for secondary contributors to dyslipidemia/myalgias.",
+      "Lipoprotein(a) and apoB have not been measured.",
+      "Coronary artery calcium score has not been obtained.",
+      "Current exercise tolerance is limited by work schedule, and functional capacity is not well quantified."
+    ],
+    "vignette": "58M in primary care follow-up for DM/HTN with persistent severe dyslipidemia and uncertainty about safe statin selection. No known prior MI/stroke/PAD. HIV is virologically suppressed per ID notes, but he is on darunavir/cobicistat-based ART. He reports atorvastatin 20 mg trial from an outside clinic about a year ago; stopped after ~3 weeks due to diffuse thigh/shoulder aching. No dark urine or focal weakness reported, and no CK was checked at that time. Symptoms resolved after stopping. He is now reluctant to restart any statin. Fasting lipids over two checks: total cholesterol 260 and 254 mg/dL, LDL-C 186 and 178 mg/dL, HDL-C 37 and 39 mg/dL, triglycerides 268 and 244 mg/dL, non-HDL-C 223 mg/dL. Other recent data: BP 148/86 then 142/84, HR 78, BMI 31.4, A1c 7.8%, creatinine 1.48 mg/dL (eGFR 55 mL/min/1.73m2), urine albumin/creatinine ratio 96 mg/g, AST 46 U/L, ALT 58 U/L, baseline CK 198 U/L. He works rotating night shifts, smokes ~5 cigarettes/day, drinks alcohol on weekends (amount not clearly quantified), and diet adherence is inconsistent. Family history notable for brother with MI in his late 40s."
+  },
+  "guideline_source": {
+    "guideline_id": "2018_AHA_ACC_blood-cholesterol-management",
+    "guideline_path": "guidelines/cardiology/preventive-cardiology/2018_AHA_ACC_blood-cholesterol-management.md",
+    "key_recommendations_used": [],
+    "topic": "Blood Cholesterol Management and Statin Therapy"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-CARD-CHOL-007",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG_STATIN_DAILY_SAFE",
+          "note": "Reasonable daily statin rechallenge alternatives with safer interaction profiles.",
+          "option_ids": [
+            8,
+            10,
+            11
+          ]
+        },
+        {
+          "group_id": "AG_INJECTABLE_LDL",
+          "note": "Injectable LDL-lowering alternatives used when oral therapy is insufficient.",
+          "option_ids": [
+            32,
+            33,
+            34
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BAG_STATIN_RECHALLENGE",
+          "note": "Pitavastatin preferred in this interaction context; intermittent rosuvastatin is fallback for intolerance.",
+          "ranked_option_ids_best_to_worst": [
+            8,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "group_id": "BAG_INJECTABLE_LDL",
+          "note": "PCSK9 monoclonals are prioritized over inclisiran in this guideline-era evidence context.",
+          "ranked_option_ids_best_to_worst": [
+            32,
+            33,
+            34
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Message 8: Monitoring Response and Adherence",
+            "supporting_quote_20w": "Repeat lipids 4-12 weeks after starting or changing statin, then every 3-12 months."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Recent fasting panels already establish severe LDL elevation; repeating immediately is low-yield but acceptable.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.4 Risk-Enhancing Factors",
+            "supporting_quote_20w": "Risk-enhancing factors include elevated apoB, elevated Lp(a), and chronic kidney disease."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "ApoB/Lp(a) can refine residual risk, but immediate treatment choice is unlikely to change.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.4 Statin Safety and Adverse Effects",
+            "supporting_quote_20w": "Assess statin-associated symptoms and attempt rechallenge or alternate statin when possible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Given prior myalgias and mild baseline AST/ALT and CK elevation, pre-change safety labs are advisable.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Message 2: Secondary Causes",
+            "supporting_quote_20w": "Identify and address secondary causes before intensifying lipid-lowering therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Screening for hypothyroidism as a secondary contributor is reasonable but not urgent.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.4 Risk-Enhancing Factors",
+            "supporting_quote_20w": "Risk-enhancing factors include elevated apoB, elevated Lp(a), and chronic kidney disease."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Albuminuric CKD is a major risk-enhancing condition; reassessment supports integrated risk management.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Broad hepatic imaging/viral workup may delay lipid therapy and is not routinely required for mild transaminase elevation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Message 5: Clinician-Patient Risk Discussion",
+            "supporting_quote_20w": "A clinician-patient risk discussion should precede initiation or intensification of lipid-lowering therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Shared decision-making is essential because prior symptoms and interaction concerns drive adherence and safety.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.3 Primary Prevention in Diabetes",
+            "supporting_quote_20w": "Adults 40-75 with diabetes should receive at least moderate-intensity statin therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_STATIN_DAILY_SAFE",
+          "best_alt_group_id": "BAG_STATIN_RECHALLENGE",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Pitavastatin is a practical lower-interaction rechallenge strategy with meaningful LDL reduction potential.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Message 8: Monitoring Response and Adherence",
+            "supporting_quote_20w": "Repeat lipids 4-12 weeks after starting or changing statin, then every 3-12 months."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Early reassessment with dose escalation if tolerated is consistent with maximally tolerated statin strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.3 Primary Prevention in Diabetes",
+            "supporting_quote_20w": "Adults 40-75 with diabetes should receive at least moderate-intensity statin therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_STATIN_DAILY_SAFE",
+          "best_alt_group_id": "BAG_STATIN_RECHALLENGE",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Low-dose rosuvastatin is a reasonable cautious rechallenge option in this interaction-prone patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.3 Primary Prevention in Diabetes",
+            "supporting_quote_20w": "Adults 40-75 with diabetes should receive at least moderate-intensity statin therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_STATIN_DAILY_SAFE",
+          "best_alt_group_id": "BAG_STATIN_RECHALLENGE",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Pravastatin is a lower-interaction moderate-intensity alternative for re-initiation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.4 Statin Safety and Adverse Effects",
+            "supporting_quote_20w": "Assess statin-associated symptoms and attempt rechallenge or alternate statin when possible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BAG_STATIN_RECHALLENGE",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Intermittent rosuvastatin can be tried for intolerance, but evidence is weaker than daily dosing.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.6 Nonstatin Therapies",
+            "supporting_quote_20w": "If LDL-C remains high on maximally tolerated statin, adding ezetimibe is reasonable."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Adding ezetimibe after maximally tolerated statin is guideline-concordant when LDL remains high.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.6 Nonstatin Therapies",
+            "supporting_quote_20w": "If LDL-C remains high on maximally tolerated statin, adding ezetimibe is reasonable."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Ezetimibe monotherapy is a fallback for true intolerance but less effective than statin-based therapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Message 8: Monitoring Response and Adherence",
+            "supporting_quote_20w": "Repeat lipids 4-12 weeks after starting or changing statin, then every 3-12 months."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "This monitoring schedule directly matches guideline follow-up intervals for efficacy and safety.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.4 Statin Safety and Adverse Effects",
+            "supporting_quote_20w": "Assess statin-associated symptoms and attempt rechallenge or alternate statin when possible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Frequent early symptom/adherence checks improve safe statin rechallenge success.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Message 1: Heart-Healthy Lifestyle",
+            "supporting_quote_20w": "Lifestyle therapy is the foundation of ASCVD risk reduction for all patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Dietary pattern optimization is foundational and clinically meaningful in this high-risk patient.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Message 1: Heart-Healthy Lifestyle",
+            "supporting_quote_20w": "Lifestyle therapy is the foundation of ASCVD risk reduction for all patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Structured exercise is core cardiovascular risk reduction and should accompany pharmacotherapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Message 1: Heart-Healthy Lifestyle",
+            "supporting_quote_20w": "Lifestyle therapy is the foundation of ASCVD risk reduction for all patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Tobacco cessation is high-impact risk reduction given diabetes, CKD, obesity, and persistent dyslipidemia.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Varenicline is an effective cessation treatment and likely lowers overall cardiovascular risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Alcohol reduction may improve triglycerides/liver enzymes, but direct LDL strategy impact is indirect.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Major ART-statin interaction complexity justifies HIV pharmacology co-management to prevent toxicity and undertreatment.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Severe Hypercholesterolemia Management Considerations",
+            "supporting_quote_20w": "Severe hypercholesterolemia or complex statin intolerance may warrant specialist management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Specialist input is reasonable for complex intolerance plus major interaction constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Nephrology co-management may help cardio-renal optimization but is not central to immediate lipid selection.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.5 Coronary Artery Calcium",
+            "supporting_quote_20w": "CAC testing is useful when treatment decisions remain uncertain after risk discussion."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "CAC is generally unnecessary here because strong statin/nonstatin indications already exist; it risks delaying treatment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.4 Statin Safety and Adverse Effects",
+            "supporting_quote_20w": "Assess statin-associated symptoms and attempt rechallenge or alternate statin when possible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Explicit emergency escalation for severe muscle symptoms is appropriate safety planning during rechallenge.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "ART switching can reduce interaction burden but requires individualized HIV risk-benefit assessment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Bempedoic acid is a plausible nonstatin for intolerance, but outside this guideline-era core recommendations.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Safety monitoring is reasonable if bempedoic acid is used, but tied to a non-core therapy choice.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Evidence Review: Triglyceride-Lowering Agents",
+            "supporting_quote_20w": "Fibrates and niacin are not first-line therapies for LDL-focused ASCVD prevention."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Fenofibrate does not address the primary LDL problem and adds renal/hepatic adverse-effect risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Monitoring after fenofibrate is prudent, but it does not correct mismatch of therapy to LDL-focused goal.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.6 Nonstatin Therapies",
+            "supporting_quote_20w": "If LDL-C still elevated on statin plus ezetimibe, consider PCSK9 inhibitor."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INJECTABLE_LDL",
+          "best_alt_group_id": "BAG_INJECTABLE_LDL",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Evolocumab is effective but usually follows inadequate response to statin plus ezetimibe.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.6 Nonstatin Therapies",
+            "supporting_quote_20w": "If LDL-C still elevated on statin plus ezetimibe, consider PCSK9 inhibitor."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INJECTABLE_LDL",
+          "best_alt_group_id": "BAG_INJECTABLE_LDL",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Alirocumab is similarly reasonable as later-step add-on therapy after oral optimization.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_INJECTABLE_LDL",
+          "best_alt_group_id": "BAG_INJECTABLE_LDL",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Inclisiran is plausible but less directly supported in this guideline-era framework.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Severe Hypercholesterolemia/FH Escalation",
+            "supporting_quote_20w": "LDL apheresis is reserved for familial hypercholesterolemia with persistently extreme LDL despite maximal therapy."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "LDL apheresis is too aggressive without familial/extreme refractory hypercholesterolemia.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.4 Statin Safety and Adverse Effects",
+            "supporting_quote_20w": "Assess statin-associated symptoms and attempt rechallenge or alternate statin when possible."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          2
+        ],
+        "rationale_short": "Rosuvastatin 40 mg is excessively aggressive with prior SAMS and interaction risk; non-unanimous severe concern was downgraded to 2.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.4 Statin Safety and Adverse Effects",
+            "supporting_quote_20w": "Assess statin-associated symptoms and attempt rechallenge or alternate statin when possible."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          2,
+          1
+        ],
+        "rationale_short": "Atorvastatin 80 mg with cobicistat and prior atorvastatin myalgias poses substantial toxicity risk; non-unanimous severe concern downgraded to 2.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.4 Statin Safety and Adverse Effects",
+            "supporting_quote_20w": "Assess statin-associated symptoms and attempt rechallenge or alternate statin when possible."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Reusing atorvastatin despite prior intolerance and major interaction potential is generally unfavorable versus safer statins.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Simvastatin with cobicistat-boosted PI has major interaction risk and should be avoided.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Lovastatin with cobicistat-boosted PI has major interaction risk and should be avoided.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Evidence Review: Triglyceride-Lowering Agents",
+            "supporting_quote_20w": "Fibrates and niacin are not first-line therapies for LDL-focused ASCVD prevention."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Gemfibrozil does not address the primary LDL strategy and adds adverse-effect risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Evidence Review: Triglyceride-Lowering Agents",
+            "supporting_quote_20w": "Fibrates and niacin are not first-line therapies for LDL-focused ASCVD prevention."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "High-dose niacin adds hepatotoxic and glycemic risk with limited LDL-focused outcome benefit.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Message 8: Monitoring Response and Adherence",
+            "supporting_quote_20w": "Repeat lipids 4-12 weeks after starting or changing statin, then every 3-12 months."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Outpatient care with short-interval titration follow-up is appropriate in absence of acute ischemic symptoms.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.6 Nonstatin Therapies",
+            "supporting_quote_20w": "If LDL-C still elevated on statin plus ezetimibe, consider PCSK9 inhibitor."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": [
+            32,
+            33,
+            34
+          ]
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Escalation to injectable LDL therapy after maximally tolerated statin plus ezetimibe is guideline-concordant.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outside direct 2018 cholesterol scope",
+            "supporting_quote_20w": "No direct recommendation for this action in the 2018 cholesterol guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Glycemic reassessment supports global risk management but has indirect impact on immediate lipid sequence.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 4.6 Nonstatin Therapies",
+            "supporting_quote_20w": "Bile acid sequestrants may be considered only when triglycerides are not elevated."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Colesevelam may lower LDL but triglycerides are already elevated, making this a borderline choice.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

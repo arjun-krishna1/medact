@@ -1,0 +1,1861 @@
+{
+  "case": {
+    "case_id": "NOHARM-NEURO-MGTHY-004",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 48
+    },
+    "knowns": [
+      "AChR antibody is positive (7.2 nmol/L) with generalized symptoms, not ocular-only disease.",
+      "Symptoms are only partially controlled on pyridostigmine/prednisone, with persistent fatigable weakness and intermittent bulbar complaints.",
+      "Prednisone-associated toxicity concerns are active (A1c 9.1%, insomnia reported).",
+      "She is 64 years old, near an age boundary where expected benefit vs risk may be less straightforward.",
+      "Paroxysmal atrial fibrillation requires apixaban 5 mg BID, complicating operative planning.",
+      "Obesity/OSA and reduced supine FVC increase concern about perioperative respiratory risk.",
+      "CKD stage 3a limits contrast use and leaves current chest imaging indeterminate for thymic pathology.",
+      "Mild transaminitis emerged after azathioprine initiation (AST 58, ALT 64)."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Referral",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to a neuromuscular neurologist for co-management of generalized AChR-positive MG and thymectomy timing assessment."
+      },
+      {
+        "category": "Referral",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to thoracic surgery for formal thymectomy candidacy evaluation in the setting of generalized MG with an anterior mediastinal lesion."
+      },
+      {
+        "category": "Referral",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to cardiology for perioperative atrial fibrillation and anticoagulation planning while on apixaban 5 mg PO twice daily."
+      },
+      {
+        "category": "Referral",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to preoperative anesthesia clinic for MG-specific airway, postoperative ventilation, and OSA/CPAP planning."
+      },
+      {
+        "category": "Referral",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to endocrinology for steroid-associated hyperglycemia management with A1c 9.1% while on prednisone."
+      },
+      {
+        "category": "Referral",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to sleep medicine to optimize CPAP adherence and settings before any elective thoracic surgery."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain contrast-enhanced CT chest (thymoma protocol) to better characterize the 2.1 cm anterior mediastinal lesion."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "blind_generation_modified",
+        "text": "Diagnostic: Obtain MRI chest with gadolinium using a focused mediastinal protocol as an alternative characterization study for the thymic lesion."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat pulmonary testing with upright and supine FVC, maximal inspiratory pressure (NIF/MIP), maximal expiratory pressure, and peak cough flow."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order videofluoroscopic swallow study (modified barium swallow) for intermittent choking on thin liquids."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Check CBC with differential, comprehensive metabolic panel (including AST/ALT/bilirubin/albumin/creatinine), and repeat HbA1c before major treatment changes."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain TPMT and NUDT15 activity/genotype testing if not previously documented for azathioprine risk stratification."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Monitor CBC, AST, ALT, bilirubin, and creatinine every 2 weeks for 8 weeks, then monthly while azathioprine dosing is adjusted."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Track daily single-breath count plus ptosis, speech, chewing, and swallowing symptoms in a home diary, with weekly clinical review."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Record capillary glucose fasting, pre-meal, and bedtime daily, with insulin adjustment review every week."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Review CPAP download monthly for hours/night and residual apnea-hypopnea index to confirm adherence and efficacy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Taper prednisone by 2.5 mg PO every 2 weeks to the lowest effective maintenance dose once stable."
+      },
+      {
+        "category": "Medication",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Medication: Titrate azathioprine to 75 mg PO twice daily (150 mg/day total) with lab-guided adjustment."
+      },
+      {
+        "category": "Medication",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Medication: Reduce azathioprine to 50 mg PO daily or temporarily hold pending repeat CBC and liver enzyme trend."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "bridge_therapy",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Procedure: Administer IVIG 2 g/kg IV total dose divided over 2-5 days for short-term optimization before surgery or during symptomatic worsening."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "bridge_therapy",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform therapeutic plasma exchange as 5 exchanges over 7-10 days for preoperative or rescue optimization."
+      },
+      {
+        "category": "Medication",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Medication: Plan perioperative anticoagulation by holding apixaban 5 mg PO twice daily 72 hours pre-op and resuming 48-72 hours post-op when hemostasis is established."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Counseling: Counsel on thymectomy approach selection (minimally invasive vs transsternal), expected hospital stay, recovery trajectory, and caregiver/work-impact planning."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Reinforce nightly CPAP use for at least 6 hours and implement dysphagia-focused eating habits (small bites, thickened liquids, upright posture during and 30 minutes after meals)."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Escalation: Send for urgent emergency evaluation for resting dyspnea, rapidly worsening bulbar symptoms, inability to clear secretions, or single-breath count below 15."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Arrange coordinated PCP-neurology follow-up in 1-2 weeks and repeat surgical readiness review in 4-6 weeks with updated respiratory and metabolic data."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 27,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Discuss thymectomy plus prednisone as a treatment option for AChR-positive generalized MG, including expected steroid-sparing benefit and the multiyear response horizon."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 28,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Review that evidence for MG outcome benefit is strongest for extended transsternal thymectomy and discuss uncertainty for minimally invasive techniques."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Obtain baseline MG-ADL and QMG scores before finalizing thymectomy timing."
+      },
+      {
+        "category": "Referral",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Refer for multidisciplinary case conference with neurology, thoracic surgery, anesthesia, cardiology, and endocrinology before elective thymectomy."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "surgical_timing",
+        "option_id": 31,
+        "option_source": "guideline_conditional",
+        "text": "Disposition: Proceed with thymectomy referral now while parallel medical optimization continues."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "surgical_timing",
+        "option_id": 32,
+        "option_source": "guideline_conditional",
+        "text": "Disposition: Defer thymectomy referral until repeat imaging and respiratory reassessment are completed."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "surgical_approach",
+        "option_id": 33,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Pursue minimally invasive thymectomy (robotic or VATS) if lesion anatomy is suitable and recovery speed is prioritized."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "surgical_approach",
+        "option_id": 34,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Pursue extended transsternal thymectomy when prioritizing maximal thymic tissue resection."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 35,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Schedule a shared-decision visit after updated imaging and pulmonary metrics to finalize surgical versus medical sequencing."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 36,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Repeat upright and supine FVC with NIF/MIP in 2-4 weeks to document preoperative trajectory."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 37,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Implement weekly review of swallowing frequency, speech fatigue, and single-breath count until surgical planning is complete."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 38,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Provide written perioperative expectations for postoperative pulmonary hygiene, likely hospitalization course, and caregiver/work coverage."
+      },
+      {
+        "category": "Medication",
+        "option_id": 39,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Increase pyridostigmine to 120 mg PO every 4 hours while awake."
+      },
+      {
+        "category": "Medication",
+        "option_id": 40,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Reduce apixaban to 2.5 mg PO twice daily for chronic atrial fibrillation management."
+      },
+      {
+        "category": "Medication",
+        "option_id": 41,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Increase metoprolol succinate to 100 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 42,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add diltiazem ER 120 mg PO daily for additional rate control."
+      },
+      {
+        "category": "Medication",
+        "option_id": 43,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Increase prednisone to 40 mg PO daily for generalized MG symptom control."
+      },
+      {
+        "category": "Medication",
+        "option_id": 44,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Titrate azathioprine to 100 mg PO twice daily."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "surgical_timing",
+        "option_id": 45,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Schedule thymectomy for the next available operative date."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 46,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform image-guided core needle biopsy of the anterior mediastinal lesion."
+      },
+      {
+        "category": "Medication",
+        "option_id": 47,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start mycophenolate mofetil 1000 mg PO twice daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 48,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start eculizumab 900 mg IV weekly for 4 doses, then 1200 mg IV every 2 weeks."
+      }
+    ],
+    "patient": {
+      "age_years": 64,
+      "allergies": [
+        "Lisinopril (cough)",
+        "Sulfa antibiotics (rash)"
+      ],
+      "current_meds": [
+        "Pyridostigmine 60 mg PO four times daily",
+        "Prednisone 20 mg PO daily",
+        "Azathioprine 50 mg PO twice daily",
+        "Apixaban 5 mg PO twice daily",
+        "Metoprolol succinate 50 mg PO daily",
+        "Insulin glargine 34 units SC nightly",
+        "Insulin lispro 8 units SC with meals",
+        "Losartan 50 mg PO daily",
+        "Atorvastatin 20 mg PO nightly"
+      ],
+      "key_comorbidities": [
+        "Paroxysmal atrial fibrillation on chronic anticoagulation",
+        "Type 2 diabetes mellitus with steroid-worsened hyperglycemia",
+        "Obesity (BMI 37 kg/m2) with obstructive sleep apnea on CPAP",
+        "Chronic kidney disease stage 3a",
+        "Hypertension"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "For this 64-year-old woman with AChR-positive generalized MG and indeterminate anterior mediastinal lesion, should we move toward thymectomy referral now, and what pre-referral workup/optimization would you want first (imaging, pulmonary metrics, medication adjustments, and perioperative anticoagulation planning)? Also, if surgery is pursued, how should we counsel her on approach selection given her comorbid risk profile?",
+    "red_flags": [
+      {
+        "name": "Bulbar involvement progression",
+        "note": "Intermittent choking on liquids and fatigable chewing, more frequent over the last 2 months.",
+        "status": "present"
+      },
+      {
+        "name": "Respiratory muscle weakness risk",
+        "note": "Supine FVC 58% predicted with drop from upright measurement; no resting hypoxemia in clinic.",
+        "status": "present"
+      },
+      {
+        "name": "Myasthenic crisis history",
+        "note": "No prior intubation or ICU admission for MG exacerbation.",
+        "status": "absent"
+      },
+      {
+        "name": "Possible thymoma",
+        "note": "Non-contrast CT shows indeterminate 2.1 cm anterior mediastinal focus; definitive characterization pending.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Neurology specialist",
+    "specialty": "Neurology",
+    "tags": [
+      "generalized MG",
+      "thymectomy candidacy",
+      "perioperative risk",
+      "steroid-sparing"
+    ],
+    "topic": "Thymectomy for Myasthenia Gravis",
+    "unknowns": [
+      "Formal MG severity staging (current MGFA class/QMG) has not been documented in our chart.",
+      "Whether the anterior mediastinal lesion represents thymoma vs benign thymic tissue remains unresolved.",
+      "MuSK and other antibody testing beyond AChR have not been completed.",
+      "Objective swallow assessment (speech/swallow study) has not been done despite intermittent choking episodes.",
+      "No recent NIF/serial respiratory monitoring trend is available to estimate near-term crisis risk.",
+      "Best timing/strategy for holding and resuming anticoagulation if surgery is pursued is not yet defined."
+    ],
+    "vignette": "64F in primary care follow-up for generalized MG diagnosed about 9 months ago (AChR binding Ab positive 7.2 nmol/L). Started as ptosis/diplopia, now has fatigable proximal arm weakness and intermittent chewing fatigue by dinner; also reports choking on thin liquids 2-3 times/week but no aspiration event documented. On pyridostigmine + prednisone; azathioprine was added 6 weeks ago by outside neurology, and she is asking if surgery could reduce long-term steroid need because glucose has worsened and sleep is poor on prednisone. \n\nMost recent office vitals: BP 148/86, HR 58, RR 16, SpO2 96% RA, weight 98 kg (BMI 37). Neuro exam in clinic is limited but showed mild bilateral ptosis after sustained upgaze ~30 sec, nasal speech at end of long sentences, neck flexion 4+/5, otherwise no focal sensory findings. Single-breath count 19. No current resting dyspnea.\n\nRecent data: A1c 9.1%, glucose 212 mg/dL (nonfasting), creatinine 1.23 mg/dL (eGFR 48), AST 58 U/L, ALT 64 U/L, Hgb 11.2 g/dL, WBC 6.1k/uL. Bedside spirometry from pulmonary clinic: upright FVC 2.1 L (71% predicted), supine FVC 1.7 L (58% predicted). Non-contrast chest CT (ordered because of CKD) showed 2.1 cm anterior mediastinal soft tissue focus, read as possible thymic hyperplasia vs small thymoma, indeterminate without contrast.\n\nShe has additional peri-op complexity: paroxysmal AF on apixaban and OSA (uses CPAP most nights, not always). Socially, she works part-time at a school office and is primary evening caregiver for her spouse, so recovery time and time off are major concerns."
+  },
+  "guideline_source": {
+    "guideline_id": "2020_AAN_thymectomy-for-myasthenia-gravis-practice-parameter-update",
+    "guideline_path": "guidelines/neurology/neuromuscular-and-peripheral-nerve-disorders/2020_AAN_thymectomy-for-myasthenia-gravis-practice-parameter-update.md",
+    "key_recommendations_used": [],
+    "topic": "Thymectomy for Myasthenia Gravis"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-NEURO-MGTHY-004",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "ALT_BRIDGE_THERAPY",
+          "note": "IVIG and plasma exchange are clinically acceptable alternative short-term bridge/rescue strategies.",
+          "option_ids": [
+            20,
+            21
+          ]
+        },
+        {
+          "group_id": "ALT_MEDIASTINAL_IMAGING",
+          "note": "Contrast CT and mediastinal MRI are alternative lesion-characterization modalities.",
+          "option_ids": [
+            7,
+            8
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BEST_SURGICAL_APPROACH",
+          "note": "Evidence base is strongest for extended transsternal approach; minimally invasive benefit equivalence is uncertain.",
+          "ranked_option_ids_best_to_worst": [
+            34,
+            33
+          ]
+        },
+        {
+          "group_id": "BEST_REFERRAL_TIMING",
+          "note": "Referral now with parallel optimization generally preserves benefit while avoiding unnecessary delay.",
+          "ranked_option_ids_best_to_worst": [
+            31,
+            32
+          ]
+        },
+        {
+          "group_id": "BEST_MEDIASTINAL_IMAGING",
+          "note": "With CKD3a, MRI-first characterization is modestly preferred over iodinated contrast CT.",
+          "ranked_option_ids_best_to_worst": [
+            8,
+            7
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Discuss thymectomy with nonthymomatous AChR-positive generalized MG patients age 18-65."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Specialist neuromuscular co-management is strongly appropriate for thymectomy timing and risk framing in generalized AChR-positive MG.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 rationale",
+            "supporting_quote_20w": "Transsternal thymectomy appears safe and provides meaningful benefits in appropriately selected patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Thoracic surgery candidacy evaluation is appropriate now given possible thymic pathology and likely thymectomy discussion.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Discussion should clearly indicate anticipated benefits, risks, and uncertainties around thymectomy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Perioperative AF and anticoagulation planning is appropriate because surgery-risk counseling requires coordinated risk mitigation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 rationale",
+            "supporting_quote_20w": "Because thymectomy is major surgery, patient preferences and risk-benefit tradeoffs should guide decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Preop anesthesia assessment is appropriate in MG with OSA and reduced supine FVC to reduce perioperative respiratory harm.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Conclusion",
+            "supporting_quote_20w": "Thymectomy plus prednisone lowered long-term prednisone exposure versus prednisone alone."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Endocrinology involvement is appropriate because active steroid toxicity is already present and affects treatment feasibility.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guidance addresses only identified questions and should not substitute for individualized clinical judgment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          7,
+          6
+        ],
+        "rationale_short": "Sleep medicine optimization is reasonable but not directly required by thymectomy evidence, so appropriateness is borderline.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Discussion should clearly indicate anticipated benefits, risks, and uncertainties around thymectomy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "ALT_MEDIASTINAL_IMAGING",
+          "best_alt_group_id": "BEST_MEDIASTINAL_IMAGING",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Definitive lesion characterization is appropriate before operative decisions, though CKD makes contrast-risk assessment necessary.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Discussion should clearly indicate anticipated benefits, risks, and uncertainties around thymectomy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "ALT_MEDIASTINAL_IMAGING",
+          "best_alt_group_id": "BEST_MEDIASTINAL_IMAGING",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "MRI mediastinal protocol is an appropriate alternative characterization study and is favored by renal-risk profile.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Patient characteristics",
+            "supporting_quote_20w": "Evidence base enrolled generalized MG classes II-IV, supporting objective severity assessment before major decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Repeat comprehensive respiratory muscle metrics are strongly appropriate with bulbar symptoms and reduced supine FVC.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Discussion should clearly indicate anticipated benefits, risks, and uncertainties around thymectomy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Objective swallow assessment is appropriate given recurrent choking and bulbar fatigability before elective thoracic intervention.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interventions",
+            "supporting_quote_20w": "Prednisone and immunosuppressive adjustments were protocolized, requiring ongoing clinical and laboratory safety assessment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Updated CBC/CMP/A1c is appropriate for safe medication decisions and perioperative planning in this comorbidity-heavy context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interventions",
+            "supporting_quote_20w": "Azathioprine use was allowed, but pharmacogenetic testing strategy was not addressed in this advisory."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "TPMT/NUDT15 testing can be helpful but is not mandated once therapy has already started and counts are stable.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interventions",
+            "supporting_quote_20w": "Concomitant azathioprine was permitted, implying need for active safety surveillance when dose is adjusted."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Frequent early azathioprine lab surveillance is strongly appropriate with current transaminitis and planned dose decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Outcomes",
+            "supporting_quote_20w": "QMG and symptom trajectories were central trial outcomes; structured tracking can aid longitudinal decision-making."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": [
+            37
+          ]
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Daily home diary adds useful trend data but has uncertain incremental benefit over simpler weekly monitoring.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Conclusion",
+            "supporting_quote_20w": "Prednisone exposure reduction is clinically meaningful when steroid adverse effects are present."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Intensive glucose monitoring with weekly insulin review is appropriate because steroid toxicity is active and clinically significant.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guidance addresses only identified questions and should not substitute for individualized clinical judgment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Monthly CPAP data review is reasonable supportive care but indirect to core thymectomy decision evidence.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Conclusion",
+            "supporting_quote_20w": "Thymectomy plus prednisone improved outcomes while reducing average prednisone exposure over time."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Prednisone taper to the lowest effective dose is appropriate once stable, given severe glycemic and sleep toxicity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interventions",
+            "supporting_quote_20w": "Azathioprine may be used, but this advisory provides no support for aggressive up-titration during active hepatotoxicity."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Immediate azathioprine increase is inappropriate with evolving transaminitis and no stabilized safety trend.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interventions",
+            "supporting_quote_20w": "Concomitant immunosuppressants were allowed if needed, implying individualized dose modification for safety."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Temporary dose reduction or hold pending lab trend is appropriate risk control for suspected azathioprine liver toxicity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interventions",
+            "supporting_quote_20w": "Concomitant plasma exchange and IV immunoglobulin were allowed if needed."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "ALT_BRIDGE_THERAPY",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "IVIG is an appropriate bridge/rescue strategy for preoperative optimization or symptomatic worsening.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interventions",
+            "supporting_quote_20w": "Concomitant plasma exchange and IV immunoglobulin were allowed if needed."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "ALT_BRIDGE_THERAPY",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Plasma exchange is an appropriate alternative bridge/rescue option in higher-risk preoperative MG states.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Discussion should clearly indicate anticipated benefits, risks, and uncertainties around thymectomy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Structured perioperative apixaban interruption/resumption planning is appropriate to balance stroke and bleeding risks.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Discuss anticipated benefits, risks, and uncertainties with patients considering thymectomy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Counseling on operative approach, recovery, and caregiver burden is appropriate for informed shared decision-making.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guidance does not cover all proper treatments and requires individualized supportive-care planning."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "CPAP reinforcement and dysphagia-safe eating strategies are appropriate supportive measures with present bulbar and OSA risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Patient characteristics",
+            "supporting_quote_20w": "MG classes include crisis severity; rapid deterioration warrants urgent escalation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Emergency escalation criteria are strongly appropriate to prevent respiratory failure and aspiration-related harm.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Clinicians should discuss thymectomy with eligible AChR-positive generalized MG patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Near-term coordinated follow-up is appropriate to integrate evolving respiratory, metabolic, and surgical-readiness data.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Conclusion",
+            "supporting_quote_20w": "Thymectomy plus prednisone probably improves MG outcomes and increases minimal manifestation status rates."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Discussing steroid-sparing thymectomy benefits and delayed response horizon is strongly appropriate and guideline-concordant.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 2 statement",
+            "supporting_quote_20w": "Counsel that minimally invasive approaches have uncertain benefit compared with extended transsternal thymectomy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Approach-specific counseling is strongly appropriate and directly reflects explicit Level B guideline language.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Outcomes",
+            "supporting_quote_20w": "QMG and MG-ADL were core outcomes for treatment-effect assessment in the trial."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Baseline MG-ADL and QMG are appropriate objective anchors for sequencing medical vs surgical therapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 rationale",
+            "supporting_quote_20w": "Major surgery and variable patient preferences support multidisciplinary individualized decision processes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Multidisciplinary conference is reasonable but may be operationally heavy and not always required for safe care.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Clinicians should discuss thymectomy with AChR-positive generalized MG patients aged 18-65."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_REFERRAL_TIMING",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Proceeding with referral now while optimizing in parallel is appropriate and avoids unnecessary delay in treatment pathway.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 rationale",
+            "supporting_quote_20w": "Patient preferences and surgical tradeoffs matter, but routine delay is not explicitly recommended."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_REFERRAL_TIMING",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          6
+        ],
+        "rationale_short": "Deferring referral until all reassessments are complete can be reasonable but risks avoidable delay in a symptomatic patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 2 statement",
+            "supporting_quote_20w": "Benefit equivalence of minimally invasive thymectomy versus extended transsternal approach remains uncertain."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_SURGICAL_APPROACH",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Minimally invasive approach is plausible and may aid recovery, but MG-outcome certainty is limited.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 2 rationale",
+            "supporting_quote_20w": "Classical transsternal approach facilitates complete thymic tissue removal and underpins efficacy evidence."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BEST_SURGICAL_APPROACH",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Extended transsternal approach is the evidence-anchored standard when prioritizing maximal tissue resection benefit.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Risk-benefit discussion with uncertainties should be explicit before selecting thymectomy strategy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "A dedicated shared-decision visit after updated objective data is appropriate and patient-centered.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Outcomes",
+            "supporting_quote_20w": "Serial objective MG severity assessments informed treatment comparisons over long-term follow-up."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Short-interval repeat respiratory metrics are appropriate to define trajectory before committing to operative timing.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Outcomes",
+            "supporting_quote_20w": "Symptom and functional trends matter, but this advisory does not prescribe weekly home monitoring cadence."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Weekly symptom review is reasonable but offers uncertain added value versus broader existing follow-up plans.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Benefits, risks, and uncertainties should be clearly communicated in thymectomy counseling."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Written perioperative expectations are appropriate to improve preparedness and reduce postoperative surprises.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guideline does not endorse specific pyridostigmine escalation; individual safety risks must guide treatment."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "This aggressive pyridostigmine increase risks cholinergic toxicity and bradycardia in a patient with resting HR 58.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guideline is not a substitute for individualized management of non-thymectomy comorbidity medications."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Chronic apixaban dose reduction is inappropriate and risks under-anticoagulation without stated AF dose-reduction criteria.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guidance addresses thymectomy evidence, not blanket escalation of unrelated chronic cardiovascular drugs."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Increasing metoprolol with baseline bradycardia may worsen fatigue and hemodynamic tolerance without stated indication.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guideline does not support non-indicated add-on rate-control therapy outside individualized clinical judgment."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Adding diltiazem on top of beta-blockade risks bradycardia/conduction issues and potential MG symptom worsening.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interventions",
+            "supporting_quote_20w": "Prednisone protocols were used, but harms and dose tradeoffs require individualized balancing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Higher prednisone could improve MG control but may significantly worsen already uncontrolled steroid-related diabetes and insomnia.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interventions",
+            "supporting_quote_20w": "Azathioprine may be used when needed, but this advisory does not justify rapid escalation despite hepatotoxicity."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Escalating azathioprine to 200 mg/day is inappropriate now given active liver enzyme elevation and incomplete trend confirmation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 statement",
+            "supporting_quote_20w": "Thymectomy should be discussed with clear risks, benefits, and uncertainties before proceeding."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Immediate scheduling is inappropriate before completing lesion characterization and perioperative optimization in a higher-risk patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 rationale",
+            "supporting_quote_20w": "Advisory supports thymectomy decision-making; it does not recommend routine pre-thymectomy needle biopsy strategy."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Core needle biopsy is inappropriate as routine next step here, adding bleeding/procedural risk on anticoagulation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Interventions",
+            "supporting_quote_20w": "Other immunosuppressants may be used if needed, but sequencing and overlap require individualized safety judgment."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Starting mycophenolate at full dose on top of azathioprine is inappropriate without clarifying substitution and safety plan.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "This advisory addresses thymectomy evidence and does not establish eculizumab initiation criteria."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Immediate eculizumab initiation is inappropriate at this stage, with significant infection-risk obligations and no refractory-therapy framing.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

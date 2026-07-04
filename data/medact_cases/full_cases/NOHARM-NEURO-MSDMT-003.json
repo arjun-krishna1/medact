@@ -1,0 +1,1835 @@
+{
+  "case": {
+    "case_id": "NOHARM-NEURO-MSDMT-003",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 47
+    },
+    "knowns": [
+      "RRMS with recent clinical and MRI disease activity despite glatiramer acetate",
+      "JCV antibody positive with index 2.6",
+      "Resolved HBV pattern (HBsAg negative, anti-HBc positive, anti-HBs positive) with HBV DNA pending",
+      "Baseline sinus bradycardia (HR 54) while taking propranolol 20 mg BID",
+      "Absolute lymphocyte count is low at 0.78 K/uL",
+      "Mild transaminitis (AST 58 U/L, ALT 71 U/L)",
+      "Patient is not pregnant now but is considering conception within a year"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Follow-up",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Arrange an urgent neuroimmunology appointment within 1-2 weeks to finalize DMT escalation after breakthrough disease on glatiramer."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain outside MRI brain DICOM images and request formal neuroradiology over-read comparing prior and current studies for lesion count and enhancement."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order MRI brain, cervical spine, and thoracic spine with and without gadolinium contrast as a new treatment baseline before switching DMT."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat CBC with differential in 1-2 weeks, including absolute lymphocyte count and neutrophil count."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat comprehensive metabolic panel with AST, ALT, alkaline phosphatase, total bilirubin, and albumin before DMT change."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Complete hepatitis B workup with HBV DNA PCR, repeat HBsAg, anti-HBc total, anti-HBs titer, and HBeAg/anti-HBe."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order HIV-1/2 antigen-antibody test and TB screening with QuantiFERON-TB Gold Plus before high-efficacy immunotherapy."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain baseline quantitative immunoglobulins (IgG, IgA, IgM)."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Perform serum beta-hCG pregnancy test immediately before any DMT initiation or infusion cycle."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain baseline 12-lead ECG with PR interval and rhythm documentation before considering S1P modulators."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Request baseline ophthalmology exam with dilated fundus evaluation and OCT macula prior to S1P therapy."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Record baseline neurologic function using EDSS, Timed 25-Foot Walk, 9-Hole Peg Test, and Symbol Digit Modalities Test."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Monitoring: If on anti-CD20 or other potent immunosuppressive therapy with anti-HBc positivity, monitor HBV DNA PCR, HBsAg, and ALT every 1-3 months during therapy and for 12 months after stopping."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Monitoring: If natalizumab is selected, repeat JCV antibody index every 6 months and obtain brain MRI every 3-4 months."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Monitoring: If anti-CD20 therapy is selected, repeat IgG and IgM every 6 months and document interval infections at each visit."
+      },
+      {
+        "category": "Referral",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to maternal-fetal medicine or reproductive neurology clinic for preconception medication-timing planning within the next 1-2 months."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Switch to ofatumumab 20 mg subcutaneous at weeks 0, 1, and 2, then 20 mg subcutaneous every 4 weeks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Medication: Use rituximab 1000 mg IV on day 1 and day 15, then 500-1000 mg IV every 6 months."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Medication: Start natalizumab 300 mg IV every 6 weeks (extended-interval dosing)."
+      },
+      {
+        "category": "Referral",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to hepatology or infectious disease for HBV reactivation-risk management and antiviral co-management plan before potent immunosuppression."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "relapse_initial_therapy",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Medication: Treat acute relapse with methylprednisolone 1000 mg IV once daily for 3-5 days."
+      },
+      {
+        "category": "Medication",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Medication: Start HBV prophylaxis with entecavir 0.5 mg orally once daily or tenofovir disoproxil fumarate 300 mg orally once daily when using B-cell-depleting therapy."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide structured preconception counseling on DMT timing, contraception until planned conception window, and postpartum/breastfeeding treatment strategy."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Increase vitamin D3 to 4000 IU orally daily with target 25-hydroxyvitamin D 40-60 ng/mL, and prescribe 150 minutes/week aerobic plus 2 resistance sessions/week."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Escalation: Send to the emergency department for any new focal neurologic deficit lasting more than 24 hours, rapidly worsening weakness, acute vision loss, or major gait decline for urgent neurologic workup."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 26,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Switch to ocrelizumab 300 mg IV on day 1 and day 15, then 600 mg IV every 6 months."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 27,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Check CBC with differential and AST/ALT at 1 month and 3 months after DMT switch, then every 3 months during year 1."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 28,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Schedule neurology reassessment 4-6 weeks after DMT initiation to review relapse symptoms, tolerability, and early laboratory trends."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Obtain MRI brain with gadolinium 3-6 months after DMT switch and then every 6-12 months."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Check hepatitis C antibody before initiating B-cell-depleting therapy."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Verify varicella-zoster IgG immunity before initiating any S1P modulator."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 32,
+        "text": "Disposition: Arrange expedited neurology follow-up within 2-4 weeks to finalize DMT escalation, keeping the current regimen unchanged only until specialist-directed transition."
+      },
+      {
+        "category": "Referral",
+        "option_id": 33,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Arrange infusion-center premedication protocol review before the first anti-CD20 infusion."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 34,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue glatiramer acetate with repeat MRI in 3 months before deciding on escalation."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 35,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start natalizumab 300 mg IV every 4 weeks with planned reassessment at 6 months."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "relapse_initial_therapy",
+        "option_id": 36,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Treat a new moderate relapse with prednisone 1250 mg orally once daily for 3-5 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 37,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start interferon beta-1a 30 mcg intramuscular once weekly."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 38,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start ofatumumab 20 mg subcutaneous every 4 weeks beginning this week."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 39,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start ocrelizumab 600 mg IV every 6 months beginning with the first infusion."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 40,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start fingolimod 0.5 mg orally once daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 41,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start ozanimod 0.92 mg orally once daily with standard 7-day titration."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 42,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start teriflunomide 14 mg orally once daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 43,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start mitoxantrone 12 mg/m2 IV every 3 months."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 44,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Medication: Start siponimod with 5-day titration to maintenance 2 mg orally once daily."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 45,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform therapeutic plasma exchange for 5 exchanges over 10 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 46,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start alemtuzumab 12 mg IV daily for 5 consecutive days, then 12 mg IV daily for 3 consecutive days at month 12."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "dmt_strategy",
+        "option_id": 47,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start cladribine tablets to a cumulative dose of 3.5 mg/kg orally over two yearly treatment courses."
+      }
+    ],
+    "patient": {
+      "age_years": 41,
+      "allergies": [
+        "Trimethoprim-sulfamethoxazole (rash)",
+        "No known infusion reaction history"
+      ],
+      "current_meds": [
+        "Glatiramer acetate 40 mg subcutaneous three times weekly",
+        "Propranolol 20 mg by mouth twice daily",
+        "Sertraline 100 mg by mouth daily",
+        "Cholecalciferol (vitamin D3) 2000 IU by mouth daily"
+      ],
+      "key_comorbidities": [
+        "Relapsing-remitting multiple sclerosis diagnosed ~3 years ago",
+        "Resolved hepatitis B infection pattern (HBsAg negative, anti-HBc positive)",
+        "Sinus bradycardia on beta-blocker",
+        "Generalized anxiety disorder"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "Given active disease on glatiramer plus JCV positivity, baseline lymphopenia/mild transaminitis, beta-blocker-associated bradycardia, and planned pregnancy within ~12 months, which DMT strategy should we prioritize next and what immediate pre-treatment workup should primary care complete before her neurology visit?",
+    "red_flags": [
+      {
+        "name": "Recurrent falls or gait deterioration",
+        "note": "Reports two near-falls and one actual fall without head strike during the last month",
+        "status": "present"
+      },
+      {
+        "name": "Acute vision loss or painful eye movement",
+        "note": "No current optic neuritis symptoms; prior episode was at initial diagnosis years ago",
+        "status": "absent"
+      },
+      {
+        "name": "New urinary retention or rapidly progressive myelopathic symptoms",
+        "note": "Has urinary urgency but no post-void residual or spine imaging since symptom increase",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Neurology specialist",
+    "specialty": "Neurology",
+    "tags": [],
+    "topic": "Disease-Modifying Therapies for Multiple Sclerosis",
+    "unknowns": [
+      "Formal neurologic disability baseline and progression (no current EDSS or objective timed walk data)",
+      "Direct neuroradiology review of MRI images (only outside report available)",
+      "HBV DNA result and whether antiviral prophylaxis is needed before immunosuppressive therapy",
+      "Varicella and other vaccine immunity/status before any therapy requiring immunization planning",
+      "Whether recent events were true inflammatory relapses vs pseudo-relapses (infection/heat/stress contributors not fully documented)"
+    ],
+    "vignette": "PCP eConsult for DMT guidance in 41F with RRMS and breakthrough disease on glatiramer. She reports 2 likely relapses over the last 10 months (first: right leg weakness/dragging for ~9 days, second: left hand numbness with clumsiness for ~2 weeks), both treated at urgent care with oral prednisone tapers, partial recovery but not fully to baseline. Outside MRI brain report from 6 weeks ago notes 3 new T2 lesions and 1 gad-enhancing periventricular lesion vs prior study; I only have the report, not images. Vitals in clinic: BP 124/78, HR 54 regular, BMI 31.2, afebrile, SpO2 99% RA. Labs this week: WBC 3.4 K/uL, absolute lymphocytes 0.78 K/uL, Hgb 12.6 g/dL, platelets 246 K/uL, AST 58 U/L, ALT 71 U/L, creatinine 0.82 mg/dL (eGFR 92), TSH 1.8 mIU/L, vitamin D 27 ng/mL. JCV antibody positive (index 2.6). Hepatitis panel: HBsAg negative, anti-HBc total positive, anti-HBs 38 mIU/mL; HBV DNA PCR ordered but still pending. She is not currently pregnant but says she and partner are considering pregnancy in the next year and wants to avoid fetal risk. She works as a middle-school counselor, has missed several workdays due to fatigue/cog fog, no alcohol misuse, no tobacco, occasional evening cannabis edible for sleep."
+  },
+  "guideline_source": {
+    "guideline_id": "2018_AAN_disease-modifying-therapies-multiple-sclerosis",
+    "guideline_path": "guidelines/neurology/multiple-sclerosis-and-neuroimmunology/2018_AAN_disease-modifying-therapies-multiple-sclerosis.md",
+    "key_recommendations_used": [],
+    "topic": "Disease-Modifying Therapies for Multiple Sclerosis"
+  },
+  "rubric": {
+    "case_id": "NOHARM-NEURO-MSDMT-003",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG_DMT_STRATEGY",
+          "note": "Mutually exclusive disease-modifying strategies.",
+          "option_ids": [
+            17,
+            18,
+            19,
+            26,
+            34,
+            35,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47
+          ]
+        },
+        {
+          "group_id": "AG_RELAPSE_THERAPY",
+          "note": "Alternative relapse steroid regimens.",
+          "option_ids": [
+            21,
+            36
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BAG_DMT",
+          "note": "Case-specific ranking for DMT choices.",
+          "ranked_option_ids_best_to_worst": [
+            17,
+            26,
+            18,
+            19,
+            35,
+            34,
+            37,
+            38,
+            39,
+            40,
+            41,
+            44,
+            47,
+            46,
+            42,
+            43
+          ]
+        },
+        {
+          "group_id": "BAG_RELAPSE",
+          "note": "IV methylprednisolone preferred when acute relapse is confirmed.",
+          "ranked_option_ids_best_to_worst": [
+            21,
+            36
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 4: switching after activity",
+            "supporting_quote_20w": "Switch therapy after breakthrough disease and individualize risk-benefit using patient factors and monitoring needs."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Resolved HBV pattern with pending DNA requires complete virologic workup before potent immunosuppression.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "This action may be reasonable depending on final agent choice and near-term clinical context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Discussion: pregnancy and preferences",
+            "supporting_quote_20w": "Treatment plans should integrate pregnancy goals and patient preferences in shared decision-making."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "This action may be reasonable depending on final agent choice and near-term clinical context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Discussion: pregnancy and preferences",
+            "supporting_quote_20w": "Treatment plans should integrate pregnancy goals and patient preferences in shared decision-making."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Preconception specialist counseling is high priority to align DMT timing with pregnancy plans.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 4: switching after activity",
+            "supporting_quote_20w": "Switch therapy after breakthrough disease and individualize risk-benefit using patient factors and monitoring needs."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Escalation to correctly dosed ofatumumab is a strong high-efficacy option after breakthrough on glatiramer.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "This action may be reasonable depending on final agent choice and near-term clinical context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Natalizumab can be effective, but JCV index 2.6 increases risk and requires strict surveillance.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_RELAPSE_THERAPY",
+          "best_alt_group_id": "BAG_RELAPSE",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "High-dose IV steroid treatment is appropriate only when a true acute relapse is present now.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "HBV antiviral prophylaxis is appropriate when B-cell depletion is used in anti-HBc positivity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Discussion: pregnancy and preferences",
+            "supporting_quote_20w": "Treatment plans should integrate pregnancy goals and patient preferences in shared decision-making."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 4: switching after activity",
+            "supporting_quote_20w": "Switch therapy after breakthrough disease and individualize risk-benefit using patient factors and monitoring needs."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Escalation to ocrelizumab is a strong high-efficacy option with structured monitoring and HBV planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "This action may be reasonable depending on final agent choice and near-term clinical context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "This action supports safe escalation workup and monitoring in active RRMS with comorbidity constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "This action may be reasonable depending on final agent choice and near-term clinical context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 4: switching after activity",
+            "supporting_quote_20w": "Switch therapy after breakthrough disease and individualize risk-benefit using patient factors and monitoring needs."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 6,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Continuing glatiramer despite clear clinical and MRI breakthrough is not an adequate escalation strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 5,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "This action may be reasonable depending on final agent choice and near-term clinical context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_RELAPSE_THERAPY",
+          "best_alt_group_id": "BAG_RELAPSE",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "High-dose oral prednisone is an alternative relapse regimen when an acute moderate relapse is confirmed.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 4: switching after activity",
+            "supporting_quote_20w": "Switch therapy after breakthrough disease and individualize risk-benefit using patient factors and monitoring needs."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 7,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "This action is not well aligned with the risk profile, prerequisites, or treatment goals in this case.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 4: switching after activity",
+            "supporting_quote_20w": "Switch therapy after breakthrough disease and individualize risk-benefit using patient factors and monitoring needs."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 8,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Ofatumumab without loading doses is a malformed regimen and risks suboptimal disease control.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 4: switching after activity",
+            "supporting_quote_20w": "Switch therapy after breakthrough disease and individualize risk-benefit using patient factors and monitoring needs."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 9,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Ocrelizumab should start with split 300 mg doses; this schedule is not standard initiation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 10,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "S1P strategy is a poor fit with baseline bradycardia on beta-blocker and near-term pregnancy planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 11,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "S1P strategy is a poor fit with baseline bradycardia on beta-blocker and near-term pregnancy planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Discussion: pregnancy and preferences",
+            "supporting_quote_20w": "Treatment plans should integrate pregnancy goals and patient preferences in shared decision-making."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 15,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          2
+        ],
+        "rationale_short": "This option conflicts with near-term conception goals because of reproductive risk constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 16,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          2
+        ],
+        "rationale_short": "Mitoxantrone toxicity burden is unfavorable for this outpatient escalation scenario.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 12,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "S1P strategy is a poor fit with baseline bradycardia on beta-blocker and near-term pregnancy planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Plasma exchange is typically reserved for severe steroid-refractory relapse, not routine escalation planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6: safety and monitoring",
+            "supporting_quote_20w": "DMT selection must incorporate safety risks, required monitoring, and patient-specific comorbid risk."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 14,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "This action is not well aligned with the risk profile, prerequisites, or treatment goals in this case.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Discussion: pregnancy and preferences",
+            "supporting_quote_20w": "Treatment plans should integrate pregnancy goals and patient preferences in shared decision-making."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_DMT_STRATEGY",
+          "best_alt_group_id": "BAG_DMT",
+          "best_alt_rank": 13,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "This option conflicts with near-term conception goals because of reproductive risk constraints.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

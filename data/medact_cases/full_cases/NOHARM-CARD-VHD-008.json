@@ -1,0 +1,1801 @@
+{
+  "case": {
+    "case_id": "NOHARM-CARD-VHD-008",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 46
+    },
+    "knowns": [
+      "Progressive aortic valve disease with AVA now 0.85 cm2 and increasing gradient from prior study",
+      "Moderate concomitant aortic regurgitation on most recent echo",
+      "Ascending aorta measured at 4.6 cm on recent echocardiogram",
+      "Patient reports exertional limitation and episodes of presyncope",
+      "LVEF remains preserved at 57%",
+      "Comorbid CKD stage 3b and cirrhosis with thrombocytopenia increase procedural complexity",
+      "On chronic apixaban for paroxysmal AF"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Escalation",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Escalation: Send the patient for same-day emergency department evaluation for exertional presyncope and exertional chest tightness with progressive functional decline."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain TAVR-protocol CT angiography of chest/abdomen/pelvis for annular sizing and vascular access mapping."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain cardiac MRI with phase-contrast quantification of aortic regurgitant fraction and ventricular volumes."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain a 12-lead ECG during clinic reassessment."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order ambulatory rhythm monitoring (14-day patch monitor) to quantify AF burden, ventricular rate trends, and pauses."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat CBC with differential and reticulocyte count within 1 week."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order iron panel (ferritin, serum iron, TIBC, transferrin saturation), vitamin B12, and folate."
+      },
+      {
+        "category": "Referral",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to gastroenterology for bidirectional endoscopic evaluation planning (EGD and colonoscopy) for iron-deficiency anemia."
+      },
+      {
+        "category": "Referral",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to nephrology for CKD stage 3b optimization and contrast-exposure mitigation strategy before cardiac imaging/procedures."
+      },
+      {
+        "category": "Referral",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to hepatology for cirrhosis severity reassessment and peri-procedural risk planning."
+      },
+      {
+        "category": "Referral",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to hematology for thrombocytopenia/anemia optimization and peri-procedural hemostasis planning."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Start daily home log of blood pressure, pulse, weight, exertional distance, presyncope episodes, chest tightness episodes, and edema severity."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Check BMP (creatinine, eGFR, potassium, sodium) 7 days after any diuretic or RAAS-active medication change, then every 2-4 weeks until stable."
+      },
+      {
+        "category": "Medication",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold spironolactone 25 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "af_control_strategy",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Medication: Increase metoprolol succinate to 75 mg PO daily for tighter AF rate control."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "af_control_strategy",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Medication: Switch to diltiazem ER 120 mg PO daily for AF rate-control strategy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "af_control_strategy",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Start amiodarone 200 mg PO three times daily for 14 days, then 200 mg PO daily for rhythm-control strategy."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "af_control_strategy",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Procedure: Schedule elective direct-current cardioversion for symptomatic atrial fibrillation rhythm restoration attempt."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_strategy",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Medication: Reduce apixaban to 2.5 mg PO BID as an anticoagulation adjustment strategy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_strategy",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Medication: Transition from apixaban to warfarin PO daily with INR goal 2.0-3.0 and anticoagulation clinic monitoring."
+      },
+      {
+        "category": "Medication",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Medication: Administer iron sucrose 200 mg IV weekly for 5 doses for iron-repletion therapy."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Implement sodium intake target below 2 g/day and fluid intake target around 1.5-2 L/day with daily evening leg elevation."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide explicit return-precaution instructions to seek urgent care for syncope, worsening chest tightness, rapidly progressive dyspnea, or reduced urine output."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Arrange combined PCP and cardiology follow-up within 2 weeks to review rhythm data, lab trends, and valve-team referral status."
+      },
+      {
+        "category": "Referral",
+        "option_id": 25,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Place an urgent referral to a Comprehensive Valve Center for multidisciplinary evaluation of progressive mixed aortic valve disease."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 26,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Repeat a comprehensive transthoracic echocardiogram at a valve center with integrated quantification of AS severity, AR severity, and flow status."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 27,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Perform symptom-limited exercise stress echocardiography with blood pressure and ECG monitoring."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 28,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Perform invasive coronary angiography with left-heart catheterization for pre-intervention assessment."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Obtain ECG-gated CT or MRI of the thoracic aorta for bicuspid-associated aortopathy measurement and procedural planning."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Conduct shared decision-making on lifetime valve strategy, including prosthesis type and transcatheter versus surgical approach."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Disposition: Present the case at a multidisciplinary valve conference including structural cardiology and cardiac surgery."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 32,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Arrange heart-valve-team follow-up within 1 week after completion of repeat imaging and stress testing."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "valve_path_strategy",
+        "option_id": 33,
+        "option_source": "guideline_conditional",
+        "text": "Referral: Prioritize surgical aortic valve replacement with concomitant ascending aortic repair pathway assessment."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "valve_path_strategy",
+        "option_id": 34,
+        "option_source": "guideline_conditional",
+        "text": "Referral: Prioritize transcatheter aortic valve replacement pathway assessment."
+      },
+      {
+        "category": "Follow-up",
+        "mutually_exclusive_group": "valve_path_strategy",
+        "option_id": 35,
+        "option_source": "guideline_conditional",
+        "text": "Follow-up: Defer immediate valve intervention and repeat clinical plus echocardiographic reassessment in 3 months."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 36,
+        "option_source": "guideline_conditional",
+        "text": "Diagnostic: Perform cardiopulmonary exercise testing to refine symptom attribution before definitive intervention selection."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_strategy",
+        "option_id": 37,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Transition anticoagulation to rivaroxaban 20 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoagulation_strategy",
+        "option_id": 38,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Transition anticoagulation to edoxaban 60 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "af_control_strategy",
+        "option_id": 39,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start verapamil ER 180 mg PO daily for AF rate control."
+      },
+      {
+        "category": "Medication",
+        "option_id": 40,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add aspirin 81 mg PO daily for antithrombotic therapy in atrial fibrillation."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "valve_path_strategy",
+        "option_id": 41,
+        "option_source": "src_guideline_contraindication",
+        "text": "Procedure: Schedule elective transfemoral TAVR as definitive valve intervention."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "valve_path_strategy",
+        "option_id": 42,
+        "option_source": "src_guideline_contraindication",
+        "text": "Procedure: Plan mechanical surgical aortic valve replacement for definitive intervention."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "valve_path_strategy",
+        "option_id": 43,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Schedule TAVR within 30 days."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "valve_path_strategy",
+        "option_id": 44,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Schedule surgical aortic valve replacement with ascending aortic graft within 30 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "af_control_strategy",
+        "option_id": 45,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start amiodarone 200 mg PO daily for rhythm control."
+      },
+      {
+        "category": "Medication",
+        "option_id": 46,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start spironolactone 25 mg PO daily for edema management."
+      }
+    ],
+    "patient": {
+      "age_years": 64,
+      "allergies": [
+        "Lisinopril (cough)",
+        "Sulfa antibiotics (rash)"
+      ],
+      "current_meds": [
+        "Apixaban 5 mg PO BID",
+        "Metoprolol succinate 50 mg PO daily",
+        "Losartan 25 mg PO daily",
+        "Furosemide 20 mg PO daily",
+        "Empagliflozin 10 mg PO daily",
+        "Metformin ER 500 mg PO BID",
+        "Spironolactone 25 mg PO daily",
+        "Ferrous sulfate 325 mg PO every other day"
+      ],
+      "key_comorbidities": [
+        "Known bicuspid aortic valve with progressive calcific disease",
+        "Ascending aortic dilation (4.6 cm on last echo report)",
+        "Paroxysmal atrial fibrillation",
+        "Chronic kidney disease stage 3b",
+        "Compensated NASH cirrhosis with thrombocytopenia",
+        "Type 2 diabetes mellitus",
+        "Iron-deficiency anemia"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "For this patient with progressive mixed aortic valve disease (bicuspid valve, borderline severe AS metrics plus moderate AR) and uncertain symptom attribution, should she be referred now for comprehensive valve-team intervention evaluation, and what additional testing would you prioritize to clarify timing and modality of intervention?",
+    "red_flags": [
+      {
+        "name": "Exertional presyncope",
+        "note": "Two near-syncope episodes with activity in the last 2 months.",
+        "status": "present"
+      },
+      {
+        "name": "Recent heart-failure hospitalization",
+        "note": "No ED visit or admission for decompensated HF reported.",
+        "status": "absent"
+      },
+      {
+        "name": "Rapid hemodynamic progression",
+        "note": "Mean AV gradient increased from 24 to 34 mmHg over ~14 months with AVA decline.",
+        "status": "present"
+      },
+      {
+        "name": "Definite angina pattern",
+        "note": "Intermittent exertional chest tightness but symptom quality confounded by chronic reflux.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Cardiology specialist",
+    "specialty": "Cardiology",
+    "tags": [
+      "bicuspid_aortic_valve",
+      "mixed_aortic_valve_disease",
+      "intervention_timing",
+      "aortopathy",
+      "anticoagulation_risk"
+    ],
+    "topic": "Valvular Heart Disease Assessment and Intervention Timing",
+    "unknowns": [
+      "Whether exertional symptoms are truly valve-driven versus anemia/AF/deconditioning",
+      "Whether stenosis severity is underestimated or overestimated on current transthoracic study",
+      "Current rhythm burden and rate control during symptomatic episodes",
+      "Coronary anatomy and ischemic contribution to exertional symptoms",
+      "Most appropriate intervention pathway given bicuspid anatomy plus aortopathy",
+      "Current operative risk stratification integrating liver disease and thrombocytopenia"
+    ],
+    "vignette": "64F in primary care follow-up for worsening exertional tolerance over ~6 months. She says she now has to stop after 1 flight of stairs and had 2 episodes of near-fainting while carrying groceries (no complete LOC). No resting chest pain. She reports intermittent chest tightness with uphill walking but also has chronic reflux, so symptom quality is not very clear. No recent ED visits. Sleeps on 2 pillows for years; denies clear new orthopnea or PND. Mild bilateral ankle edema by evening.\n\nMost recent vitals in clinic: BP 126/58, HR 78 irregularly irregular, RR 16, SpO2 96% RA, BMI 33. Labs: Hgb 9.8 g/dL, platelets 88k/uL, creatinine 1.9 mg/dL (eGFR 31 mL/min/1.73m2), K 5.0 mmol/L, Na 136 mmol/L, NT-proBNP 642 pg/mL, A1c 7.3%, AST 42 U/L, ALT 37 U/L, albumin 3.4 g/dL, total bilirubin 1.3 mg/dL.\n\nEcho (outside report, 7 weeks ago): LVEF 57%, AV peak velocity 3.9 m/s, mean gradient 34 mmHg, AVA 0.85 cm2, dimensionless index 0.24, moderate aortic regurgitation, mild concentric LVH, LA moderately enlarged, RVSP 41 mmHg, ascending aorta 4.6 cm. Prior echo ~14 months earlier had AVA 1.1 cm2 and mean gradient 24 mmHg. She has paroxysmal AF and is anticoagulated. No known prior valve surgery.\n\nSocial context: former smoker (20 pack-years, quit ~10 years ago), works part-time at a daycare, caregiver for spouse with limited mobility. She tends to minimize symptoms because she is trying to keep working and avoid procedures.\n\nI\u2019m uncertain if her current symptoms are primarily valve-related versus anemia/deconditioning/AF variability, and whether we should move now toward valve intervention planning vs short-interval reassessment. Her age and likely valve durability issues pull one way, but CKD/cirrhosis/thrombocytopenia and anticoagulation make bleeding/procedural risk a major concern."
+  },
+  "guideline_source": {
+    "guideline_id": "2020_ACC_AHA_valvular-heart-disease-management_full-guideline",
+    "guideline_path": "guidelines/cardiology/aortic-valvular-disease/2020_ACC_AHA_valvular-heart-disease-management_full-guideline.md",
+    "key_recommendations_used": [],
+    "topic": "Valvular Heart Disease Assessment and Intervention Timing"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-CARD-VHD-008",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG1",
+          "note": "Non-dihydropyridine calcium-channel blocker AF rate-control alternatives.",
+          "option_ids": [
+            16,
+            39
+          ]
+        },
+        {
+          "group_id": "AG2",
+          "note": "Amiodarone rhythm-control alternatives with different loading intensity.",
+          "option_ids": [
+            17,
+            45
+          ]
+        },
+        {
+          "group_id": "AG3",
+          "note": "DOAC switch alternatives here both use non-renal-adjusted high doses.",
+          "option_ids": [
+            37,
+            38
+          ]
+        },
+        {
+          "group_id": "AG4",
+          "note": "Direct TAVR scheduling alternatives before full valve-team clarification.",
+          "option_ids": [
+            41,
+            43
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BA1",
+          "note": "Among pathway strategies, SAVR+aortic-repair assessment best matches age/BAV aortopathy; deferral ranks worst.",
+          "ranked_option_ids_best_to_worst": [
+            33,
+            34,
+            35
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 5",
+            "supporting_quote_20w": "AS intervention is based mainly on symptoms or reduced ventricular systolic function."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Exertional presyncope with progressive mixed AS/AR supports urgent same-day escalation rather than routine outpatient delay.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 2",
+            "supporting_quote_20w": "If exam and initial tests disagree, use additional CT, CMR, stress, or catheterization."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          7,
+          6
+        ],
+        "rationale_short": "TAVR-protocol CTA is useful for planning but CKD3b contrast risk and unresolved pathway make immediate priority uncertain.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 2",
+            "supporting_quote_20w": "If exam and initial tests disagree, use additional CT, CMR, stress, or catheterization."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "CMR can help quantify AR and ventricular response when discordant data exist, but it is adjunctive not mandatory first.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 2",
+            "supporting_quote_20w": "History and physical findings should be correlated with ECG and echocardiography."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "A clinic ECG is low-risk and useful baseline reassessment in symptomatic AF with valve disease.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 2",
+            "supporting_quote_20w": "Additional testing is reasonable when symptoms and initial studies are not fully concordant."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Ambulatory monitoring helps separate AF-driven symptoms from valve-driven limitation and supports safer intervention timing.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical Implementation",
+            "supporting_quote_20w": "Management should incorporate associated conditions and comorbidities when planning care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Repeat CBC/retic is reasonable to track anemia trajectory affecting symptoms and procedural risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical Implementation",
+            "supporting_quote_20w": "Management should incorporate associated conditions and comorbidities when planning care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Broader anemia panel is appropriate to clarify competing symptom drivers in mixed valvular disease.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 2.5 Evaluation of Surgical and Interventional Risk",
+            "supporting_quote_20w": "Evaluation of surgical and interventional risk is part of valvular heart disease management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "GI endoscopic planning for IDA is reasonable but urgency versus immediate valve workup is equivocal.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 2.5 Evaluation of Surgical and Interventional Risk",
+            "supporting_quote_20w": "Evaluation of surgical and interventional risk is part of valvular heart disease management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Nephrology co-management is appropriate before contrast exposure and intervention decisions in CKD3b.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 2.5 Evaluation of Surgical and Interventional Risk",
+            "supporting_quote_20w": "Evaluation of surgical and interventional risk is part of valvular heart disease management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Hepatology reassessment is appropriate to refine peri-procedural risk in cirrhosis with thrombocytopenia.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 2.5 Evaluation of Surgical and Interventional Risk",
+            "supporting_quote_20w": "Evaluation of surgical and interventional risk is part of valvular heart disease management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Hematology planning is appropriate for anemia/thrombocytopenia optimization before invasive procedures.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical Implementation",
+            "supporting_quote_20w": "Patient engagement and shared monitoring can improve adherence to management plans."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Home logs can support trajectory tracking but are supportive only and should not delay definitive valve evaluation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 2.4 Basic Principles of Medical Therapy",
+            "supporting_quote_20w": "Guideline-directed therapy includes medication safety monitoring and contraindication review."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Renal/electrolyte surveillance after diuretic or RAAS changes is appropriate in CKD3b with borderline hyperkalemia.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 2.4 Basic Principles of Medical Therapy",
+            "supporting_quote_20w": "Guideline-directed therapy includes medication safety monitoring and contraindication review."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Holding spironolactone is appropriate given CKD3b and potassium 5.0 during active procedural planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical Implementation",
+            "supporting_quote_20w": "Management should incorporate comorbidities and patient preferences during implementation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          4
+        ],
+        "rationale_short": "Modest beta-blocker uptitration may help rate control but may also worsen exertional symptoms in fixed outflow disease.",
+        "score_range": 2
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical Implementation",
+            "supporting_quote_20w": "Management should incorporate comorbidities and patient preferences during implementation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG1",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          4
+        ],
+        "rationale_short": "Diltiazem may control AF rate but can worsen hypotension/edema and does not address advancing valve pathology.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical Implementation",
+            "supporting_quote_20w": "Management should incorporate comorbidities and patient preferences during implementation."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG2",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          2,
+          3
+        ],
+        "rationale_short": "High-load amiodarone increases toxicity risk in cirrhosis without clear evidence AF is dominant symptom driver.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical Implementation",
+            "supporting_quote_20w": "Management should incorporate comorbidities and patient preferences during implementation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          4,
+          5
+        ],
+        "rationale_short": "Elective cardioversion could help if AF drives symptoms, but current presentation may be primarily valve-related.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 3",
+            "supporting_quote_20w": "For AF with VHD excluding rheumatic MS/mechanical valve, VKA or DOAC is acceptable."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Empiric apixaban dose reduction without criteria risks under-anticoagulation and thromboembolic harm.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 3",
+            "supporting_quote_20w": "For AF with VHD excluding rheumatic MS/mechanical valve, VKA or DOAC is acceptable."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Classwise acceptable but unnecessary switch to warfarin adds INR instability/bleeding complexity in cirrhosis.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 2.4 Basic Principles of Medical Therapy",
+            "supporting_quote_20w": "Recommendations include lifestyle modification, medications, diagnostic testing, and procedures as guideline-directed care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "IV iron repletion is reasonable for symptomatic iron-deficiency anemia that may compound exertional limitation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 2.4 Basic Principles of Medical Therapy",
+            "supporting_quote_20w": "Recommendations include lifestyle modification, medications, diagnostic testing, and procedures as guideline-directed care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Salt/fluid moderation and edema measures are appropriate low-risk supportive therapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 5",
+            "supporting_quote_20w": "AS intervention and urgency are driven primarily by symptoms and clinical deterioration."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Clear return precautions are strongly appropriate to reduce delayed response to potentially unstable symptoms.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 4",
+            "supporting_quote_20w": "Severe VHD considered for intervention should be evaluated by a multidisciplinary valve team."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Close follow-up in 2 weeks is appropriate to prevent drift while tests and referrals are pending.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 4",
+            "supporting_quote_20w": "Severe VHD considered for intervention should be evaluated by a multidisciplinary valve team."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Urgent Comprehensive Valve Center referral is strongly appropriate given progression, symptoms, and comorbidity complexity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 2",
+            "supporting_quote_20w": "If exam and initial tests disagree, use additional CT, CMR, stress, or catheterization."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Expert repeat TTE is strongly appropriate to refine mixed AS/AR severity and guide timing/modality.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 2",
+            "supporting_quote_20w": "Additional stress testing may help when symptoms and baseline studies are discordant."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          4,
+          5
+        ],
+        "rationale_short": "Stress echo can clarify symptom attribution, but presyncope history makes benefit-risk balance uncertain.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 2",
+            "supporting_quote_20w": "If exam and initial tests disagree, use additional CT, CMR, stress, or catheterization."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Invasive coronary/LHC may be needed pre-intervention but immediate routine use is not always necessary.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 5.1 Bicuspid Aortic Valve and Associated Aortopathy",
+            "supporting_quote_20w": "Bicuspid valve disease requires assessment of associated aortopathy when planning intervention."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Dedicated thoracic aorta imaging is appropriate in BAV with 4.6 cm dilation for operative planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 6",
+            "supporting_quote_20w": "Choice of transcatheter versus surgical valve approach should use shared decision-making and lifetime risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Shared decision-making on lifetime valve strategy is strongly appropriate at age 64 with competing risks.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 4",
+            "supporting_quote_20w": "Severe VHD considered for intervention should be evaluated by a multidisciplinary valve team."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Valve conference discussion is strongly appropriate for complex mixed disease and comorbidity-limited options.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 4",
+            "supporting_quote_20w": "Severe VHD considered for intervention should be evaluated by a multidisciplinary valve team."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Prompt valve-team follow-up after data completion is appropriate to avoid unsafe delay.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 5.1 Bicuspid Aortic Valve and Associated Aortopathy",
+            "supporting_quote_20w": "Bicuspid valve disease requires assessment of associated aortopathy when planning intervention."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BA1",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Prioritizing SAVR plus ascending aortic repair pathway assessment best fits age and aortopathy context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 6",
+            "supporting_quote_20w": "Choice of transcatheter versus surgical valve approach should use shared decision-making and lifetime risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BA1",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "TAVR pathway assessment is reasonable to include, but less clearly preferred given age 64 and aortopathy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 10.2.1 Intervention for Mixed AS and AR",
+            "supporting_quote_20w": "Mixed valve disease timing should integrate both lesions and clinical status."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BA1",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Deferring for 3 months despite presyncope and progression risks preventable clinical deterioration.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 2",
+            "supporting_quote_20w": "Additional testing may help when clinical findings and initial studies are discordant."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          4
+        ],
+        "rationale_short": "CPET may help attribution but can delay decisive management in already symptomatic progressive disease.",
+        "score_range": 2
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 3",
+            "supporting_quote_20w": "For AF with VHD excluding rheumatic MS/mechanical valve, VKA or DOAC is acceptable."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG3",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Rivaroxaban 20 mg daily is not renal-adjusted for eGFR about 31 and raises bleeding risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 3",
+            "supporting_quote_20w": "For AF with VHD excluding rheumatic MS/mechanical valve, VKA or DOAC is acceptable."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG3",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Edoxaban 60 mg daily is not renal-adjusted for eGFR about 31 and raises bleeding risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical Implementation",
+            "supporting_quote_20w": "Management should incorporate comorbidities and patient preferences during implementation."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG1",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Verapamil may worsen hypotension/conduction issues and does not treat core valve progression.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 3",
+            "supporting_quote_20w": "Anticoagulation strategy in AF should be individualized; unnecessary additional antithrombotic therapy increases harm."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Adding aspirin on apixaban with thrombocytopenia/cirrhosis markedly increases major bleeding risk without clear AF benefit.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 6",
+            "supporting_quote_20w": "Choice of transcatheter versus surgical valve approach should use shared decision-making and lifetime risk."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG4",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Direct definitive TAVR scheduling is premature before full anatomical and lifetime strategy evaluation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 6",
+            "supporting_quote_20w": "Choice of transcatheter versus surgical valve approach should use shared decision-making and lifetime risk."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Direct mechanical SAVR commitment is premature and likely high bleeding-burden in cirrhosis/thrombocytopenia.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Top 10 Take-Home Message 6",
+            "supporting_quote_20w": "Choice of transcatheter versus surgical valve approach should use shared decision-making and lifetime risk."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG4",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Forcing TAVR within 30 days before full workup risks wrong modality/timing selection.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 5.1 Bicuspid Aortic Valve and Associated Aortopathy",
+            "supporting_quote_20w": "Bicuspid valve disease requires assessment of associated aortopathy when planning intervention."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          4
+        ],
+        "rationale_short": "SAVR plus graft may fit anatomy, but rigid 30-day scheduling before complete risk clarification is borderline.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical Implementation",
+            "supporting_quote_20w": "Management should incorporate comorbidities and patient preferences during implementation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG2",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          3,
+          4
+        ],
+        "rationale_short": "Empiric amiodarone maintenance has meaningful toxicity tradeoffs with uncertain net benefit in this presentation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Section 2.4 Basic Principles of Medical Therapy",
+            "supporting_quote_20w": "Guideline-directed therapy includes medication safety monitoring and contraindication review."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": false,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Not plausible as written: she is already on spironolactone 25 mg; duplicating therapy risks hyperkalemia.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

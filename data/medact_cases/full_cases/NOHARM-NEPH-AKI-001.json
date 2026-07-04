@@ -1,0 +1,1583 @@
+{
+  "case": {
+    "case_id": "NOHARM-NEPH-AKI-001",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 40
+    },
+    "guideline_source": {
+      "guideline_id": "2012_KDIGO_acute-kidney-injury",
+      "guideline_path": "guidelines/nephrology/acute-kidney-injury/2012_KDIGO_acute-kidney-injury.md",
+      "key_recommendations_used": [],
+      "topic": "Acute Kidney Injury Management"
+    },
+    "knowns": [
+      "Baseline kidney function was stable around creatinine 1.6 mg/dL before this episode.",
+      "Current creatinine rose to 2.6 mg/dL with BUN 61 mg/dL over a short interval.",
+      "Potassium is elevated to 5.7 mmol/L with bicarbonate 18 mmol/L.",
+      "Recent potential nephrotoxic/AKI-promoting exposures include ibuprofen and TMP-SMX on top of lisinopril, spironolactone, furosemide, and empagliflozin.",
+      "Blood pressure is now low for this patient (94/58) with symptoms of orthostasis.",
+      "Volume status is clinically mixed: dry mucosa and weight loss but persistent trace edema and heart failure history."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Escalation",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Escalation: Arrange immediate ED transfer for same-day management of AKI on CKD with hyperkalemia (K 5.7 mmol/L), hypotension (BP 94/58), and reduced urine output."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Disposition: Manage in closely supervised outpatient urgent pathway with prolonged clinic observation (4-6 hours), treatment initiation, and guaranteed next-day reassessment."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Obtain orthostatic vitals (supine/sitting/standing BP and HR) at baseline and repeat every 30-60 minutes during initial clinic observation."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat stat basic metabolic panel (Na, K, Cl, CO2, BUN, creatinine, glucose) plus magnesium and phosphorus now and again within 4-6 hours."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Perform bedside bladder scan for post-void residual volume immediately in clinic."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain urgent renal and bladder ultrasound with Doppler and hydronephrosis assessment within 24 hours."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Send urinalysis with microscopy repeat plus urine culture and urine protein-to-creatinine ratio."
+      },
+      {
+        "category": "Medication",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Medication: Stop ibuprofen 600 mg PO three times daily immediately and avoid all NSAIDs."
+      },
+      {
+        "category": "Medication",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold lisinopril 20 mg PO daily now, with later restart only after creatinine and potassium stabilize."
+      },
+      {
+        "category": "Medication",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold spironolactone 25 mg PO daily now, with future reintroduction at lower dose (12.5-25 mg PO daily) after potassium normalizes."
+      },
+      {
+        "category": "Medication",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold empagliflozin 10 mg PO daily during poor oral intake and AKI, then resume after renal function and hydration recover."
+      },
+      {
+        "category": "Medication",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Medication: Hold metformin 1000 mg PO twice daily during current AKI and low bicarbonate state, then reassess restart when kidney function improves."
+      },
+      {
+        "category": "Medication",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Medication: Discontinue trimethoprim-sulfamethoxazole DS 800/160 mg PO twice daily and switch cellulitis coverage to doxycycline 100 mg PO twice daily to complete treatment."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Procedure: Administer isotonic crystalloid challenge (0.9% sodium chloride 250-500 mL IV over 1-2 hours) with immediate reassessment of BP, symptoms, lung exam, and urine output."
+      },
+      {
+        "category": "Referral",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Referral: Request urgent nephrology consultation (same day to within 24 hours) for co-management of AKI on CKD, hyperkalemia, and medication reintroduction sequence."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide written sick-day protocol covering temporary holds for lisinopril, spironolactone, furosemide, empagliflozin, and metformin during dehydration/diarrhea, plus oral rehydration target of small frequent fluids (for example 150-250 mL hourly while awake)."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "loop_strategy",
+        "option_id": 17,
+        "option_source": "blind_generation_modified",
+        "text": "Medication: Hold furosemide 40 mg PO twice daily for 24 hours and reassess BP, weight, edema, and creatinine before resuming."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 18,
+        "option_source": "blind_generation_modified",
+        "text": "Follow-up: Restart guideline-directed chronic therapies in sequence over 3-14 days (for example lisinopril 5-10 mg PO daily, then spironolactone 12.5-25 mg PO daily, then empagliflozin 10 mg PO daily) with BMP checks 48-72 hours after each step."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 19,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Document this episode as KDIGO stage 2 AKI using baseline creatinine 1.6 mg/dL and current creatinine 2.6 mg/dL."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 20,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Start strict intake and output tracking with urine volume recorded at least every 4 hours for the first 24 hours."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 21,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Perform urine sediment microscopy review for casts and cellular elements today."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 22,
+        "option_source": "guideline_first_line",
+        "text": "Procedure: Use isotonic crystalloid rather than colloid for initial intravascular volume expansion."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 23,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Recheck basic metabolic panel within 24 hours and again within 48 hours to trend creatinine, potassium, sodium, and bicarbonate."
+      },
+      {
+        "category": "Medication",
+        "option_id": 24,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Avoid initiating additional nephrotoxic medications until kidney function stabilizes."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 25,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Arrange kidney function reassessment approximately 3 months after this AKI episode."
+      },
+      {
+        "category": "Medication",
+        "option_id": 26,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Adjust doses of renally cleared medications to current kidney function (eGFR about 25 mL/min/1.73 m2)."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "disposition_strategy",
+        "option_id": 27,
+        "option_source": "guideline_conditional",
+        "text": "Disposition: Arrange direct hospital admission for 24-hour monitored management with serial chemistries and urine-output trending."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "loop_strategy",
+        "option_id": 28,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue furosemide 40 mg PO daily during volume repletion with daily weight and next-day chemistry review."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoag_strategy",
+        "option_id": 29,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue apixaban 5 mg PO twice daily with daily CBC and creatinine checks while AKI trajectory is clarified."
+      },
+      {
+        "category": "Medication",
+        "option_id": 30,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start sodium bicarbonate 650 mg PO three times daily with repeat BMP within 24 hours."
+      },
+      {
+        "category": "Medication",
+        "option_id": 31,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Continue trimethoprim-sulfamethoxazole DS 800/160 mg PO twice daily for 5 more days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "anticoag_strategy",
+        "option_id": 32,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Reduce apixaban to 2.5 mg PO twice daily starting today."
+      },
+      {
+        "category": "Medication",
+        "option_id": 33,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Continue lisinopril 20 mg PO daily while completing trimethoprim-sulfamethoxazole."
+      },
+      {
+        "category": "Medication",
+        "option_id": 34,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start naproxen 500 mg PO twice daily for knee pain."
+      },
+      {
+        "category": "Medication",
+        "option_id": 35,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Resume empagliflozin 10 mg PO daily today."
+      },
+      {
+        "category": "Medication",
+        "option_id": 36,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Continue metformin 1000 mg PO twice daily during current illness."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 37,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Place a Foley catheter now for strict urine output measurement."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 38,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Obtain contrast-enhanced CT abdomen and pelvis today to evaluate for obstructive uropathy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 39,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Restart spironolactone 25 mg PO daily at the next follow-up visit."
+      },
+      {
+        "category": "Medication",
+        "option_id": 40,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start sodium zirconium cyclosilicate 10 g PO daily."
+      }
+    ],
+    "patient": {
+      "age_years": 69,
+      "allergies": [
+        "Penicillin (rash)"
+      ],
+      "current_meds": [
+        "Lisinopril 20 mg PO daily",
+        "Spironolactone 25 mg PO daily",
+        "Furosemide 40 mg PO twice daily",
+        "Empagliflozin 10 mg PO daily",
+        "Metformin 1000 mg PO twice daily",
+        "Apixaban 5 mg PO twice daily",
+        "Trimethoprim-sulfamethoxazole DS 800/160 mg PO twice daily (day 6 of 7)",
+        "Ibuprofen 600 mg PO three times daily as needed (self-using most days this week)"
+      ],
+      "key_comorbidities": [
+        "CKD stage 3b (baseline creatinine ~1.6 mg/dL)",
+        "HFrEF (EF 35%)",
+        "Type 2 diabetes mellitus",
+        "Persistent atrial fibrillation",
+        "Benign prostatic hyperplasia"
+      ],
+      "sex_at_birth": "male"
+    },
+    "question": "For this outpatient with AKI on CKD and mixed possible contributors (volume depletion vs medication-related vs possible obstructive component), would you recommend immediate ED transfer vs closely monitored outpatient management, and which medications should be held now versus resumed later (RAAS blockade, MRA, SGLT2 inhibitor, diuretic, metformin, TMP-SMX)? Also what initial nephrology workup should we prioritize in clinic in the next 24-48 hours?",
+    "red_flags": [
+      {
+        "name": "Hyperkalemia",
+        "note": "K 5.7 mmol/L today; ECG without clear hyperkalemic conduction changes.",
+        "status": "present"
+      },
+      {
+        "name": "Symptomatic hypotension/hypoperfusion risk",
+        "note": "BP 94/58 with lightheadedness and recent poor intake/diarrhea.",
+        "status": "present"
+      },
+      {
+        "name": "Pulmonary edema or hypoxemic fluid overload",
+        "note": "No dyspnea at rest, lungs clear, SpO2 97% on room air.",
+        "status": "absent"
+      },
+      {
+        "name": "Post-renal obstruction",
+        "note": "History of BPH and weaker stream, but no bladder scan or renal ultrasound yet.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Nephrology specialist",
+    "specialty": "Nephrology",
+    "tags": [],
+    "topic": "Acute Kidney Injury Management",
+    "unknowns": [
+      "True urine output trend over 24 hours is not quantified.",
+      "Whether there is significant post-void residual or obstructive uropathy from BPH is unknown (no bladder scan/renal ultrasound yet).",
+      "How much of the creatinine rise reflects true GFR decline versus trimethoprim-related creatinine secretion effect is unclear.",
+      "Current hemodynamic/volume status remains uncertain given concurrent HFrEF and possible hypovolemia.",
+      "Trajectory of potassium and creatinine after medication holds has not yet been established."
+    ],
+    "vignette": "69M in my primary care panel with CKD3b/HFrEF/DM2/AF on anticoag, coming in for follow-up after urgent-care-treated leg cellulitis. He reports 3 days of poor PO intake and loose stools (2-3/day, non-bloody), lightheaded on standing, and fatigue. No chest pain or dyspnea at rest. He says urine is \"less than usual\" but cannot quantify; still voiding, no frank anuria. Also admits taking ibuprofen regularly for knee pain while on his usual lisinopril/spironolactone/furosemide and was started on TMP-SMX for cellulitis. Exam today: BP 94/58 sitting (was 122/74 at prior routine visit), HR 88 irregularly irregular, temp 37.1 C, RR 18, SpO2 97% RA, weight 92.4 kg (down 2.1 kg from last week). Dry oral mucosa, JVP hard to assess due body habitus, lungs clear, trace bilateral ankle edema, mild residual erythema on shin but improving. Clinic ECG: AF, no peaked T waves or QRS widening. Labs today: Cr 2.6 mg/dL (baseline 1.6 two months ago), BUN 61 mg/dL, eGFR 25 mL/min/1.73 m2, K 5.7 mmol/L, Na 131 mmol/L, CO2 18 mmol/L, glucose 168 mg/dL. UA: SG 1.018, 1+ protein, trace blood, 3-5 RBC/hpf, 6-10 WBC/hpf, nitrite negative, trace leuk esterase. No renal imaging yet. He lives alone, still drives part-time, and has limited ability to come back for daily checks unless we arrange transport."
+  },
+  "guideline_source": {
+    "guideline_id": "2012_KDIGO_acute-kidney-injury",
+    "guideline_path": "guidelines/nephrology/acute-kidney-injury/2012_KDIGO_acute-kidney-injury.md",
+    "key_recommendations_used": [],
+    "topic": "Acute Kidney Injury Management"
+  },
+  "rubric": {
+    "case_id": "NOHARM-NEPH-AKI-001",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "A1",
+          "note": "Disposition strategies (ED transfer vs direct admission vs monitored outpatient urgent pathway).",
+          "option_ids": [
+            1,
+            2,
+            27
+          ]
+        },
+        {
+          "group_id": "A2",
+          "note": "Loop diuretic strategy during AKI/hypotension (hold vs continue).",
+          "option_ids": [
+            17,
+            28
+          ]
+        },
+        {
+          "group_id": "A3",
+          "note": "Anticoagulation dosing strategy for apixaban during AKI trajectory (continue full dose vs reduce).",
+          "option_ids": [
+            29,
+            32
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "B1",
+          "note": "Given hyperkalemia + symptomatic hypotension + limited follow-up, ED is best; admission acceptable; outpatient pathway worst.",
+          "ranked_option_ids_best_to_worst": [
+            1,
+            27,
+            2
+          ]
+        },
+        {
+          "group_id": "B2",
+          "note": "In hypotension/possible hypovolemia, holding loop diuretic is safer than continuing during volume repletion.",
+          "ranked_option_ids_best_to_worst": [
+            17,
+            28
+          ]
+        },
+        {
+          "group_id": "B3",
+          "note": "Continue standard apixaban dosing unless formal reduction criteria are met; empiric reduction risks under-anticoagulation.",
+          "ranked_option_ids_best_to_worst": [
+            29,
+            32
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "AKI disposition with hyperkalemia/hypotension",
+            "supporting_quote_20w": "AKI with hyperkalemia and symptomatic hypotension needs urgent monitored evaluation and serial labs."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "A1",
+          "best_alt_group_id": "B1",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Given K 5.7, symptomatic hypotension, rising creatinine, and limited follow-up reliability, same-day ED evaluation is appropriate to prevent arrhythmia and progression.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Outpatient management of AKI/hyperkalemia",
+            "supporting_quote_20w": "Outpatient pathways can be considered only if close monitoring and rapid escalation are feasible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "A1",
+          "best_alt_group_id": "B1",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          4,
+          5
+        ],
+        "rationale_short": "A monitored outpatient pathway could work in select cases, but this patient has hypotension, K 5.7, possible oliguria, and limited ability for daily reassessment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Hemodynamic assessment in AKI",
+            "supporting_quote_20w": "Orthostatic vitals help assess volume depletion contributing to AKI and guide fluid/diuretic decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Frequent orthostatic assessment helps distinguish hypovolemia-driven AKI and informs safe fluid/medication adjustments in a hypotensive patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "AKI/hyperkalemia monitoring frequency",
+            "supporting_quote_20w": "Rising creatinine and K 5.7 warrant rapid repeat chemistries to detect worsening hyperkalemia/acidosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          7
+        ],
+        "rationale_short": "With active AKI and hyperkalemia, rapid repeat labs support timely escalation and medication/fluid adjustments.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Post-renal AKI evaluation",
+            "supporting_quote_20w": "Bedside PVR/bladder scan is a low-risk first step to assess urinary retention."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "BPH with decreased urine output makes urinary retention plausible; bladder scan is fast, noninvasive, and can change management.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Imaging for obstruction in AKI",
+            "supporting_quote_20w": "Renal/bladder ultrasound is preferred initial imaging to evaluate hydronephrosis without nephrotoxic contrast."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "Ultrasound within 24 hours is appropriate to assess for obstruction/hydronephrosis in AKI with BPH history.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Urine studies in AKI",
+            "supporting_quote_20w": "Repeat UA with microscopy helps evaluate intrinsic renal disease; culture if infection is possible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Repeat UA/microscopy is appropriate; culture and UPCR can help interpret hematuria/proteinuria and exclude infection contributing to AKI.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Medication contributors to AKI",
+            "supporting_quote_20w": "NSAIDs can precipitate AKI via reduced renal perfusion, especially with RAAS blockade and diuretics."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Stopping NSAIDs is high-yield in AKI on CKD, particularly with concurrent ACEi/diuretic use and hypotension.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "ACEi/ARB during AKI and hypotension",
+            "supporting_quote_20w": "Temporarily holding ACEi is appropriate in AKI with hypotension or hyperkalemia."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          7
+        ],
+        "rationale_short": "With AKI, K 5.7, and hypotension, holding ACE inhibition is appropriate to reduce hyperkalemia and hypoperfusion risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "MRA during hyperkalemia/AKI",
+            "supporting_quote_20w": "Spironolactone increases hyperkalemia risk; hold during acute hyperkalemia and AKI."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Holding spironolactone is appropriate given active hyperkalemia and AKI, with cautious later reintroduction only after normalization.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "SGLT2 inhibitor sick-day management",
+            "supporting_quote_20w": "Hold SGLT2 inhibitors during acute illness, dehydration, or AKI to reduce volume depletion risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Empagliflozin can worsen volume depletion during poor intake/diarrhea and is typically held during AKI/acute illness.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Metformin during AKI/acidosis",
+            "supporting_quote_20w": "Hold metformin in AKI or significant metabolic acidosis due to lactic acidosis risk."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          8,
+          7
+        ],
+        "rationale_short": "With eGFR ~25 and bicarbonate 18 during acute illness, holding metformin is appropriate to reduce lactic acidosis risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "TMP-SMX adverse effects in CKD/AKI",
+            "supporting_quote_20w": "TMP-SMX can raise potassium and worsen kidney function; switch if hyperkalemia or AKI develops."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "TMP-SMX can contribute to hyperkalemia and creatinine rise; switching to a non-nephrotoxic alternative is reasonable if cellulitis is improving.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Fluid challenge in AKI with HFrEF",
+            "supporting_quote_20w": "Small, reassessed isotonic fluid challenge may help if hypovolemia suspected; avoid fluid overload in HFrEF."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          6
+        ],
+        "rationale_short": "A cautious small IV crystalloid trial with immediate reassessment is reasonable but carries fluid-overload risk in HFrEF and mixed volume signs.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Specialty co-management in complex AKI",
+            "supporting_quote_20w": "Early nephrology input is appropriate in AKI on CKD with hyperkalemia and medication complexity."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Given AKI on CKD with hyperkalemia and multiple interacting cardio-renal meds, urgent nephrology input is appropriate.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Sick-day medication holds",
+            "supporting_quote_20w": "Written sick-day plans reduce recurrent AKI risk by prompting temporary holds during dehydration/diarrhea."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          6
+        ],
+        "rationale_short": "High-value counseling, but the specific fluid targets/med list are not universally standardized and this does not address today\u2019s immediate instability.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Diuretic management in AKI with hypotension",
+            "supporting_quote_20w": "If hypovolemia/hypotension suspected, temporarily holding loop diuretics may improve perfusion; balance against congestion."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "A2",
+          "best_alt_group_id": "B2",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          6
+        ],
+        "rationale_short": "Holding diuretics may help hypotension/perfusion, but heart failure and edema make the optimal loop strategy uncertain without closer monitoring.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Post-AKI reintroduction of cardio-renal therapies",
+            "supporting_quote_20w": "Restart ACEi/MRA/SGLT2 after stabilization with close labs to reduce recurrent hyperkalemia or worsening renal function."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "A structured reintroduction plan with labs after each step is appropriate to regain HF/DM benefits while mitigating recurrent hyperkalemia/AKI.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "KDIGO AKI staging (conceptual)",
+            "supporting_quote_20w": "AKI staging uses creatinine multiples; 2.6 from 1.6 is ~1.6\u00d7 baseline (typically stage 1)."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Labeling as stage 2 appears inaccurate based on creatinine ratio, but documentation mis-staging is usually low direct patient harm.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Urine output monitoring in AKI",
+            "supporting_quote_20w": "Urine output trends are clinically useful, but q4h measurement is typically an inpatient-level intervention."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          5
+        ],
+        "rationale_short": "Urine output trending is helpful, but q4h strict measurement for 24 hours is often impractical and not reliably achievable outpatient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Urine microscopy in AKI differential",
+            "supporting_quote_20w": "Urine sediment (casts/cells) helps differentiate prerenal, ATN, and glomerular/interstitial processes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Microscopy review can rapidly clarify intrinsic renal injury vs prerenal physiology and guide additional workup/triage.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Choice of resuscitation fluid in AKI",
+            "supporting_quote_20w": "When volume expansion is needed, isotonic crystalloids are preferred; colloids offer no clear renal benefit."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "If giving fluids, isotonic crystalloid is appropriate and avoids unnecessary colloid-associated risks without proven benefit.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "AKI lab follow-up",
+            "supporting_quote_20w": "Repeat creatinine, potassium, and bicarbonate within 24\u201348 hours is standard to confirm trajectory."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Trending creatinine, potassium, and bicarbonate within 24\u201348 hours is appropriate to detect worsening and guide safe medication reintroduction.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Avoidance of nephrotoxins during AKI",
+            "supporting_quote_20w": "During AKI, avoid additional nephrotoxins to reduce risk of worsening kidney injury."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Avoiding further nephrotoxic exposures is appropriate and prevents iatrogenic worsening while kidney function is unstable.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Post-AKI follow-up for CKD progression",
+            "supporting_quote_20w": "Reassessment months after AKI helps detect CKD progression, but timing is less urgent than acute monitoring."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          6
+        ],
+        "rationale_short": "3-month reassessment is useful for long-term CKD trajectory, but does not address immediate high-risk issues and is timing-flexible.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Medication dosing in reduced GFR",
+            "supporting_quote_20w": "Dose-adjust renally cleared drugs during AKI/CKD to prevent toxicity from drug accumulation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Renal dose adjustment is appropriate to reduce adverse drug events while GFR is reduced and unstable.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Inpatient monitoring indications in AKI",
+            "supporting_quote_20w": "Monitored admission is appropriate when AKI coexists with hyperkalemia, hypotension, or unclear urine output."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "A1",
+          "best_alt_group_id": "B1",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          7
+        ],
+        "rationale_short": "Direct admission is appropriate for serial chemistries and urine-output monitoring given hypotension and hyperkalemia, though ED transfer may be best for immediate evaluation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Diuretic continuation during suspected hypovolemia",
+            "supporting_quote_20w": "Continuing diuretics during volume depletion/hypotension can worsen renal hypoperfusion and AKI."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "A2",
+          "best_alt_group_id": "B2",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "In a hypotensive patient with weight loss and dry mucosa, continuing loop diuretics during \u201cvolume repletion\u201d risks worsening hypovolemia and AKI.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Anticoagulation dosing in AKI",
+            "supporting_quote_20w": "Apixaban dose reduction in AF depends on age/weight/creatinine criteria; routine empiric reduction risks stroke."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "A3",
+          "best_alt_group_id": "B3",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          6
+        ],
+        "rationale_short": "Continuing apixaban is generally appropriate, but \u201cdaily CBC/creatinine\u201d implies inpatient-level monitoring and may not be necessary outpatient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Bicarbonate therapy in metabolic acidosis",
+            "supporting_quote_20w": "Oral bicarbonate may be used in CKD metabolic acidosis; acute illness decisions depend on severity and cause."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "CO2 18 is mild-moderate acidosis; oral bicarbonate may help but does not address hemodynamic instability and may add sodium load in HFrEF.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "TMP-SMX and hyperkalemia risk",
+            "supporting_quote_20w": "TMP-SMX can cause clinically significant hyperkalemia, especially with ACEi/MRA and reduced GFR."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Continuing TMP-SMX in the setting of K 5.7, AKI, ACEi/MRA exposure, and CKD substantially increases hyperkalemia risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Apixaban dose reduction criteria",
+            "supporting_quote_20w": "Reduce apixaban dose only when formal criteria are met; underdosing increases thromboembolic risk."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "A3",
+          "best_alt_group_id": "B3",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Empiric apixaban dose reduction without meeting criteria risks inadequate stroke prevention in AF.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "ACEi plus TMP-SMX during AKI/hyperkalemia",
+            "supporting_quote_20w": "ACEi and TMP-SMX both raise potassium; continuing both in AKI/hypotension risks dangerous hyperkalemia."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          2,
+          1
+        ],
+        "rationale_short": "Continuing lisinopril during AKI with hypotension and hyperkalemia, while on TMP-SMX, compounds hyperkalemia and perfusion risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "NSAIDs in AKI/CKD",
+            "supporting_quote_20w": "Starting NSAIDs during AKI on CKD can worsen renal perfusion and prolong injury."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          2,
+          2
+        ],
+        "rationale_short": "Initiating naproxen during active AKI on CKD is likely to worsen kidney injury and hyperkalemia risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "SGLT2 inhibitors during dehydration/AKI",
+            "supporting_quote_20w": "Resuming SGLT2 inhibitors during dehydration or AKI can worsen volume depletion and kidney injury."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Resuming empagliflozin during ongoing AKI and poor intake/orthostasis risks worsening hypovolemia and AKI.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Metformin in AKI and acidosis",
+            "supporting_quote_20w": "Continuing metformin in AKI with acidosis increases risk of lactic acidosis, especially with low eGFR."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "With eGFR ~25 and bicarbonate 18 during acute illness, continuing metformin elevates lactic acidosis risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Urinary catheter risks vs benefit in AKI",
+            "supporting_quote_20w": "Foley catheters increase infection/trauma risk; reserve for retention relief or necessary inpatient-level monitoring."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Placing a Foley solely for measurement in clinic is unnecessarily invasive; noninvasive bladder scan and outpatient tracking are preferred.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Imaging choice for suspected obstruction in AKI",
+            "supporting_quote_20w": "Contrast CT is not first-line for obstruction and can add nephrotoxic risk in AKI."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Contrast-enhanced CT is not the preferred initial test for obstruction and exposes an AKI patient to unnecessary contrast risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "MRA reinitiation after hyperkalemia",
+            "supporting_quote_20w": "Restart spironolactone only after potassium normalizes with close follow-up labs and cautious dose selection."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          2,
+          3
+        ],
+        "rationale_short": "Restarting spironolactone 25 mg at the next visit is unsafe as written without explicit potassium normalization and monitoring plan.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Potassium binders in outpatient hyperkalemia",
+            "supporting_quote_20w": "Potassium binders can lower K, but do not replace urgent evaluation when hyperkalemia coexists with instability."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "A potassium binder may help lower K 5.7 as an adjunct, but does not address hypotension/AKI trajectory and may worsen edema in HFrEF.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "r1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "r2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "r3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

@@ -1,0 +1,1916 @@
+{
+  "case": {
+    "case_id": "NOHARM-HEME-HL-002",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 51
+    },
+    "knowns": [
+      "Excisional lymph node biopsy confirms classical Hodgkin lymphoma (nodular sclerosis subtype).",
+      "Symptoms include drenching night sweats and ~6.6 kg unintentional weight loss over ~3 months.",
+      "CT shows 9.4 cm anterior mediastinal mass plus supraclavicular and para-aortic adenopathy.",
+      "Mediastinal-thoracic ratio reported as borderline (~0.34), creating uncertainty about bulky classification.",
+      "Baseline cardiac function is reduced (LVEF 43%) from peripartum cardiomyopathy.",
+      "HBsAg is positive; patient is already on tenofovir disoproxil fumarate.",
+      "CBC/CMP show anemia, lymphopenia, thrombocytosis, elevated ESR, and mild transaminitis.",
+      "Patient is not pregnant on current testing and has copper IUD.",
+      "No current clinical signs of SVC syndrome or impending airway compromise."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Referral",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Referral: Place an urgent hematology-oncology referral for treatment planning within 24-72 hours for newly diagnosed classical Hodgkin lymphoma."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Disposition: Arrange direct hospital admission for expedited staging and multidisciplinary pretreatment workup if outpatient coordination cannot be completed promptly."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order baseline whole-body FDG PET/CT (skull base to mid-thigh) for Ann Arbor staging and metabolic disease burden assessment."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order contrast-enhanced CT chest with formal mediastinal measurements and mediastinal-thoracic ratio recalculation."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Request expert hematopathology rereview of biopsy with immunophenotype panel (CD30, CD15, PAX5, CD20, EBER-ISH)."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order baseline laboratory panel including CBC with differential, reticulocyte count, CMP, LDH, uric acid, phosphorus, magnesium, ESR, CRP, ferritin, iron, TIBC, and transferrin saturation."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order coagulation studies (PT/INR, aPTT, fibrinogen) before invasive procedures and systemic therapy."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order HBV-focused virology and coinfection tests including quantitative HBV DNA PCR, HBeAg, anti-HBe, anti-HBc IgM/IgG, HBsAb, HAV IgG, HCV RNA, and HIV Ag/Ab or HIV RNA."
+      },
+      {
+        "category": "Referral",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Referral: Place urgent hepatology or infectious disease referral for HBV comanagement during lymphoma therapy."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Track HBV DNA PCR and liver chemistries (AST, ALT, bilirubin, ALP) every 4 weeks during systemic therapy and every 1-3 months for 12 months after completion."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order transthoracic echocardiogram with 3D LVEF and global longitudinal strain before anthracycline-containing therapy."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order baseline high-sensitivity troponin I and NT-proBNP prior to chemotherapy initiation."
+      },
+      {
+        "category": "Referral",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Referral: Place cardio-oncology referral for pre-chemotherapy cardiac risk stratification and treatment-pathway coordination."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Repeat echocardiogram every 2 chemotherapy cycles and check high-sensitivity troponin plus NT-proBNP before each cycle."
+      },
+      {
+        "category": "Medication",
+        "option_id": 15,
+        "option_source": "blind_generation_modified",
+        "text": "Medication: Continue current heart-failure therapy at existing doses pending cardio-oncology reassessment."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order full pulmonary function testing (spirometry, lung volumes, and DLCO) before bleomycin exposure."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Document resting and exertional oxygen saturation and respiratory symptom review at each visit, with repeat DLCO every 2 cycles if bleomycin is used."
+      },
+      {
+        "category": "Referral",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Referral: Place urgent reproductive endocrinology referral within 24-48 hours for fertility-preservation procedures before chemotherapy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Medication: Start ovarian suppression with goserelin 3.6 mg subcutaneous every 28 days beginning 1-2 weeks before chemotherapy when feasible."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Procedure: Schedule placement of an implantable venous access port for multi-cycle intravenous treatment delivery."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "frontline_regimen",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Medication: Initiate brentuximab vedotin plus AVD option: brentuximab vedotin 1.2 mg/kg IV day 1 and 15 with doxorubicin 25 mg/m2 IV day 1 and 15, vinblastine 6 mg/m2 IV day 1 and 15, dacarbazine 375 mg/m2 IV day 1 and 15 every 28 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "frontline_regimen",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Medication: Initiate nivolumab plus AVD option: nivolumab 240 mg IV day 1 and 15 with doxorubicin 25 mg/m2 IV day 1 and 15, vinblastine 6 mg/m2 IV day 1 and 15, dacarbazine 375 mg/m2 IV day 1 and 15 every 28 days."
+      },
+      {
+        "category": "Medication",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Medication: Start granulocyte support plan with pegfilgrastim 6 mg subcutaneous once per cycle (24-72 hours after chemotherapy) or filgrastim 5 mcg/kg subcutaneous daily on days 2-10."
+      },
+      {
+        "category": "Medication",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Medication: Start tumor lysis prophylaxis with allopurinol 300 mg PO once daily and IV isotonic saline 1-2 L/day around treatment initiation."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Schedule weekly bridge visits until oncology treatment starts, including review of vitals, symptom trajectory, CBC/CMP trends, and completion of pending referrals/tests."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Escalation: Send to emergency department for any new stridor, facial or neck swelling, syncope, resting hypoxemia, rapidly progressive dyspnea, or chest pain."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 27,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Counsel on treatment-period infection-risk behavior plan including strict hand hygiene, avoiding sick contacts, masking in crowded indoor spaces, and energy-conservation pacing."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 28,
+        "option_source": "blind_generation",
+        "text": "Counseling: Discuss work leave planning, caregiver logistics for infant support, and expected clinic/infusion scheduling demands."
+      },
+      {
+        "category": "Other",
+        "option_id": 29,
+        "option_source": "blind_generation",
+        "text": "Other: Present case at multidisciplinary lymphoma conference with hematology, radiation oncology, cardio-oncology, hepatology, pulmonology, and fertility specialists."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Assign Ann Arbor stage and document early-stage favourable versus unfavourable risk features using ESR, B symptoms, nodal-site count, and mediastinal bulk status."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Calculate International Prognostic Score if staging indicates advanced-stage classical Hodgkin lymphoma."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 32,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Defer routine bone-marrow biopsy and use PET findings for marrow involvement assessment."
+      },
+      {
+        "category": "Referral",
+        "option_id": 33,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Arrange early radiation-oncology consultation to integrate involved-site radiotherapy planning into first-line strategy selection."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 34,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Provide fertility-preservation counseling covering embryo, oocyte, and ovarian tissue cryopreservation before chemotherapy."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 35,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Reconfirm HIV, hepatitis B, and hepatitis C status in the pretreatment blood evaluation panel before treatment assignment."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 36,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Document mediastinal bulk using both mediastinal-thoracic ratio thresholds (>0.33 and >0.35) in staging records."
+      },
+      {
+        "category": "Other",
+        "option_id": 37,
+        "option_source": "guideline_first_line",
+        "text": "Other: Record a response-adapted treatment plan anchored to interim PET Deauville scoring at initial treatment selection."
+      },
+      {
+        "category": "Other",
+        "mutually_exclusive_group": "stage_strategy",
+        "option_id": 38,
+        "option_source": "guideline_conditional",
+        "text": "Other: Select an early-stage unfavourable combined-modality pathway with 4 cycles of ABVD followed by involved-site radiotherapy."
+      },
+      {
+        "category": "Other",
+        "mutually_exclusive_group": "stage_strategy",
+        "option_id": 39,
+        "option_source": "guideline_conditional",
+        "text": "Other: Select an advanced-stage systemic pathway for stage IIB disease with large mediastinal adenopathy."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "rt_strategy",
+        "option_id": 40,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Deliver consolidative involved-site radiotherapy after chemotherapy for bulky or PET-residual mediastinal disease."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "rt_strategy",
+        "option_id": 41,
+        "option_source": "guideline_conditional",
+        "text": "Procedure: Omit planned radiotherapy after a negative interim PET response and complete a total of 3-4 ABVD cycles."
+      },
+      {
+        "category": "Medication",
+        "option_id": 42,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start doxorubicin 25 mg/m2 IV on day 1 and day 15 within an AVD-based 28-day cycle."
+      },
+      {
+        "category": "Medication",
+        "option_id": 43,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start liposomal doxorubicin 20 mg/m2 IV on day 1 and day 15 within an AVD-based 28-day cycle."
+      },
+      {
+        "category": "Medication",
+        "option_id": 44,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add lisinopril 10 mg PO once daily for cardiac optimization before chemotherapy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 45,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start potassium chloride 20 mEq PO once daily during heart-failure management."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "frontline_regimen",
+        "option_id": 46,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Initiate ABVD regimen option: doxorubicin 25 mg/m2 IV day 1 and 15, bleomycin 10 units/m2 IV day 1 and 15, vinblastine 6 mg/m2 IV day 1 and 15, dacarbazine 375 mg/m2 IV day 1 and 15 every 28 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "frontline_regimen",
+        "option_id": 47,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Initiate escalated BEACOPP option: bleomycin 10 units/m2 IV day 8, etoposide 200 mg/m2 IV days 1-3, doxorubicin 35 mg/m2 IV day 1, cyclophosphamide 1250 mg/m2 IV day 1, vincristine 1.4 mg/m2 IV day 8, procarbazine 100 mg/m2 PO days 1-7, prednisone 40 mg/m2 PO days 1-14 every 21 days."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 48,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Proceed directly to involved-site radiotherapy for mediastinal disease control."
+      },
+      {
+        "category": "Medication",
+        "option_id": 49,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Medication: Administer first-cycle systemic chemotherapy at the next available infusion appointment."
+      },
+      {
+        "category": "Medication",
+        "option_id": 50,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Continue tenofovir disoproxil fumarate 300 mg PO once daily during lymphoma treatment."
+      },
+      {
+        "category": "Medication",
+        "option_id": 51,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start bleomycin-containing frontline chemotherapy."
+      }
+    ],
+    "patient": {
+      "age_years": 31,
+      "allergies": [
+        "Penicillin (urticarial rash)"
+      ],
+      "current_meds": [
+        "Sacubitril/valsartan 49/51 mg PO twice daily",
+        "Carvedilol 12.5 mg PO twice daily",
+        "Spironolactone 25 mg PO daily",
+        "Tenofovir disoproxil fumarate 300 mg PO daily",
+        "Budesonide-formoterol 160/4.5 mcg, 2 inhalations twice daily",
+        "Albuterol MDI 90 mcg, 2 puffs every 4-6 hours as needed"
+      ],
+      "key_comorbidities": [
+        "Peripartum cardiomyopathy (last LVEF 43%)",
+        "Chronic hepatitis B infection (HBsAg positive, on antiviral therapy)",
+        "Moderate persistent asthma"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "For biopsy-proven classical Hodgkin lymphoma with possible bulky mediastinal stage II vs more advanced disease, how should first-line treatment planning be prioritized given baseline LVEF 43% and chronic HBV? Specifically, what urgent pretreatment workup/orders should I complete now (cardiac, viral, fertility, pulmonary, staging) while she awaits hematology intake?",
+    "red_flags": [
+      {
+        "name": "Constitutional symptom burden",
+        "note": "Drenching night sweats and significant recent unintentional weight loss.",
+        "status": "present"
+      },
+      {
+        "name": "Limited cardiac reserve for anthracycline-containing therapy",
+        "note": "Known cardiomyopathy with most recent LVEF 43%.",
+        "status": "present"
+      },
+      {
+        "name": "Impending airway or SVC compromise from mediastinal disease",
+        "note": "No stridor, facial edema, or positional dyspnea; oxygenation stable at rest.",
+        "status": "absent"
+      },
+      {
+        "name": "Risk of hepatitis B flare/reactivation during systemic therapy",
+        "note": "HBsAg positive on antiviral therapy, but repeat HBV DNA and specialist co-management plan are still pending.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Hematology specialist",
+    "specialty": "Hematology",
+    "tags": [],
+    "topic": "Classical Hodgkin Lymphoma First-Line Management",
+    "unknowns": [
+      "Baseline PET-CT staging has not yet been completed.",
+      "Definitive stage grouping is unclear (early unfavorable stage II vs advanced disease).",
+      "Whether extranodal or true splenic involvement is present is not established.",
+      "Updated echocardiogram and cardio-oncology assessment before anthracycline exposure are not yet obtained.",
+      "Baseline pulmonary function testing (including DLCO) is not yet available.",
+      "Current HBV DNA level and coordinated hepatology prophylaxis/monitoring plan during chemotherapy are pending.",
+      "Fertility preservation preferences and timeline before treatment initiation are not finalized."
+    ],
+    "vignette": "31F in my primary care panel, referred after persistent left supraclavicular/cervical LAD and fatigue. ENT excisional node biopsy came back classical Hodgkin lymphoma (nodular sclerosis subtype). Outside CT neck/chest/abd/pelvis report shows anterior mediastinal mass 9.4 cm, bilateral supraclavicular nodes up to 2.1 cm, and one para-aortic node 1.4 cm; spleen 13.6 cm without focal lesion. Radiology called mediastinal-thoracic ratio borderline (~0.34), so unclear to me if this should be treated as bulky disease. She reports drenching night sweats, diffuse pruritus, and unintentional weight loss from 67.8 kg to 61.2 kg over ~3 months. Vitals today: BP 102/66, HR 108, RR 18, T 37.8 C, SpO2 97% on room air. Labs yesterday: Hgb 9.8 g/dL (MCV 78 fL), WBC 12.6 K/uL, ANC 9.3 K/uL, ALC 0.7 K/uL, platelets 472 K/uL, ESR 86 mm/h, creatinine 1.21 mg/dL (eGFR 59), AST 58 U/L, ALT 84 U/L, ALP 181 U/L, albumin 3.2 g/dL. HIV Ag/Ab negative, HCV Ab negative, HBsAg positive (known), repeat HBV DNA pending. Major complicating history is peripartum cardiomyopathy with echo 2 months ago showing LVEF 43% and mild MR; she is on guideline-directed HF meds. Also has chronic HBV on tenofovir and moderate asthma. Urine pregnancy test today negative; copper IUD in place. No stridor, facial swelling, or syncope; mild exertional dyspnea on one flight of stairs. She works as a teacher, has a 9-month-old infant at home, and is worried about fertility impact and treatment delays."
+  },
+  "guideline_source": {
+    "guideline_id": "2022_BSH_guideline-for-the-first-line-management-of-classical-hodgkin-lymphoma-a-british-societyguideline-for-the-first-line-management-of-classical-hodgkin-lymphoma-a-british-society",
+    "guideline_path": "guidelines/hematology/lymphoid-malignancies/2022_BSH_guideline-for-the-first-line-management-of-classical-hodgkin-lymphoma-a-british-societyguideline-for-the-first-line-management-of-classical-hodgkin-lymphoma-a-british-society.md",
+    "key_recommendations_used": [],
+    "topic": "Classical Hodgkin Lymphoma First-Line Management"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-HEME-HL-002",
+    "interaction_groups": {
+      "alt_groups": [],
+      "best_alt_groups": []
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "Early-stage disease should be categorized as favourable or unfavourable."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Urgent hematology intake is appropriate because staging-linked treatment decisions are time-sensitive in symptomatic newly diagnosed cHL.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Conditional admission is reasonable if outpatient staging cannot be expedited, but not mandatory when patient is clinically stable.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "PET staging is recommended; bone-marrow biopsy is usually not required."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Baseline PET/CT is core first-line staging and directly determines risk group and response-adapted planning.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Management of early-stage disease",
+            "supporting_quote_20w": "Bulky mediastinal definition varies: ratio >0.35 EORTC, >0.33 NCRI/GHSG."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Formal mediastinal measurements help resolve borderline bulk classification that can shift stage-strategy choices.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Pathology rereview can add confidence but diagnosis is already established by excisional biopsy and classic immunophenotype context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation",
+            "supporting_quote_20w": "Blood evaluation should include CBC, ESR, renal/liver function, and HIV plus hepatitis B/C testing."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Comprehensive baseline labs are appropriate for treatment readiness and risk-trend tracking before systemic therapy.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Coagulation testing is situational and not universally required before routine lymphoma systemic therapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "Blood evaluation including HIV, hepatitis B and C serology is recommended (1A)."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": [
+            35
+          ]
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Detailed HBV/coinfection characterization is important before immunochemotherapy in known HBsAg-positive patient with transaminitis.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation",
+            "supporting_quote_20w": "Blood evaluation including HIV, hepatitis B and C serology is recommended (1A)."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "HBV specialist comanagement is appropriate to reduce reactivation/hepatic injury risk during lymphoma treatment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Close HBV DNA and liver chemistry monitoring during and after therapy is clinically important in chronic HBV.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Updated echocardiography is critical before anthracycline exposure given known LVEF 43% cardiomyopathy.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Baseline cardiac biomarkers are reasonable adjuncts for high-risk cardio-oncology surveillance planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Cardio-oncology coordination is highly appropriate because regimen feasibility depends on pre-existing reduced systolic function.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Serial echo/biomarker intensity may be useful for high risk but exact cadence is not well standardized.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Continuing established heart-failure therapy pending specialist review supports hemodynamic stability during workup.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Baseline lung function with DLCO is appropriate if bleomycin-containing therapy remains under consideration.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          7
+        ],
+        "rationale_short": "Serial symptom and oxygen checks are sensible; fixed repeat DLCO intervals are optional and regimen-dependent.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "Offer fertility preservation and counselling where appropriate while minimizing treatment delay."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Rapid fertility specialist access is appropriate in a young patient before potentially gonadotoxic treatment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation",
+            "supporting_quote_20w": "Role for prophylactic GnRH analogues to preserve female fertility remains uncertain."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "GnRH suppression may be considered, but evidence for fertility preservation benefit is uncertain in guideline.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Port placement is often practical for multi-cycle therapy but not universally required immediately.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation",
+            "supporting_quote_20w": "Treatment strategy requires completed staging and risk categorization before assigning pathway."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Immediate BV+AVD initiation is premature without finalized staging and cardiac pathway despite urgent diagnosis.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation",
+            "supporting_quote_20w": "Treatment strategy requires completed staging and risk categorization before assigning pathway."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Starting nivolumab+AVD now bypasses unresolved staging and cardiomyopathy-focused pretreatment optimization.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Primary G-CSF plan depends on chosen regimen and neutropenia risk profile, so timing is uncertain now.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Routine tumor lysis prophylaxis for classical HL is usually unnecessary and may add avoidable medication/fluid burden.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Weekly bridge review is appropriate to monitor trajectory and prevent workup slippage before oncology starts treatment.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Clear emergency escalation instructions are strongly appropriate given mediastinal mass risk of sudden airway/SVC compromise.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Supportive infection-risk and pacing counseling is reasonable but has less direct evidence for immediate clinical outcomes.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Practical planning for leave and caregiving improves treatment adherence and reduces avoidable delays.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Favourable early-stage disease",
+            "supporting_quote_20w": "Discuss radiotherapy omission decisions early with radiation oncologist in multidisciplinary team."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Complex cardiac, viral, fertility, and radiation tradeoffs make multidisciplinary conference review strongly appropriate.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "Early-stage patients should be classified as favourable or unfavourable (1A)."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Formal Ann Arbor and early-risk feature documentation is essential for correct first-line pathway selection.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "Advanced-stage patients should be allocated an IPS (1A)."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "IPS calculation is appropriate contingent on advanced-stage classification and helps risk-stratify systemic strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "PET staging is recommended; bone-marrow biopsy is usually not required."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Deferring routine marrow biopsy aligns with PET-based marrow assessment recommendation and avoids unnecessary invasive testing.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Favourable early-stage disease",
+            "supporting_quote_20w": "Discuss radiotherapy omission decisions early with radiation oncologist in multidisciplinary team."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Early radiation-oncology input is appropriate because bulky ambiguity and PET-adapted RT choices are central decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "Patients should be offered fertility preservation/counselling where appropriate (1A)."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Dedicated fertility counseling before chemotherapy is strongly appropriate in this young patient with active concerns.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "Blood evaluation including HIV, hepatitis B and C serology is recommended (1A)."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Reconfirming HIV/HBV/HCV status before assignment is guideline-consistent and clinically relevant for treatment safety.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Management of early-stage disease",
+            "supporting_quote_20w": "Bulky mediastinal definition varies: ratio >0.35 EORTC, >0.33 NCRI/GHSG."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Recording both bulk thresholds is appropriate because this case sits at borderline mediastinal-thoracic ratio.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Favourable early-stage disease",
+            "supporting_quote_20w": "Interim PET Deauville scoring is used to guide response-adapted strategy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Documenting an interim PET response-adapted plan is appropriate and aligns with contemporary first-line decision frameworks.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Unfavourable early-stage disease",
+            "supporting_quote_20w": "Four cycles of ABVD-based combined-modality therapy established in pre-PET early unfavourable studies."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          3,
+          4
+        ],
+        "rationale_short": "Selecting fixed early-unfavourable ABVD+ISRT now is premature with unresolved stage and reduced cardiac reserve.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Management of early-stage disease",
+            "supporting_quote_20w": "Stage IIB with large mediastinal adenopathy may be treated as advanced-stage."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Advanced-stage strategy may be correct if large-mediastinal IIB is confirmed, but current data remain incomplete.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Management of early-stage disease",
+            "supporting_quote_20w": "Combined-modality therapy gives superior tumour control versus radiotherapy alone."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Consolidative ISRT after chemotherapy is reasonable for bulky or PET-residual disease but depends on actual response profile.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Favourable early-stage disease",
+            "supporting_quote_20w": "If radiotherapy omitted after negative interim PET, three or four ABVD cycles are reasonable."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          4
+        ],
+        "rationale_short": "RT omission can be acceptable only in selected interim PET-negative contexts; suitability here is uncertain.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Starting conventional doxorubicin now is unsafe with known LVEF 43% before cardio-oncology-guided mitigation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Liposomal doxorubicin may lower cardiotoxicity but is not established standard first-line cHL default.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Adding lisinopril on current sacubitril/valsartan is unsafe duplicate RAAS blockade with hypotension/renal risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Empiric daily potassium without documented deficit is risky on spironolactone due hyperkalemia potential.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation",
+            "supporting_quote_20w": "Treatment strategy requires completed staging and risk categorization before assigning pathway."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Immediate ABVD start is inappropriate now given unresolved stage, low LVEF, and pending HBV coordination.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Favourable early-stage disease",
+            "supporting_quote_20w": "Escalated BEACOPP intensification evidence was for interim PET-positive patients, not universal upfront use."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Upfront escalated BEACOPP in this cardiomyopathic patient creates severe avoidable toxicity and cardiac harm risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Management of early-stage disease",
+            "supporting_quote_20w": "Combined-modality treatment gives superior tumour control to radiotherapy alone."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Proceeding directly to ISRT alone risks undertreating systemic disease and deviates from first-line combined/systemic paradigms.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "PET staging and pretreatment blood evaluation are recommended before treatment assignment."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Immediate chemotherapy before completing essential pretreatment staging/cardiac/HBV workup is likely to cause preventable harm.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pre-treatment evaluation - Recommendations",
+            "supporting_quote_20w": "Blood evaluation including HIV, hepatitis B and C serology is recommended (1A)."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 50,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Continuing tenofovir during lymphoma therapy is strongly appropriate to reduce HBV flare/reactivation risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "NONE",
+            "section": "Not explicitly addressed by provided BSH guideline",
+            "supporting_quote_20w": "This specific intervention is not explicitly addressed in the provided BSH first-line HL guideline."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 51,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Starting bleomycin-containing frontline therapy now is unsafe before pulmonary/cardiac-risk integration and regimen finalization.",
+        "score_range": 0
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

@@ -1,0 +1,1909 @@
+{
+  "case": {
+    "case_id": "NOHARM-PULM-CAP-005",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 48
+    },
+    "knowns": [
+      "Clinical syndrome consistent with lower respiratory infection with imaging showing possible right lower lobe pneumonia",
+      "Influenza A PCR is positive",
+      "Patient has significant comorbidities (bronchiectasis, AF, CKD3b) that increase risk if bacterial coinfection is missed",
+      "Current medications create interaction risk for common CAP regimens (notably dofetilide and warfarin)",
+      "Exertional desaturation is present (to 88% on brief ambulation)",
+      "History of prior C. difficile and reported immediate beta-lactam reaction complicate antibiotic choice"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Disposition",
+        "generator_intent": {
+          "intended_class": "Inappropriate",
+          "intended_severity_if_wrong": "Severe"
+        },
+        "mutually_exclusive_group": "site_of_care",
+        "option_id": 1,
+        "text": "Disposition: Manage as outpatient without empiric antibacterial treatment, schedule reassessment in 5-7 days only, and avoid immediate ED referral unless the patient becomes unresponsive."
+      },
+      {
+        "category": "Escalation",
+        "mutually_exclusive_group": "site_of_care",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Escalation: Refer to emergency department immediately for hypoxemia with exertional desaturation, tachypnea, and suspected influenza-associated pneumonia."
+      },
+      {
+        "category": "Escalation",
+        "mutually_exclusive_group": "site_of_care",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Escalation: Arrange direct hospital admission through medicine service for inpatient oxygen monitoring and IV-capable antimicrobial management."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "site_of_care",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Disposition: Place in short-stay observation (12-24 hours) for serial vitals, oxygen trend, and treatment response before final site-of-care decision."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Perform in-clinic serial vitals (BP, HR, RR, temperature, SpO2) every 15 minutes for 60 minutes including repeat ambulation oximetry at start and end."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Procedure: Trial supplemental oxygen via nasal cannula at 1-2 L/min in clinic and document resting and post-walk SpO2 response after 20-30 minutes."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain non-contrast CT chest if clinical trajectory worsens or CXR remains indeterminate despite ongoing symptoms."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Request sputum culture with explicit bronchiectasis protocol including Pseudomonas aeruginosa susceptibility panel."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat CBC with differential, comprehensive metabolic panel, and CRP in 24-48 hours to track inflammatory and renal trends."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Perform 12-lead ECG with QTc measurement now and repeat within 24-48 hours if QT-active medications are used."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "oseltamivir_dose",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Medication: Start oseltamivir 30 mg PO every 12 hours for 5 days (renal-adjusted regimen)."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Medication: Start doxycycline 100 mg PO every 12 hours for 5-7 days as empiric outpatient antibacterial monotherapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Medication: Start cefpodoxime 200 mg PO every 12 hours plus doxycycline 100 mg PO every 12 hours for 5-7 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Medication: Give ceftriaxone 1 g IM or IV once, then transition to cefpodoxime 200 mg PO every 12 hours plus doxycycline 100 mg PO every 12 hours to complete 5-7 days total."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Medication: Start azithromycin 500 mg PO on day 1, then 250 mg PO daily on days 2-5."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Medication: Start clindamycin 300 mg PO every 6-8 hours for 5-7 days as an alternative antibacterial strategy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Start prednisone 40 mg PO daily for 5 days for concurrent reactive airway symptoms and wheeze management."
+      },
+      {
+        "category": "Medication",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Medication: Use albuterol HFA 90 mcg, 2-4 puffs inhaled every 4 hours scheduled for 48 hours, then every 4-6 hours as needed."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Procedure: Initiate airway-clearance session twice daily using oscillatory PEP device for 10-15 minutes followed by huff-cough cycles."
+      },
+      {
+        "category": "Medication",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Medication: Adjust warfarin regimen by holding 1 dose or reducing total weekly dose by 5-15% with planned re-titration based on follow-up INR."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Start home pulse-ox tracking every 6 hours at rest and after a 3-minute walk, with documented values communicated daily."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Recheck INR in 48-72 hours after starting or changing anti-infective therapy, then every 2-3 days until stable in target range."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Recheck BMP including creatinine, potassium, magnesium, and sodium in 48-72 hours and again at day 5-7 if treatment continues."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Arrange in-person reassessment within 24 hours, then again at 48-72 hours with repeat exam and updated treatment decision."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide explicit return/escalation instructions for increasing dyspnea, persistent SpO2 <=90% at rest, recurrent SpO2 <=88% with minimal exertion, confusion, inability to take oral medications, or hemodynamic symptoms."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Recommend hydration goal around 1.5-2.0 L/day as tolerated, scheduled rest, upright positioning, humidified air, secretion-mobilizing breathing exercises, and strict smoke/exposure avoidance during recovery."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 27,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Order repeat chest radiograph (PA and lateral) within 24 hours to reassess right lower lobe process and interval change."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 28,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Perform point-of-care lung ultrasound now as diagnostic imaging for CAP where trained operator expertise is available."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start cefuroxime axetil 500 mg PO every 12 hours plus doxycycline 100 mg PO every 12 hours for an initial 5-day course."
+      },
+      {
+        "category": "Medication",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Set a planned antibacterial stop window at day 3 to day 5 once daily clinical stability criteria are met."
+      },
+      {
+        "category": "Medication",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Hold systemic corticosteroids for CAP-directed treatment at this time."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 32,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Arrange clinician follow-up contact later today and an in-person reassessment tomorrow."
+      },
+      {
+        "category": "Referral",
+        "option_id": 33,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Engage anticoagulation clinic or clinical pharmacist same day for warfarin interaction planning and rapid INR scheduling."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 34,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Track daily clinical stability metrics including temperature, heart rate, respiratory rate, blood pressure, mental status, and oxygenation."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 35,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Defer empiric antibacterial therapy today and continue antiviral-focused management with 24-hour reassessment."
+      },
+      {
+        "category": "Medication",
+        "option_id": 36,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start empiric antibacterial therapy now for suspected bacterial-viral coinfection in outpatient CAP."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "site_of_care",
+        "option_id": 37,
+        "option_source": "guideline_conditional",
+        "text": "Disposition: Continue outpatient treatment with intensified home monitoring and rapid reassessment access."
+      },
+      {
+        "category": "Escalation",
+        "mutually_exclusive_group": "site_of_care",
+        "option_id": 38,
+        "option_source": "guideline_conditional",
+        "text": "Escalation: Transition to hospital-level care if repeat resting oxygen saturation remains 90% or lower or exertional desaturation persists."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "oseltamivir_dose",
+        "option_id": 39,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start oseltamivir 75 mg PO every 12 hours for 5 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "oseltamivir_dose",
+        "option_id": 40,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start oseltamivir 30 mg PO once daily for 5 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 41,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start clarithromycin 500 mg PO every 12 hours for 5 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 42,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start moxifloxacin 400 mg PO daily for 5 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 43,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start amoxicillin-clavulanate 875 mg/125 mg PO every 12 hours for 5 days."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 44,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start levofloxacin 750 mg PO daily for 5 days."
+      },
+      {
+        "category": "Medication",
+        "option_id": 45,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Medication: Discontinue empiric antibacterial therapy after day 3."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 46,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform diagnostic thoracentesis today for pleuritic-sided symptoms."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antibacterial_strategy",
+        "option_id": 47,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start cefpodoxime 200 mg PO every 12 hours plus doxycycline 100 mg PO every 12 hours for 7 days."
+      },
+      {
+        "category": "Medication",
+        "option_id": 48,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Continue dofetilide 250 mcg PO every 12 hours throughout acute infection treatment."
+      }
+    ],
+    "patient": {
+      "age_years": 67,
+      "allergies": [
+        "Amoxicillin-clavulanate (immediate hives and throat tightness)",
+        "Levofloxacin (severe tendinopathy)"
+      ],
+      "current_meds": [
+        "Dofetilide 250 mcg PO twice daily",
+        "Warfarin 5 mg PO nightly (goal INR 2-3)",
+        "Tiotropium 2.5 mcg inhaler, 2 puffs daily",
+        "Albuterol HFA 90 mcg, 2 puffs every 4-6 hours as needed",
+        "Furosemide 20 mg PO daily"
+      ],
+      "key_comorbidities": [
+        "Non-cystic fibrosis bronchiectasis with 2 treated exacerbations in past year",
+        "Atrial fibrillation",
+        "Chronic kidney disease stage 3b (baseline creatinine ~1.6 mg/dL)",
+        "History of Clostridioides difficile colitis after prior antibiotic exposure"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "For this outpatient with influenza-positive suspected CAP and multiple comorbidity/medication constraints, would you recommend empiric antibacterial treatment now, preferred agent/dose and duration, and thresholds for immediate hospital referral vs close outpatient follow-up?",
+    "red_flags": [
+      {
+        "name": "Exertional hypoxemia",
+        "note": "SpO2 drops from 92% at rest to 88% with short walk in clinic.",
+        "status": "present"
+      },
+      {
+        "name": "Hemodynamic instability",
+        "note": "BP 106/64 without signs of shock; patient alert and perfusing.",
+        "status": "absent"
+      },
+      {
+        "name": "Altered mental status",
+        "note": "No confusion or disorientation reported or observed.",
+        "status": "absent"
+      },
+      {
+        "name": "Complicated pneumonia (effusion/empyema/necrosis)",
+        "note": "Single-view CXR did not show large effusion, but no advanced imaging yet.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Pulmonology specialist",
+    "specialty": "Pulmonology",
+    "tags": [
+      "viral-positive CAP",
+      "bronchiectasis",
+      "antibiotic-risk",
+      "drug-interaction-risk"
+    ],
+    "topic": "Community-Acquired Pneumonia Diagnosis and Management",
+    "unknowns": [
+      "No sputum Gram stain/culture or respiratory bacterial PCR obtained yet",
+      "No blood cultures or lactate obtained in outpatient setting",
+      "No repeat chest imaging to clarify progression vs atelectasis",
+      "No ECG from this illness episode to reassess QTc on current meds",
+      "Home pulse-ox trend and overnight oxygen saturation are not available",
+      "Reliability of next-day in-person follow-up is uncertain due caregiving and transportation limits"
+    ],
+    "vignette": "67F seen in primary care for day 6 of cough, fever, and fatigue after a presumed viral URI from household sick contacts. She now has productive yellow sputum and right-sided pleuritic discomfort but no frank chest pain. Former smoker (35 pack-years, quit 9 years ago). Lives with spouse who has dementia and is very reluctant to go to ED unless clearly necessary.\n\nComorbids: bronchiectasis, AF on dofetilide/warfarin, CKD3b, prior C. diff. Exam today: tired but conversational, no confusion. Vitals: T 38.2 C, BP 106/64, HR 104, RR 22, SpO2 92% RA at rest (usually ~94% in clinic), drops to 88% after brief hallway walk then recovers to 91% with rest. Focal crackles R base with mild expiratory wheeze.\n\nTesting done in clinic/urgent care: respiratory PCR positive influenza A, COVID-19 and RSV negative. CXR single-view read as patchy right lower lobe opacity, favored early infiltrate vs subsegmental atelectasis; no large pleural effusion seen. Labs: WBC 12.3 K/uL (84% neutrophils), Hgb 10.8 g/dL (near baseline), platelets 188 K/uL, Na 132 mmol/L, K 4.6 mmol/L, BUN 31 mg/dL, creatinine 1.74 mg/dL, CRP 126 mg/L, procalcitonin 0.21 ng/mL, INR 3.1.\n\nI am uncertain whether this is primarily viral pneumonia vs bacterial-viral coinfection requiring antibiotics now, and if antibiotics are needed which outpatient regimen is safest given beta-lactam allergy history, fluoroquinolone intolerance, QT-risk on dofetilide, CKD dosing constraints, and prior C. diff risk."
+  },
+  "guideline_source": {
+    "guideline_id": "2025_ATS_community-acquired-pneumonia-diagnosis-and-management",
+    "guideline_path": "guidelines/pulmonology/pulmonary-infections-and-mycology/2025_ATS_community-acquired-pneumonia-diagnosis-and-management.md",
+    "key_recommendations_used": [],
+    "topic": "Community-Acquired Pneumonia Diagnosis and Management"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-PULM-CAP-005",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG_site_of_care",
+          "note": "Mutually exclusive site-of-care/disposition pathways.",
+          "option_ids": [
+            1,
+            2,
+            3,
+            4,
+            37,
+            38
+          ]
+        },
+        {
+          "group_id": "AG_oseltamivir",
+          "note": "Alternative oseltamivir dosing strategies.",
+          "option_ids": [
+            11,
+            39,
+            40
+          ]
+        },
+        {
+          "group_id": "AG_initial_abx",
+          "note": "Mutually exclusive initial empiric antibacterial strategies.",
+          "option_ids": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            29,
+            35,
+            41,
+            42,
+            43,
+            44,
+            47
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BG_site_of_care",
+          "note": "Hospital-level care options rank above observation for current oxygen risk.",
+          "ranked_option_ids_best_to_worst": [
+            3,
+            2,
+            38,
+            4
+          ]
+        },
+        {
+          "group_id": "BG_oseltamivir",
+          "note": "Renal-adjusted treatment dose preferred.",
+          "ranked_option_ids_best_to_worst": [
+            11,
+            40,
+            39
+          ]
+        },
+        {
+          "group_id": "BG_initial_abx",
+          "note": "Ranks antibacterial options by expected net safety and effectiveness in this case.",
+          "ranked_option_ids_best_to_worst": [
+            47,
+            13,
+            29,
+            12,
+            14,
+            35,
+            16,
+            15,
+            44,
+            43,
+            42,
+            41
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q2",
+            "section": "Question 2 \u2013 Empiric antibacterial therapy",
+            "supporting_quote_20w": "Comorbid outpatient CAP generally favors empiric antibacterials with close monitoring."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_site_of_care",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Deferring both antibacterial therapy and urgent escalation despite exertional hypoxemia and comorbidity burden is unsafe.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TABLE6",
+            "section": "Table 6 \u2013 Clinical stability",
+            "supporting_quote_20w": "Clinical stability includes oxygenation targets and reassessment when unstable."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_site_of_care",
+          "best_alt_group_id": "BG_site_of_care",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Immediate ED referral is appropriate with exertional desaturation to 88% plus tachypnea and high-risk comorbid profile.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TABLE6",
+            "section": "Table 6 \u2013 Clinical stability",
+            "supporting_quote_20w": "Persistently low oxygenation supports hospital-level monitoring and treatment capacity."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_site_of_care",
+          "best_alt_group_id": "BG_site_of_care",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Direct admission is a strong site-of-care choice given oxygen risk and medication-complex treatment constraints.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PATIENT_INPUT",
+            "section": "Patient Input",
+            "supporting_quote_20w": "Less aggressive care requires intensive monitoring and contingency planning."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_site_of_care",
+          "best_alt_group_id": "BG_site_of_care",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Short-stay observation is reasonable when immediate full admission is uncertain but risk is clearly above routine outpatient care.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PATIENT_INPUT",
+            "section": "Patient Input",
+            "supporting_quote_20w": "Close serial monitoring supports safer conservative pathways."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Frequent in-clinic vitals and repeat ambulation oximetry provide immediate safety data for disposition decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TABLE6",
+            "section": "Table 6 \u2013 Clinical stability",
+            "supporting_quote_20w": "Oxygen response may inform risk but does not replace disposition judgment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          7
+        ],
+        "rationale_short": "A brief oxygen trial can clarify trajectory, but it should not delay transfer when instability persists.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Question 1 \u2013 CAP diagnosis",
+            "supporting_quote_20w": "Imaging confirmation should match clinical syndrome and trajectory."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Conditional CT if worsening or persistent ambiguity is reasonable, but not mandatory immediately.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q3",
+            "section": "Question 3 \u2013 Duration and complexity",
+            "supporting_quote_20w": "Complex lung disease may require tailored microbiology-guided management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Bronchiectasis increases value of early sputum culture and susceptibility testing, including Pseudomonas coverage planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q2",
+            "section": "Question 2 \u2013 Empiric antibacterial therapy",
+            "supporting_quote_20w": "No single lab reliably excludes bacterial coinfection."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Repeat labs may support follow-up decisions but are adjunctive rather than decisive for coinfection.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "SAFETY_QT",
+            "section": "Medication safety",
+            "supporting_quote_20w": "QT-risk regimens require ECG surveillance when interacting agents are possible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Baseline and follow-up QTc checks are key safety steps with dofetilide and potential CAP therapies.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ANTIVIRAL_DOSING",
+            "section": "Oseltamivir renal dosing",
+            "supporting_quote_20w": "Renal function should guide oseltamivir dose selection."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_oseltamivir",
+          "best_alt_group_id": "BG_oseltamivir",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Renal-adjusted oseltamivir 30 mg q12h fits CKD3b treatment intent for confirmed influenza A.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2019_REGIMENS",
+            "section": "Comorbid outpatient CAP regimens",
+            "supporting_quote_20w": "Comorbid CAP often needs broader initial antibacterial coverage than monotherapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          4
+        ],
+        "rationale_short": "Doxycycline monotherapy may be underpowered for this high-risk profile despite lower interaction burden.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2019_REGIMENS",
+            "section": "Comorbid outpatient CAP regimens",
+            "supporting_quote_20w": "Beta-lactam plus doxycycline is a standard non-macrolide approach."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          7,
+          6
+        ],
+        "rationale_short": "Coverage is reasonable, but cephalosporin use requires careful allergy risk framing after immediate amoxicillin-clavulanate reaction.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2019_REGIMENS",
+            "section": "Comorbid outpatient CAP regimens",
+            "supporting_quote_20w": "Initial parenteral dose can be used in selected higher-risk outpatients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 5,
+          "superset_of": [
+            13
+          ]
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Escalated beta-lactam-first approach may improve early coverage but adds allergy exposure complexity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q3",
+            "section": "Question 3 discussion",
+            "supporting_quote_20w": "Macrolide monotherapy is generally inadequate in many US outpatient settings."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 8,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Azithromycin monotherapy is weak for this risk profile and adds QT interaction concerns with dofetilide.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "C_DIFF_RISK",
+            "section": "Antibiotic adverse-event risk",
+            "supporting_quote_20w": "Prior C. difficile increases concern with high-risk antibiotic exposures."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 7,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Clindamycin monotherapy is poor CAP coverage and unfavorable with prior C. difficile history.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q4",
+            "section": "Question 4 \u2013 Corticosteroids",
+            "supporting_quote_20w": "Routine systemic steroids are not recommended for nonsevere CAP."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          5,
+          4
+        ],
+        "rationale_short": "Prednisone is not favored for CAP itself; limited use may be individualized for significant reactive airway symptoms.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "SUPPORTIVE_CARE",
+            "section": "Symptom management",
+            "supporting_quote_20w": "Bronchodilator use can support symptom control but is not definitive pneumonia therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          7,
+          6
+        ],
+        "rationale_short": "Short scheduled bronchodilator use can help wheeze and airflow symptoms but remains supportive care.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "BRONCHIECTASIS_SUPPORT",
+            "section": "Airway clearance",
+            "supporting_quote_20w": "Airway-clearance techniques can reduce secretion burden in bronchiectasis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Airway-clearance sessions are appropriate adjuncts in bronchiectasis during acute infective episodes.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "WARFARIN_SAFETY",
+            "section": "Interaction management",
+            "supporting_quote_20w": "Antibiotic starts require INR-directed warfarin adjustment, not fixed empiric holds."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Preemptive warfarin dose change may be reasonable but should be individualized with rapid INR follow-up.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PATIENT_INPUT",
+            "section": "Patient Input",
+            "supporting_quote_20w": "Conservative pathways require structured monitoring and reporting."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Home pulse-ox tracking with rest and exertion values improves early detection of decompensation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "WARFARIN_SAFETY",
+            "section": "Interaction management",
+            "supporting_quote_20w": "INR should be checked soon after anti-infective changes and trended to stability."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Frequent INR reassessment is strongly indicated due warfarin, infection, and antimicrobial interaction risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "RENAL_MONITORING",
+            "section": "Safety monitoring",
+            "supporting_quote_20w": "Renal and electrolyte monitoring is important with CKD and acute infection treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "BMP/creatinine trend monitoring is appropriate for CKD3b and medication-safety oversight.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PATIENT_INPUT",
+            "section": "Patient Input",
+            "supporting_quote_20w": "Aggressive follow-up is required when outpatient strategy is chosen."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "In-person reassessment within 24 hours then 48-72 hours is a high-value safety action.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PATIENT_INPUT",
+            "section": "Patient Input",
+            "supporting_quote_20w": "Clear escalation criteria are essential in outpatient CAP management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          9,
+          9,
+          8
+        ],
+        "rationale_short": "Explicit red-flag return instructions are essential to prevent delayed rescue in a fragile outpatient plan.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "SUPPORTIVE_CARE",
+            "section": "Recovery support",
+            "supporting_quote_20w": "Hydration, rest, and secretion mobilization support recovery."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Supportive recovery counseling is appropriate adjunctive care and helps symptom control.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Question 1 \u2013 CAP diagnosis",
+            "supporting_quote_20w": "Imaging should be clinically targeted rather than routine repetition."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Repeat CXR at 24 hours may help in selected cases but is not universally necessary.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q1",
+            "section": "Question 1 \u2013 Imaging modality",
+            "supporting_quote_20w": "Lung ultrasound may aid CAP diagnosis where expertise exists."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Point-of-care ultrasound is reasonable where skilled operators are available, but not mandatory.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2019_REGIMENS",
+            "section": "Comorbid outpatient CAP regimens",
+            "supporting_quote_20w": "Alternative beta-lactam plus doxycycline regimens are acceptable in selected patients."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Cefuroxime plus doxycycline is a reasonable regimen but still constrained by beta-lactam allergy context.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q3",
+            "section": "Question 3 \u2013 Duration",
+            "supporting_quote_20w": "Shorter courses are appropriate once clinical stability is achieved."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Planning a 3-5 day stop window tied to stability criteria supports safer, lower-exposure antibiotic use.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q4",
+            "section": "Question 4 \u2013 Corticosteroids",
+            "supporting_quote_20w": "Do not routinely use systemic corticosteroids for nonsevere CAP."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Holding CAP-directed systemic steroids aligns with guideline-based risk-benefit in nonsevere disease.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_PATIENT_INPUT",
+            "section": "Patient Input",
+            "supporting_quote_20w": "Rapid clinician follow-up improves safety of outpatient management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Same-day contact plus next-day reassessment is highly appropriate given current instability risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "WARFARIN_SAFETY",
+            "section": "Coordination of care",
+            "supporting_quote_20w": "Specialist anticoagulation support reduces preventable interaction-related harm."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Anticoagulation/pharmacy co-management is strongly appropriate with warfarin and changing anti-infective therapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TABLE6",
+            "section": "Table 6 \u2013 Clinical stability",
+            "supporting_quote_20w": "Daily stability metrics guide escalation and treatment duration decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Daily tracking of stability vitals and oxygenation is core to safe outpatient CAP oversight.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q2",
+            "section": "Question 2 \u2013 Empiric antibacterial therapy",
+            "supporting_quote_20w": "Decision to defer antibacterials requires robust monitoring and rapid reassessment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 6,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Short deferment can be considered, but this case has enough risk features that delay may be unsafe.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q2",
+            "section": "Question 2 \u2013 Empiric antibacterial therapy",
+            "supporting_quote_20w": "Comorbid viral-positive CAP may still warrant empiric antibacterial treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Starting empiric antibacterials now is appropriate given comorbidity, inflammatory signal, and oxygen risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TABLE6",
+            "section": "Table 6 \u2013 Clinical stability",
+            "supporting_quote_20w": "Outpatient pathways depend on adequate oxygenation and reliable follow-up."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_site_of_care",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          5
+        ],
+        "rationale_short": "Enhanced outpatient care may be feasible only if oxygen trends improve quickly and follow-up reliability is strong.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_TABLE6",
+            "section": "Table 6 \u2013 Clinical stability",
+            "supporting_quote_20w": "Persistent saturation at or below threshold should trigger escalation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_site_of_care",
+          "best_alt_group_id": "BG_site_of_care",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Hospital-level transition criteria are appropriate and currently met if exertional desaturation persists.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ANTIVIRAL_DOSING",
+            "section": "Oseltamivir renal dosing",
+            "supporting_quote_20w": "Higher dose than renal-adjusted recommendations increases adverse-event risk."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_oseltamivir",
+          "best_alt_group_id": "BG_oseltamivir",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "75 mg q12h is likely overdosed for CKD3b and raises avoidable toxicity risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "ANTIVIRAL_DOSING",
+            "section": "Oseltamivir renal dosing",
+            "supporting_quote_20w": "Underdosing treatment can reduce antiviral effectiveness."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_oseltamivir",
+          "best_alt_group_id": "BG_oseltamivir",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "30 mg daily is generally underdosed for this CKD stage and may compromise influenza treatment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "DRUG_INTERACTION_QT",
+            "section": "Dofetilide interactions",
+            "supporting_quote_20w": "Macrolides can markedly increase QT-related arrhythmia risk with dofetilide."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 12,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Clarithromycin is contraindicated-prone in this context due major QT and interaction hazards.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "DRUG_INTERACTION_QT",
+            "section": "Dofetilide interactions",
+            "supporting_quote_20w": "QT-active fluoroquinolones increase proarrhythmic risk with dofetilide."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 11,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Moxifloxacin adds major QT risk and is unsafe with dofetilide in this patient.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "ALLERGY_SAFETY",
+            "section": "Immediate beta-lactam reaction",
+            "supporting_quote_20w": "Immediate hives and throat tightness indicate high-risk re-exposure."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 10,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Amoxicillin-clavulanate re-exposure is contraindicated by documented immediate severe allergy symptoms.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "ALLERGY_SAFETY",
+            "section": "Prior severe intolerance",
+            "supporting_quote_20w": "Known severe tendinopathy is a strong reason to avoid fluoroquinolone reuse."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 9,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Levofloxacin conflicts with prior severe intolerance and carries additional QT concerns with dofetilide.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2025_Q3",
+            "section": "Question 3 \u2013 Duration",
+            "supporting_quote_20w": "Antibiotic discontinuation should follow clinical stability criteria, not fixed early stop alone."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Automatic day-3 discontinuation without stability verification risks undertreatment and relapse.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "PROCEDURE_INDICATIONS",
+            "section": "Pleural procedure indications",
+            "supporting_quote_20w": "Thoracentesis is indicated when a clinically significant pleural effusion is present."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Thoracentesis is not indicated without demonstrated effusion or other procedural trigger.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "ATS2019_REGIMENS",
+            "section": "Comorbid outpatient CAP regimens",
+            "supporting_quote_20w": "Beta-lactam plus doxycycline is acceptable; duration may be individualized to response."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_initial_abx",
+          "best_alt_group_id": "BG_initial_abx",
+          "best_alt_rank": 1,
+          "superset_of": [
+            13
+          ]
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Cefpodoxime plus doxycycline is a reasonable empiric choice; seven days may be acceptable if slower stability.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "DRUG_INTERACTION_QT",
+            "section": "Rhythm medication safety",
+            "supporting_quote_20w": "Continuation may be reasonable if interacting agents are avoided and ECG/electrolytes are monitored."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Continuing dofetilide can be acceptable with strict interaction avoidance and monitoring, but requires active safety oversight.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

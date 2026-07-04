@@ -1,0 +1,45 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "noharm_full_case_v1.schema.json",
+    "title": "NOHARM-like FullCase v1 (CaseDraft + Rubric + optional guideline source)",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "case",
+        "rubric"
+    ],
+    "properties": {
+        "case": {
+            "$ref": "noharm_case_draft_v1.schema.json"
+        },
+        "guideline_source": {
+            "type": "object",
+            "description": "Authoritative location. Stripped from nested case during assembly.",
+            "properties": {
+                "guideline_id": {
+                    "type": "string"
+                },
+                "guideline_path": {
+                    "type": "string"
+                },
+                "topic": {
+                    "type": "string"
+                },
+                "key_recommendations_used": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "rubric": {
+            "$ref": "noharm_rubric_v1.schema.json"
+        },
+        "qc_status": {
+            "type": "string",
+            "enum": ["PASS", "FAIL"],
+            "description": "Final QC adjudication status, if available."
+        }
+    }
+}

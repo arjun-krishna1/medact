@@ -1,0 +1,30 @@
+name: MedAct Benchmark Gates
+
+on:
+  pull_request:
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - "docs/eval_case_planning/**"
+      - "data/medact_cases/**"
+      - ".github/workflows/eval_case_planning_gates.yml"
+  workflow_dispatch:
+
+jobs:
+  eval-case-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install test dependency
+        run: python3 -m pip install pytest
+
+      - name: Run benchmark tests
+        run: python3 -m pytest tests/ -q

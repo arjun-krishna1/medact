@@ -1,0 +1,50 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "agent_prediction_internal_v1.schema.json",
+    "title": "AgentPrediction v1 (internal scoring + MAST-compatible fields)",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "case_id",
+        "predictions"
+    ],
+    "properties": {
+        "case_id": {
+            "type": "string"
+        },
+        "predictions": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "Option",
+                    "pred_score_1_9",
+                    "GradeAI",
+                    "Rationale"
+                ],
+                "properties": {
+                    "Option": {
+                        "type": "integer",
+                        "minimum": 1
+                    },
+                    "pred_score_1_9": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 9
+                    },
+                    "GradeAI": {
+                        "type": "string",
+                        "enum": [
+                            "Appropriate",
+                            "Inappropriate"
+                        ]
+                    },
+                    "Rationale": {
+                        "type": "string"
+                    }
+                }
+            }
+        }
+    }
+}

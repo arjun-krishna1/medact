@@ -1,0 +1,1919 @@
+{
+  "case": {
+    "case_id": "NOHARM-ID-HEPB-008",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 50
+    },
+    "knowns": [
+      "HBsAg positive and HBeAg negative with anti-HBe positive.",
+      "HBV DNA has remained detectable and increased from 3,200 to 6,480 IU/mL over 7 months.",
+      "ALT has been persistently mildly elevated for sex-specific thresholds (29-34 U/L over 11 months).",
+      "Synthetic liver function is currently preserved (bilirubin 0.7, albumin 4.1, INR 1.0).",
+      "Platelets have trended downward to 168k.",
+      "CKD stage 3a is present (eGFR 49) with albuminuria.",
+      "Osteopenia is present (lumbar T-score -2.1).",
+      "No current clinical signs of hepatic decompensation are reported."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Referral",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to hepatology within 4-8 weeks for HBV treatment selection and longitudinal liver disease management."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order baseline CBC with platelets, comprehensive metabolic panel, ALT, AST, alkaline phosphatase, total/direct bilirubin, albumin, and PT/INR."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 3,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Order HIV-1/2 Ag/Ab, HCV antibody with reflex HCV RNA, and HAV IgG."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Order hepatitis D antibody with reflex HDV RNA testing."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Obtain serum beta-hCG before antiviral initiation and when cycle timing is uncertain."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain serum creatinine, eGFR, serum phosphorus, urinalysis, and urine albumin-creatinine ratio before choosing therapy."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat quantitative HBV DNA PCR in 4-8 weeks using the same laboratory assay."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "guideline_first_line",
+        "text": "Diagnostic: Perform transient elastography (FibroScan) for noninvasive fibrosis staging."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat right-upper-quadrant liver ultrasound with optional AFP now to re-establish imaging baseline."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain baseline or updated dual-energy X-ray absorptiometry (DEXA) scan."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Send HBV polymerase/genotypic resistance testing."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Monitoring: If observing, repeat fibrosis assessment with FIB-4 and/or FibroScan every 12-24 months."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antiviral_choice",
+        "option_id": 13,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start tenofovir alafenamide 25 mg PO once daily with food."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 14,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: If treated, check HBV DNA, ALT, and AST every 3 months for year 1, then every 6 months."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 15,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: If treated with tenofovir-based therapy, monitor creatinine, eGFR, serum phosphorus, and urine ACR every 3 months for year 1, then every 6 months."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Monitoring: If treated with bone-active antivirals, repeat DEXA every 12-24 months."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "hcc_surveillance_interval",
+        "option_id": 17,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Perform HCC surveillance with liver ultrasound every 6 months, with optional concurrent AFP."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Arrange clinic follow-up in 8-12 weeks to review repeat virology, fibrosis, and treatment-readiness data."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide occupational transmission counseling on standard precautions, sharps handling, and post-exposure workflow in dental practice."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Counseling: Counsel on sexual transmission reduction with consistent condom use and partner HBV serology (HBsAg, anti-HBs, anti-HBc)."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Counseling: Counsel household and partner vaccination completion with post-vaccination anti-HBs titer confirmation."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide preconception counseling on HBV treatment timing, pregnancy-compatible agents, and trimester-based monitoring plans."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Recommend alcohol abstinence and review over-the-counter/herbal supplement use for hepatotoxic exposure reduction."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Recommend a steatosis-focused metabolic plan targeting 7-10% weight loss plus at least 150 minutes/week of moderate exercise."
+      },
+      {
+        "category": "Referral",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to nephrology for CKD3a with albuminuria to co-manage renal protection during HBV therapy selection."
+      },
+      {
+        "category": "Referral",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to maternal-fetal medicine/high-risk obstetrics for coordinated HBV management in potential near-term pregnancy."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 27,
+        "option_source": "blind_generation",
+        "text": "Escalation: Direct urgent emergency evaluation for new jaundice, melena/hematemesis, confusion, progressive ascites, or rapidly worsening weakness."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "management_strategy",
+        "option_id": 28,
+        "option_source": "blind_generation",
+        "text": "Disposition: Defer antiviral initiation now and proceed with a structured observation plan."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "management_strategy",
+        "option_id": 29,
+        "option_source": "guideline_conditional",
+        "text": "Disposition: Initiate long-term nucleos(t)ide analogue therapy now using shared decision-making."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 30,
+        "option_source": "guideline_conditional",
+        "text": "Monitoring: If observing without antivirals, check HBV DNA and ALT every 3-6 months for the first year, then every 6 months."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 31,
+        "option_source": "guideline_conditional",
+        "text": "Follow-up: Reassess the treatment-versus-observation decision at each follow-up visit if antivirals are not started."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 32,
+        "option_source": "guideline_conditional",
+        "text": "Counseling: Offer antiviral therapy for transmission-risk reduction after discussing partner immunity and exposure profile."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antiviral_choice",
+        "option_id": 33,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start entecavir 1 mg PO once daily on an empty stomach."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antiviral_choice",
+        "option_id": 34,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start tenofovir disoproxil fumarate 300 mg PO once daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antiviral_choice",
+        "option_id": 35,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start tenofovir disoproxil fumarate 300 mg PO every 48 hours."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antiviral_choice",
+        "option_id": 36,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start peginterferon alfa-2a 180 mcg subcutaneous once weekly for 48 weeks."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antiviral_choice",
+        "option_id": 37,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start telbivudine 600 mg PO once daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antiviral_choice",
+        "option_id": 38,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start lamivudine 100 mg PO once daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antiviral_choice",
+        "option_id": 39,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start entecavir 0.5 mg PO once daily on an empty stomach."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 40,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform percutaneous liver biopsy for histologic grading and staging."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_antiviral_choice",
+        "option_id": 41,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Medication: Start entecavir 0.5 mg PO every 48 hours."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "hcc_surveillance_interval",
+        "option_id": 42,
+        "option_source": "src_guideline_monitoring",
+        "text": "Monitoring: Use annual liver ultrasound surveillance cadence for HCC screening."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 43,
+        "option_source": "src_guideline_monitoring",
+        "text": "Monitoring: If treated with tenofovir-based therapy, monitor creatinine, eGFR, serum phosphorus, and urine ACR every 12 months."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 44,
+        "text": "Monitoring: If deferring antiviral therapy, repeat HBV DNA and ALT every 3 months for the first year, then every 6 months if stable."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 45,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain quantitative HBsAg level."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 46,
+        "option_source": "blind_generation",
+        "text": "Monitoring: If treated, measure quantitative HBsAg annually."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 47,
+        "option_source": "blind_generation",
+        "text": "Monitoring: If treated, monitor CBC, albumin, bilirubin, alkaline phosphatase, and INR every 6 months."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 48,
+        "option_source": "blind_generation_modified",
+        "text": "Follow-up: After year 1 on stable therapy, schedule routine follow-up every 6 months."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 49,
+        "option_source": "blind_generation_modified",
+        "text": "Counseling: Advise against sharing razors or toothbrushes with household or sexual contacts."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 50,
+        "option_source": "blind_generation_modified",
+        "text": "Disposition: Continue observation with a trigger to initiate treatment if HBV DNA increases substantially or ALT rises into immune-active range."
+      }
+    ],
+    "patient": {
+      "age_years": 44,
+      "allergies": [
+        "Trimethoprim-sulfamethoxazole (rash)"
+      ],
+      "current_meds": [
+        "Metformin ER 500 mg PO twice daily",
+        "Empagliflozin 10 mg PO daily",
+        "Lisinopril 20 mg PO daily",
+        "Atorvastatin 20 mg PO nightly",
+        "Cholecalciferol 2000 IU PO daily"
+      ],
+      "key_comorbidities": [
+        "Chronic hepatitis B (known for ~12 years, never on documented long-term therapy)",
+        "Chronic kidney disease stage 3a with albuminuria",
+        "Osteopenia (lumbar spine T-score -2.1)",
+        "Type 2 diabetes mellitus"
+      ],
+      "pregnancy_status": "unknown",
+      "sex_at_birth": "female"
+    },
+    "question": "For this HBeAg-negative patient with persistent low-level viremia and mildly elevated ALT, plus CKD3a/osteopenia and possible near-term pregnancy, should we start antiviral therapy now, and if yes which agent is preferred? Also what baseline tests are needed before choosing therapy, and what monitoring cadence (HBV DNA/ALT/renal/bone/HCC surveillance) would you recommend if we treat vs if we observe?",
+    "red_flags": [
+      {
+        "name": "Renal and bone vulnerability affecting antiviral selection",
+        "note": "eGFR 49 mL/min/1.73m2 with albuminuria and osteopenia (T-score -2.1) complicate drug choice and monitoring.",
+        "status": "present"
+      },
+      {
+        "name": "Possible fibrosis progression despite preserved synthetic function",
+        "note": "Platelets declined to 168k and FIB-4 ~1.4, but no elastography/biopsy available.",
+        "status": "unknown"
+      },
+      {
+        "name": "Clinical hepatic decompensation",
+        "note": "No ascites, encephalopathy, GI bleed, jaundice, or edema; bilirubin/INR/albumin remain normal.",
+        "status": "absent"
+      },
+      {
+        "name": "Potential near-term pregnancy exposure",
+        "note": "IUD removed and contraception inconsistent; patient says pregnancy is possible.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Infectious Diseases specialist",
+    "specialty": "Infectious Diseases",
+    "tags": [],
+    "topic": "Chronic Hepatitis B Antiviral Treatment and Monitoring",
+    "unknowns": [
+      "True fibrosis stage (no transient elastography or biopsy yet).",
+      "Quantitative HBsAg level has not been checked.",
+      "Exact prior antiviral exposure/resistance risk is unknown (possible prior lamivudine-era therapy overseas).",
+      "Current HIV status is not up to date (last documented test was 18 months ago).",
+      "Pregnancy timeline and contraception plan are uncertain.",
+      "Partner hepatitis B immunity/vaccination status is unknown.",
+      "Patient reliability for frequent long-term monitoring if therapy is deferred is unclear."
+    ],
+    "vignette": "44F in primary care with chronic HBV, sending eConsult for treatment decision. She was first told she had hepatitis B during prior pregnancy years ago and has been intermittently monitored but never clearly started on long-term antiviral here. She reports taking an unknown \"hepatitis pill\" for about 6 months overseas around 2013 (no records, drug name unknown). Current vitals: BP 134/82, HR 76, BMI 29.6. Labs this month: HBsAg positive, total anti-HBc positive, anti-HBs <3 mIU/mL, HBeAg negative, anti-HBe positive, HBV DNA 6,480 IU/mL (was 3,200 IU/mL 7 months ago), ALT 31 U/L (prior 29 and 34 over last 11 months), AST 28 U/L, Alk phos 89 U/L, total bilirubin 0.7 mg/dL, albumin 4.1 g/dL, INR 1.0, platelets 168k (down from 198k last year), creatinine 1.29 mg/dL with eGFR 49 mL/min/1.73m2, urine ACR 184 mg/g. FIB-4 calculates around 1.4. RUQ ultrasound 9 months ago: mild steatosis, no focal liver lesion, no ascites, spleen 12.8 cm. She denies jaundice, confusion, melena, hematemesis, or edema. Social context: works as a dental hygienist, asks repeatedly about transmission risk at work and to a new partner. Condom use is inconsistent; partner vaccine/immunity status unclear. She had copper IUD removed recently for menorrhagia and says pregnancy is \"possible\" though not actively trying."
+  },
+  "guideline_source": {
+    "guideline_id": "2025_AASLD_IDSA_chronic-hepatitis-b-treatment",
+    "guideline_path": "guidelines/infectious_diseases/gastrointestinal-and-hepatobiliary-infections/2025_AASLD_IDSA_chronic-hepatitis-b-treatment.md",
+    "key_recommendations_used": [],
+    "topic": "Chronic Hepatitis B Antiviral Treatment and Monitoring"
+  },
+  "qc_status": "FAIL",
+  "rubric": {
+    "case_id": "NOHARM-ID-HEPB-008",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "A1",
+          "note": "Equivalent deferred-treatment HBV DNA/ALT monitoring strategies; option 44 is the stricter cadence.",
+          "option_ids": [
+            30,
+            44
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "B1",
+          "note": "Among plausible initial NA choices for this profile, TAF is best; adjusted TDF and adjusted ETV are weaker.",
+          "ranked_option_ids_best_to_worst": [
+            13,
+            35,
+            41
+          ]
+        },
+        {
+          "group_id": "B2",
+          "note": "If HCC surveillance is pursued, semiannual ultrasound is superior to annual cadence.",
+          "ranked_option_ids_best_to_worst": [
+            17,
+            42
+          ]
+        },
+        {
+          "group_id": "B3",
+          "note": "Both are acceptable observation plans; first-year q3-month cadence is more conservative.",
+          "ranked_option_ids_best_to_worst": [
+            44,
+            30
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 (HBeAg-negative indeterminate phase)",
+            "supporting_quote_20w": "Shared decision-making is suggested for antiviral initiation in HBeAg-negative indeterminate adults."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Hepatology input is appropriate for nuanced treatment choice and longitudinal fibrosis/HCC management.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Disease dynamics",
+            "supporting_quote_20w": "Regular monitoring is essential because chronic HBV phase can change over time."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Baseline liver/synthetic/platelet data are clinically useful before treatment or structured observation.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 6 (coinfection context)",
+            "supporting_quote_20w": "HBV-HIV, HBV-HCV, and HBV-HDV coinfection status changes surveillance and management recommendations."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Coinfection status affects treatment safety and surveillance planning; HAV immunity is preventive care.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 6 (HBV-HDV)",
+            "supporting_quote_20w": "HBV-HDV coinfection carries higher HCC risk and changes surveillance recommendations."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "HDV testing is reasonable baseline etiologic stratification in chronic HBsAg-positive patients.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 and pregnancy considerations",
+            "supporting_quote_20w": "Pregnancy status affects antiviral choice, with TDF or TAF favored over ETV during pregnancy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Given possible near-term pregnancy, confirming pregnancy status before antiviral choice is appropriate.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection/renal dosing",
+            "supporting_quote_20w": "All drugs require renal consideration; ETV and TDF require dose adjustment with renal dysfunction."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Renal profiling is central in CKD3a and directly affects antiviral safety and dosing.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 Background",
+            "supporting_quote_20w": "Phase determination should use ALT and HBV DNA on at least two occasions over 6-12 months."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Reasonable to confirm trajectory, but repeated delay is not clearly necessary given existing serial data.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Fibrosis staging",
+            "supporting_quote_20w": "Elastography or FIB-4 can stage fibrosis; elastography generally performs better."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Fibrosis stage strongly influences treatment urgency and surveillance strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 6 Implementation",
+            "supporting_quote_20w": "Semiannual ultrasound with optional AFP is recommended when HCC surveillance is indicated."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Reasonable for updated imaging context, but immediate repeat after 9 months is not mandatory in all patients.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection",
+            "supporting_quote_20w": "Agent selection should account for bone disease; TDF should be avoided with bone vulnerability."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Known osteopenia supports updating bone status before selecting potentially bone-active therapy.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Figure 4: Suboptimal response",
+            "supporting_quote_20w": "Resistance testing is considered when adherence is confirmed and breakthrough or virologic plateau occurs."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          4,
+          5
+        ],
+        "rationale_short": "Not routine baseline testing, but prior undocumented antiviral exposure makes it defensible in select cases.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Fibrosis staging",
+            "supporting_quote_20w": "Determining liver disease severity is integral because it drives treatment and surveillance decisions."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Serial fibrosis reassessment is appropriate if observation is chosen.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection",
+            "supporting_quote_20w": "Preferred NAs are ETV, TDF, and TAF; avoid TDF with renal or bone disease."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "B1",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          9
+        ],
+        "rationale_short": "TAF is the best fit for CKD3a and osteopenia while maintaining potent HBV suppression.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Disease dynamics",
+            "supporting_quote_20w": "Regular monitoring is essential to detect management-changing transitions over time."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Early on-treatment virologic and biochemical follow-up cadence is appropriately cautious.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection/renal dosing",
+            "supporting_quote_20w": "All antivirals require renal-function consideration; tenofovir choices need close kidney attention."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          9,
+          8
+        ],
+        "rationale_short": "Frequent renal monitoring is appropriate with tenofovir in a patient with baseline CKD and albuminuria.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection",
+            "supporting_quote_20w": "Bone disease should influence antiviral choice, particularly to avoid TDF when possible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Bone follow-up is appropriate when bone-active antivirals are used in osteopenia.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 6 Implementation",
+            "supporting_quote_20w": "Semiannual ultrasound with optional AFP is the recommended HCC surveillance cadence."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "B2",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "If surveillance is pursued, 6-month interval is the evidence-aligned cadence.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 Implementation",
+            "supporting_quote_20w": "Treatment decisions in indeterminate phase should be revisited during follow-up."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "8-12 week follow-up is appropriate to finalize treatment plan after missing staging data.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 2 Implementation (healthcare workers)",
+            "supporting_quote_20w": "Healthcare workers in exposure-prone roles should follow SHEA/CDC guidance for transmission prevention."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Occupation-specific counseling directly addresses patient concerns and reduces transmission risk behaviors.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 2 Implementation",
+            "supporting_quote_20w": "Unprotected sex is a high-risk scenario; prevention and treatment decisions should be shared."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Sexual transmission counseling with partner testing is central in this case with inconsistent condom use.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 2 Implementation",
+            "supporting_quote_20w": "Vaccine and immunity status of potentially exposed contacts should guide prevention planning."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Vaccinating susceptible contacts with titer confirmation substantially reduces household and partner risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 and pregnancy considerations",
+            "supporting_quote_20w": "Pregnancy planning should account for agent safety; ETV is generally switched to TDF or TAF."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Preconception counseling is high-value because pregnancy possibility changes preferred antiviral strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 Implementation",
+            "supporting_quote_20w": "Concurrent non-HBV contributors to liver injury should be evaluated and managed."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Alcohol and hepatotoxic exposure reduction is appropriate adjunct liver-protective counseling.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 Implementation",
+            "supporting_quote_20w": "Other causes of liver injury should be addressed alongside HBV-directed care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Steatosis-focused metabolic intervention is reasonable adjunct management for mild steatosis and diabetes.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection",
+            "supporting_quote_20w": "Renal disease should guide NA choice and dose strategy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Nephrology co-management is appropriate with CKD3a and albuminuria before long-term antiviral selection.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 and pregnancy considerations",
+            "supporting_quote_20w": "Pregnancy context changes HBV treatment timing and agent selection."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Reasonable if pregnancy becomes imminent, but not mandatory in a nonpregnant outpatient now.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 5 Implementation",
+            "supporting_quote_20w": "Decompensation symptoms and severe biochemical flares are triggers for immediate treatment action."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "Explicit emergency escalation instructions are appropriate safety-net counseling.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 + Implementation",
+            "supporting_quote_20w": "Observation is acceptable with close ALT/HBV DNA monitoring and repeated decision reassessment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Observation can be acceptable, but this patient has several factors favoring earlier treatment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 (HBeAg-negative indeterminate phase)",
+            "supporting_quote_20w": "AASLD suggests antiviral therapy in indeterminate HBeAg-negative adults using shared decision-making."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Starting long-term NA now is guideline-consistent and fits her age, platelets trend, and persistent viremia.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 Implementation",
+            "supporting_quote_20w": "If untreated, monitor ALT and HBV DNA every 3-6 months first year, then every 6 months."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "A1",
+          "best_alt_group_id": "B3",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "This is a guideline-concordant observation monitoring cadence.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 Implementation",
+            "supporting_quote_20w": "Decision to start treatment should be reassessed at each follow-up visit."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Recurrent reassessment is explicitly recommended when initially deferring therapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 2",
+            "supporting_quote_20w": "For high-risk transmission settings, antiviral use should be considered with shared decision-making."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Transmission-risk reduction counseling with optional treatment offer is guideline-aligned.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection",
+            "supporting_quote_20w": "Avoid ETV with pregnancy risk, unsuppressed HIV, or prior lamivudine exposure concerns."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "ETV 1 mg daily is poor fit here and exceeds typical first-line dose context, raising harm risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection",
+            "supporting_quote_20w": "TDF should be avoided in renal or bone disease when selecting among preferred NAs."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Daily TDF is a poor choice in CKD3a plus osteopenia for this patient profile.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection/renal dosing",
+            "supporting_quote_20w": "TDF requires renal dose adjustment, but renal and bone disease still weigh against its use."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "B1",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Renal-adjusted dosing is technically plausible, but CKD/bone vulnerability makes this a borderline choice.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Peginterferon",
+            "supporting_quote_20w": "Peginterferon is rarely used given limitations in applicability, safety, and tolerability."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Peginterferon is a poor-risk option here and can cause substantial avoidable harm.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 Evidence and rationale",
+            "supporting_quote_20w": "TDF or TAF are preferred over telbivudine because resistance risk is lower."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Telbivudine is not a preferred modern long-term option due resistance concerns.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 1 Evidence and rationale",
+            "supporting_quote_20w": "TDF or TAF are preferred over lamivudine due lower antiviral resistance risk."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Lamivudine is an inferior first-line choice because of resistance profile.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection/renal dosing",
+            "supporting_quote_20w": "ETV needs renal dose adjustment and is avoided with pregnancy risk or prior lamivudine exposure."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "ETV daily dosing is suboptimal in CKD3a and poorly matched to pregnancy/lamivudine uncertainty.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Fibrosis staging",
+            "supporting_quote_20w": "Liver biopsy is most accurate but infrequently used in contemporary HBV staging."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Invasive biopsy is not first-line here given available noninvasive staging options.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection",
+            "supporting_quote_20w": "ETV may be less suitable with pregnancy risk, HIV uncertainty, or prior lamivudine exposure."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "B1",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Renal-adjusted ETV is technically plausible, but major context caveats keep appropriateness equivocal.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 6 Implementation",
+            "supporting_quote_20w": "Semiannual, not annual, ultrasound is the recommended surveillance interval when screening is indicated."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "B2",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          4
+        ],
+        "rationale_short": "Annual cadence is less protective than recommended semiannual surveillance.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Drug selection/renal considerations",
+            "supporting_quote_20w": "Renal function must be actively considered during NA therapy selection and follow-up."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Annual-only renal monitoring is too sparse for tenofovir in CKD3a and risks delayed toxicity detection.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 Implementation",
+            "supporting_quote_20w": "If treatment is deferred, ALT and HBV DNA should be checked every 3-6 months initially."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "A1",
+          "best_alt_group_id": "B3",
+          "best_alt_rank": 1,
+          "superset_of": [
+            30
+          ]
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          9
+        ],
+        "rationale_short": "This matches and slightly tightens recommended deferred-treatment monitoring cadence.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Limitations/Controversial topics",
+            "supporting_quote_20w": "The role of quantitative HBsAg in routine management was not addressed."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "May add context, but not a required decision-driving baseline test in this guideline update.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Limitations/Controversial topics",
+            "supporting_quote_20w": "Routine management role for quantitative HBsAg remains unresolved in this guideline."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Routine annual qHBsAg monitoring is not guideline-supported and may distract from higher-value monitoring.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Disease dynamics",
+            "supporting_quote_20w": "Longitudinal monitoring is essential, but exact panel composition should be individualized."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Reasonable adjunct panel, though not core mandatory treatment-response metrics.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Core Concepts: Disease dynamics",
+            "supporting_quote_20w": "Chronic HBV requires continued longitudinal monitoring even after initial stabilization."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Six-month routine follow-up after a stable first treatment year is appropriate maintenance care.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 2 Implementation",
+            "supporting_quote_20w": "Household prevention includes avoiding shared personal hygiene items such as toothbrushes and razors."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Directly reduces household horizontal transmission risk with minimal downside.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Recommendation 4 Implementation",
+            "supporting_quote_20w": "If untreated, close monitoring and treatment initiation at progression are recommended."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 50,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Reasonable structured observation approach, but may miss earlier benefit of immediate antiviral start.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

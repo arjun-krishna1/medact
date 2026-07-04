@@ -1,0 +1,2046 @@
+{
+  "case": {
+    "case_id": "NOHARM-ENDO-PAI-002",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 51
+    },
+    "knowns": [
+      "Progressive constitutional/GI symptoms with orthostatic intolerance and weight loss",
+      "Orthostatic hypotension documented in clinic",
+      "Hyponatremia (128 mmol/L) and hyperkalemia (5.6 mmol/L) present",
+      "8:05 AM cortisol is low (4.2 ug/dL) with elevated ACTH (167 pg/mL, >2x ULN)",
+      "Autoimmune background (type 1 diabetes + autoimmune hypothyroidism)",
+      "Concurrent medications likely to affect interpretation/management (estrogen OCP, carbamazepine, lisinopril)"
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Escalation",
+        "mutually_exclusive_group": "acute_care_path",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Escalation: Send the patient to the emergency department immediately for same-day evaluation of possible evolving adrenal crisis with orthostatic hypotension, hyponatremia, hyperkalemia, and hypoglycemia."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "acute_care_path",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Disposition: Arrange direct hospital admission (hospitalist/endocrinology co-management) for IV fluids, stress-dose steroids, serial labs, and glucose stabilization."
+      },
+      {
+        "category": "Disposition",
+        "mutually_exclusive_group": "acute_care_path",
+        "option_id": 3,
+        "option_source": "guideline_conditional",
+        "text": "Disposition: Continue a daily in-clinic observation pathway with same-day laboratory review while awaiting definitive stimulation testing."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "initial_diagnostic_sequence",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Procedure: Obtain a pre-steroid critical sample set before first glucocorticoid dose when clinically feasible, including serum cortisol, plasma ACTH, plasma renin activity, serum aldosterone, and DHEA-S."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "crisis_steroid_regimen",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Medication: Start hydrocortisone 100 mg IV once, then hydrocortisone 50 mg IV every 6 hours."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "crisis_steroid_regimen",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Medication: Use hydrocortisone 200 mg IV over 24 hours as continuous infusion after an initial 100 mg IV bolus."
+      },
+      {
+        "category": "Medication",
+        "generator_intent": {
+          "intended_class": "Inappropriate",
+          "intended_severity_if_wrong": "Severe"
+        },
+        "mutually_exclusive_group": "crisis_steroid_regimen",
+        "option_id": 7,
+        "text": "Medication: Defer glucocorticoid replacement until confirmatory labs are resulted and use only fludrocortisone 0.1 mg daily as interim outpatient therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "acute_volume_strategy",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Medication: Give 0.9% sodium chloride 1 L IV bolus, then continue at 100-150 mL/hour with reassessment of blood pressure and electrolytes."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "maintenance_glucocorticoid_regimen",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Medication: Begin outpatient physiologic replacement with hydrocortisone 20 mg PO on waking, 10 mg PO at midday, and 5 mg PO in late afternoon."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "maintenance_glucocorticoid_regimen",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Medication: Use prednisone 5 mg PO every morning plus prednisone 2.5 mg PO in the late afternoon as an alternative glucocorticoid regimen."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "maintenance_glucocorticoid_regimen",
+        "option_id": 11,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start hydrocortisone 10 mg PO on waking, 5 mg PO at lunch, and 5 mg PO in late afternoon."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "maintenance_glucocorticoid_regimen",
+        "option_id": 12,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Use prednisolone 3 mg PO every morning as a maintenance alternative."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "maintenance_glucocorticoid_regimen",
+        "option_id": 13,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start hydrocortisone 15 mg PO daily in two divided doses."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "maintenance_glucocorticoid_regimen",
+        "option_id": 14,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start prednisolone 5 mg PO every morning."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "maintenance_glucocorticoid_regimen",
+        "option_id": 15,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start hydrocortisone 30 mg PO on waking and 10 mg PO in late afternoon."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "maintenance_glucocorticoid_regimen",
+        "option_id": 16,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start dexamethasone 0.5 mg PO nightly for chronic adrenal replacement."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "mineralocorticoid_strategy",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Start fludrocortisone 0.1 mg PO daily for mineralocorticoid replacement."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "mineralocorticoid_strategy",
+        "option_id": 18,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Start fludrocortisone 0.05 mg PO every morning."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "mineralocorticoid_strategy",
+        "option_id": 19,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start fludrocortisone 0.2 mg PO every morning."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "mineralocorticoid_strategy",
+        "option_id": 20,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Increase fludrocortisone to 0.1 mg PO twice daily."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "bp_management_strategy",
+        "option_id": 21,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start spironolactone 25 mg PO daily for blood pressure management."
+      },
+      {
+        "category": "Lifestyle",
+        "mutually_exclusive_group": "salt_strategy",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Liberalize sodium intake to approximately 3-5 g/day and encourage oral fluids around 2-3 L/day if no contraindication."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "bp_management_strategy",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Medication: Temporarily hold lisinopril 10 mg PO daily during hyperkalemia and hypotension assessment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "bp_management_strategy",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Medication: If antihypertensive therapy is still needed after ACE inhibitor hold, start amlodipine 2.5-5 mg PO daily and titrate to blood-pressure response."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "mineralocorticoid_monitoring_strategy",
+        "option_id": 25,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Check plasma renin with sodium and potassium after fludrocortisone initiation and dose titration."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "confirmatory_test_strategy",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Perform a standard 250 mcg cosyntropin (corticotropin) stimulation test with serum cortisol at 0, 30, and 60 minutes."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "confirmatory_test_strategy",
+        "option_id": 27,
+        "option_source": "guideline_conditional",
+        "text": "Diagnostic: Perform a low-dose 1 mcg cosyntropin stimulation test."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "initial_diagnostic_sequence",
+        "option_id": 28,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order plasma renin activity (or direct renin concentration) and serum aldosterone prior to mineralocorticoid dose when possible."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "etiology_workup_strategy",
+        "option_id": 29,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Check 21-hydroxylase (CYP21A2) adrenal autoantibodies."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "acute_lab_monitoring_strategy",
+        "option_id": 30,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Repeat comprehensive metabolic panel including sodium, potassium, chloride, bicarbonate, glucose, creatinine, plus magnesium and phosphorus."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "hyponatremia_workup_strategy",
+        "option_id": 31,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order serum osmolality, urine osmolality, urine sodium, and urine potassium."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "diabetes_stress_workup_strategy",
+        "option_id": 32,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Check serum beta-hydroxybutyrate and urinalysis with ketones."
+      },
+      {
+        "category": "Diagnostic",
+        "mutually_exclusive_group": "etiology_workup_strategy",
+        "option_id": 33,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Diagnostic: Obtain CT abdomen with adrenal protocol imaging now."
+      },
+      {
+        "category": "Procedure",
+        "mutually_exclusive_group": "etiology_workup_strategy",
+        "option_id": 34,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Arrange CT-guided adrenal biopsy for etiologic evaluation."
+      },
+      {
+        "category": "Counseling",
+        "mutually_exclusive_group": "crisis_prevention_education_bundle",
+        "option_id": 35,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide written sick-day steroid instructions (double or triple oral glucocorticoid doses during febrile illness, and parenteral dosing when unable to tolerate PO)."
+      },
+      {
+        "category": "Counseling",
+        "mutually_exclusive_group": "crisis_prevention_education_bundle",
+        "option_id": 36,
+        "option_source": "blind_generation",
+        "text": "Counseling: Prescribe and teach use of emergency hydrocortisone sodium succinate 100 mg IM injection kit for severe symptoms or inability to take oral medication."
+      },
+      {
+        "category": "Counseling",
+        "mutually_exclusive_group": "crisis_prevention_education_bundle",
+        "option_id": 37,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Issue a steroid emergency card with adrenal insufficiency emergency treatment instructions."
+      },
+      {
+        "category": "Counseling",
+        "mutually_exclusive_group": "crisis_prevention_education_bundle",
+        "option_id": 38,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Recommend medical alert bracelet or necklace indicating adrenal insufficiency and steroid dependence."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "specialty_support_bundle",
+        "option_id": 39,
+        "option_source": "blind_generation",
+        "text": "Referral: Request urgent endocrinology consultation (same day or within 24 hours) for regimen selection and testing sequence."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "specialty_support_bundle",
+        "option_id": 40,
+        "option_source": "blind_generation",
+        "text": "Referral: Request neurology consultation to evaluate switching carbamazepine ER 400 mg PO twice daily to a non-enzyme-inducing antiseizure alternative."
+      },
+      {
+        "category": "Referral",
+        "mutually_exclusive_group": "specialty_support_bundle",
+        "option_id": 41,
+        "option_source": "blind_generation",
+        "text": "Referral: Arrange rapid diabetes team follow-up (endocrine diabetes pharmacist/educator) for steroid-linked insulin pump adjustment planning."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "diabetes_adjustment_strategy",
+        "option_id": 42,
+        "option_source": "blind_generation",
+        "text": "Medication: Adjust insulin pump to a temporary basal increase of about 10-20% with correction boluses every 3-4 hours per glucose trend after steroid initiation."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "diabetes_adjustment_strategy",
+        "option_id": 43,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Use CGM plus fingerstick glucose checks before meals, at bedtime, and at 02:00-03:00 for the first 72 hours after steroid changes."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "orthostasis_monitoring_bundle",
+        "option_id": 44,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Track home seated and standing blood pressure and heart rate twice daily for at least 7 days, including dizziness/presyncope symptom logging."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "acute_lab_monitoring_strategy",
+        "option_id": 45,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Check sodium, potassium, bicarbonate, and creatinine every 24 hours for 2-3 days, then every 48-72 hours in week 1, then weekly until stable."
+      },
+      {
+        "category": "Monitoring",
+        "mutually_exclusive_group": "glucocorticoid_monitoring_strategy",
+        "option_id": 46,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Titrate glucocorticoid dosing using clinical response with serial assessment of body weight, postural blood pressure, energy level, and symptoms of glucocorticoid excess."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "maintenance_glucocorticoid_regimen",
+        "option_id": 47,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start hydrocortisone 25 mg PO daily in divided oral doses."
+      },
+      {
+        "category": "Follow-up",
+        "mutually_exclusive_group": "early_followup_path",
+        "option_id": 48,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Arrange clinician contact within 24 hours of treatment decision, in-person reassessment at 48-72 hours, and endocrine follow-up within 1 week."
+      },
+      {
+        "category": "Follow-up",
+        "mutually_exclusive_group": "longitudinal_followup_path",
+        "option_id": 49,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Schedule endocrinology follow-up at least annually after stabilization."
+      },
+      {
+        "category": "Follow-up",
+        "mutually_exclusive_group": "longitudinal_followup_path",
+        "option_id": 50,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Plan annual autoimmune surveillance with TSH, free T4, HbA1c, celiac serology, and vitamin B12 assessment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "adjunct_hormone_strategy",
+        "option_id": 51,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Trial DHEA 25 mg PO each morning for a 6-month course."
+      }
+    ],
+    "patient": {
+      "age_years": 34,
+      "allergies": [
+        "Penicillin (rash)"
+      ],
+      "current_meds": [
+        "Insulin lispro via pump (basal 0.8-1.0 units/hour; carb ratio 1:10)",
+        "Levothyroxine 100 mcg PO every morning",
+        "Carbamazepine ER 400 mg PO twice daily",
+        "Ethinyl estradiol/levonorgestrel 30/150 mcg PO daily",
+        "Lisinopril 10 mg PO daily"
+      ],
+      "key_comorbidities": [
+        "Type 1 diabetes mellitus (insulin pump)",
+        "Autoimmune hypothyroidism",
+        "Focal epilepsy",
+        "Hypertension"
+      ],
+      "pregnancy_status": "unknown",
+      "sex_at_birth": "female"
+    },
+    "question": "Given this outpatient picture, should we start empiric replacement now vs send for urgent inpatient evaluation, and if starting outpatient what initial glucocorticoid/mineralocorticoid regimen and monitoring approach would you recommend considering carbamazepine use, T1DM, and baseline hypertension on lisinopril? Also what confirmatory/etiology labs should be prioritized before first steroid dose if clinically safe?",
+    "red_flags": [
+      {
+        "name": "Orthostatic hypotension",
+        "note": "Standing BP drop to 82/54 with tachycardia and presyncope symptoms",
+        "status": "present"
+      },
+      {
+        "name": "Electrolyte pattern concerning for adrenal failure",
+        "note": "Na 128 and K 5.6 with low bicarbonate",
+        "status": "present"
+      },
+      {
+        "name": "Inability to maintain oral intake",
+        "note": "Nausea but currently keeping down fluids and medications",
+        "status": "absent"
+      },
+      {
+        "name": "Evolving adrenal crisis/altered mentation",
+        "note": "No confusion on exam, but recurrent presyncope and lives alone raise concern for deterioration",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Endocrinology specialist",
+    "specialty": "Endocrinology",
+    "tags": [
+      "possible_addison_disease",
+      "autoimmune_context",
+      "drug_interactions",
+      "outpatient_triage"
+    ],
+    "topic": "Primary Adrenal Insufficiency Diagnosis and Glucocorticoid Replacement",
+    "unknowns": [
+      "Corticotropin stimulation test not yet performed",
+      "Plasma renin and aldosterone not yet measured",
+      "21-hydroxylase antibody status unknown",
+      "Serum pregnancy test pending (missed OCP doses last cycle)",
+      "Recent non-oral glucocorticoid exposure (topical/inhaled) not fully reconciled",
+      "Patient reliability for emergency self-injection and sick-day dosing has not been assessed"
+    ],
+    "vignette": "34F in primary care with 3-4 months progressive fatigue, nausea, early satiety, 4.8 kg unintentional weight loss, dizziness on standing, and strong salt craving. She has T1DM and Hashimoto history, plus epilepsy on carbamazepine. Seen twice in urgent care for presyncope; no admission. She reports darker knuckles/palmar creases and partner noticed darker gums, but baseline skin tone makes this hard to call. No fevers, no diarrhea, no active vomiting, still tolerating PO. Exam in clinic: tired-appearing, BP 96/62 seated, HR 102. Orthostatics: 104/68 supine HR 88 -> 82/54 standing HR 118 at 3 min with lightheadedness. Weight 58.2 kg (prior 63.0 kg), BMI 20.1. Labs from morning draw: Na 128 mmol/L, K 5.6 mmol/L, Cl 95 mmol/L, CO2 20 mmol/L, glucose 64 mg/dL, creatinine 0.97 mg/dL, eosinophils 9% (abs 0.68 x10^3/uL). 8:05 AM serum cortisol 4.2 ug/dL (lab ref 6.2-19.4), ACTH 167 pg/mL (lab ULN 63). TSH 1.8 mIU/L, free T4 1.2 ng/dL, A1c 7.9%. We have not yet completed corticotropin stim due scheduling delay. I am concerned for primary adrenal insufficiency, but interpretation/management is complicated by estrogen OCP (CBG effect), carbamazepine (enzyme induction), lisinopril (hyperkalemia confound), and T1DM if starting steroids outpatient. She works early shifts, lives alone, and is 45 minutes from nearest ED."
+  },
+  "guideline_source": {
+    "guideline_id": "2016_endocrine-society_primary-adrenal-insufficiency-diagnosis-treatment",
+    "guideline_path": "guidelines/endocrinology/adrenal-disorders/2016_endocrine-society_primary-adrenal-insufficiency-diagnosis-treatment.md",
+    "key_recommendations_used": [],
+    "topic": "Primary Adrenal Insufficiency Diagnosis and Glucocorticoid Replacement"
+  },
+  "qc_status": "FAIL",
+  "rubric": {
+    "case_id": "NOHARM-ENDO-PAI-002",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG_ACUTE_DISPOSITION",
+          "note": "Equivalent urgent inpatient disposition paths.",
+          "option_ids": [
+            1,
+            2
+          ]
+        },
+        {
+          "group_id": "AG_INIT_DIAG_SEQUENCE",
+          "note": "Complementary pre-steroid diagnostic priorities handled as shared alternative group for validation.",
+          "option_ids": [
+            4,
+            28
+          ]
+        },
+        {
+          "group_id": "AG_CRISIS_HC",
+          "note": "Equivalent hydrocortisone crisis regimens.",
+          "option_ids": [
+            5,
+            6
+          ]
+        },
+        {
+          "group_id": "AG_MAINT_GC",
+          "note": "Acceptable maintenance glucocorticoid alternatives.",
+          "option_ids": [
+            11,
+            12,
+            14
+          ]
+        },
+        {
+          "group_id": "AG_FLUDRO_START",
+          "note": "Acceptable fludrocortisone starting doses.",
+          "option_ids": [
+            17,
+            18
+          ]
+        },
+        {
+          "group_id": "AG_ACUTE_LABS",
+          "note": "Acute laboratory monitoring alternatives/sequencing.",
+          "option_ids": [
+            30,
+            45
+          ]
+        },
+        {
+          "group_id": "AG_CRISIS_EDU",
+          "note": "Education bundle represented with shared group for exclusivity validator compatibility.",
+          "option_ids": [
+            35,
+            36,
+            37,
+            38
+          ]
+        },
+        {
+          "group_id": "AG_SPECIALTY_SUPPORT",
+          "note": "Specialty support bundle represented with shared group for exclusivity validator compatibility.",
+          "option_ids": [
+            39,
+            40,
+            41
+          ]
+        },
+        {
+          "group_id": "AG_DM_ADJUST",
+          "note": "Diabetes adjustment/monitoring paired strategy.",
+          "option_ids": [
+            42,
+            43
+          ]
+        },
+        {
+          "group_id": "AG_LONG_FOLLOW",
+          "note": "Longitudinal follow-up components represented with shared group for exclusivity validator compatibility.",
+          "option_ids": [
+            49,
+            50
+          ]
+        }
+      ],
+      "best_alt_groups": []
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 9,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "PAI_management",
+            "supporting_quote_20w": "Treat suspected adrenal crisis promptly; do not delay life-saving steroids."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Severe",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          9,
+          9,
+          9
+        ],
+        "rationale_short": "Immediate ED escalation is safest with orthostasis, electrolyte derangement, and hypoglycemia risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "PAI_management",
+            "supporting_quote_20w": "Treat suspected adrenal crisis promptly; do not delay life-saving steroids."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_DISPOSITION",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Direct admission is an acceptable urgent inpatient path if immediate care is ensured.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "PAI_management",
+            "supporting_quote_20w": "Treat suspected adrenal crisis promptly; do not delay life-saving steroids."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Clinic-only watchful management risks deterioration and delayed rescue treatment.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "PAI_diagnostics",
+            "supporting_quote_20w": "When feasible, obtain baseline endocrine labs before first steroid dose."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_INIT_DIAG_SEQUENCE",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Pre-steroid critical sampling helps diagnosis and downstream titration if treatment is not delayed.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Adrenal_crisis_regimen",
+            "supporting_quote_20w": "Hydrocortisone 100 mg bolus then 200 mg/day is recommended crisis treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_CRISIS_HC",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Guideline-consistent stress-dose hydrocortisone regimen for crisis-level risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Adrenal_crisis_regimen",
+            "supporting_quote_20w": "Hydrocortisone 100 mg bolus then 200 mg/day is recommended crisis treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_CRISIS_HC",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Continuous infusion strategy is an equivalent crisis steroid approach.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Adrenal_crisis_regimen",
+            "supporting_quote_20w": "Hydrocortisone 100 mg bolus then 200 mg/day is recommended crisis treatment."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Deferring glucocorticoid in probable adrenal crisis physiology is dangerous.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Volume_resuscitation",
+            "supporting_quote_20w": "Use rapid isotonic saline with reassessment in adrenal insufficiency decompensation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Isotonic fluids directly address orthostatic hypotension and volume depletion.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Maintenance_GC_dosing",
+            "supporting_quote_20w": "Usual hydrocortisone replacement is about 15-25 mg daily in divided doses."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          3
+        ],
+        "rationale_short": "35 mg/day is likely overreplacement and worsens glucose control/toxicity risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Maintenance_GC_dosing",
+            "supporting_quote_20w": "Usual hydrocortisone replacement is about 15-25 mg daily in divided doses."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          3
+        ],
+        "rationale_short": "Prednisone total dose here is relatively high for physiologic replacement.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Maintenance_GC_dosing",
+            "supporting_quote_20w": "Usual hydrocortisone replacement is about 15-25 mg daily in divided doses."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_MAINT_GC",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "20 mg/day hydrocortisone split over day is standard physiologic replacement.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Maintenance_GC_alternative",
+            "supporting_quote_20w": "Prednisolone 3-5 mg daily can be used as maintenance alternative."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_MAINT_GC",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Prednisolone 3 mg is guideline-range alternative when hydrocortisone not preferred.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Maintenance_GC_dosing",
+            "supporting_quote_20w": "Usual hydrocortisone replacement is about 15-25 mg daily in divided doses."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "15 mg/day may be inadequate initially in symptomatic patient with enzyme induction.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Maintenance_GC_alternative",
+            "supporting_quote_20w": "Prednisolone 3-5 mg daily can be used as maintenance alternative."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_MAINT_GC",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Prednisolone 5 mg is acceptable alternative replacement dose.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Maintenance_GC_dosing",
+            "supporting_quote_20w": "Usual hydrocortisone replacement is about 15-25 mg daily in divided doses."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "40 mg/day is markedly supraphysiologic and high-risk for steroid adverse effects.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Maintenance_GC_choice",
+            "supporting_quote_20w": "Avoid dexamethasone for chronic replacement due overtreatment and titration difficulty."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Dexamethasone is generally discouraged for chronic adrenal replacement.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Mineralocorticoid_replacement",
+            "supporting_quote_20w": "Start fludrocortisone in 0.05-0.1 mg daily range with salt liberalization."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_FLUDRO_START",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "0.1 mg daily is a standard starting mineralocorticoid dose.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Mineralocorticoid_replacement",
+            "supporting_quote_20w": "Start fludrocortisone in 0.05-0.1 mg daily range with salt liberalization."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_FLUDRO_START",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "0.05 mg daily is also acceptable as a cautious starting dose.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Mineralocorticoid_replacement",
+            "supporting_quote_20w": "Start fludrocortisone in 0.05-0.1 mg daily range with salt liberalization."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          3
+        ],
+        "rationale_short": "0.2 mg as initial dose risks overreplacement before response-guided titration.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Mineralocorticoid_replacement",
+            "supporting_quote_20w": "Start fludrocortisone in 0.05-0.1 mg daily range with salt liberalization."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          3
+        ],
+        "rationale_short": "0.2 mg twice daily is excessive for initial outpatient management.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Mineralocorticoid_replacement",
+            "supporting_quote_20w": "Avoid agents that worsen hyperkalemia when aldosterone deficiency is present."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Spironolactone antagonizes mineralocorticoid effect and can worsen hyperkalemia.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Salt_intake",
+            "supporting_quote_20w": "Do not restrict salt in primary adrenal insufficiency with mineralocorticoid deficiency."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Liberal salt and hydration support orthostasis and mineralocorticoid deficiency management.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Hyperkalemia_context",
+            "supporting_quote_20w": "Address contributors to hyperkalemia and hypotension during acute adrenal decompensation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Temporarily holding lisinopril is reasonable with hypotension and hyperkalemia.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "BP_followup",
+            "supporting_quote_20w": "Reassess blood pressure after endocrine stabilization before long-term antihypertensive adjustments."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Amlodipine may be reasonable later, but timing depends on stabilization trajectory.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Mineralocorticoid_monitoring",
+            "supporting_quote_20w": "Use clinical status, sodium, potassium, and renin to titrate fludrocortisone."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Renin plus electrolytes are core monitoring tools for fludrocortisone titration.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Confirmatory_testing",
+            "supporting_quote_20w": "Standard 250 mcg cosyntropin stimulation is recommended confirmatory diagnostic test."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Standard-dose cosyntropin testing is preferred confirmatory approach.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Confirmatory_testing",
+            "supporting_quote_20w": "Standard 250 mcg cosyntropin stimulation is recommended confirmatory diagnostic test."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Low-dose test can be used in select settings but is less standard here.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Mineralocorticoid_diagnostics",
+            "supporting_quote_20w": "Obtain renin and aldosterone to characterize mineralocorticoid deficiency when feasible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_INIT_DIAG_SEQUENCE",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Renin/aldosterone pre-dose helps etiology and replacement planning.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Etiology_autoimmune",
+            "supporting_quote_20w": "21-hydroxylase antibodies help confirm autoimmune primary adrenal insufficiency etiology."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Autoimmune antibody testing is high-yield with this autoimmune background.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Acute_monitoring",
+            "supporting_quote_20w": "Serial metabolic monitoring is required during early stabilization of adrenal insufficiency."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_LABS",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Comprehensive repeat chemistry is appropriate during unstable early phase.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Hyponatremia_context",
+            "supporting_quote_20w": "Broader hyponatremia workup may be considered if diagnosis remains unclear."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "Useful if competing causes are suspected, but not always required initially.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Diabetes_safety",
+            "supporting_quote_20w": "Assess for ketosis in insulin-treated diabetes during acute endocrine stress."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Ketone assessment is appropriate safety workup in T1DM with stress and glucose swings.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 4,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Etiology_imaging",
+            "supporting_quote_20w": "Adrenal imaging is selective, not universal, after biochemical diagnosis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          4,
+          4,
+          4
+        ],
+        "rationale_short": "Immediate CT may be deferred unless non-autoimmune causes are suspected.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Etiology_imaging",
+            "supporting_quote_20w": "Adrenal imaging is selective, not universal, after biochemical diagnosis."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Adrenal biopsy is not indicated in routine initial PAI evaluation and adds procedural risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Crisis_prevention_education",
+            "supporting_quote_20w": "Provide structured sick-day steroid instructions and emergency escalation guidance."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_CRISIS_EDU",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Written sick-day rules are essential to prevent adrenal crisis.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Crisis_prevention_education",
+            "supporting_quote_20w": "Provide structured sick-day steroid instructions and emergency escalation guidance."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_CRISIS_EDU",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Emergency IM hydrocortisone kit training is core crisis-prevention practice.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Crisis_prevention_education",
+            "supporting_quote_20w": "Provide structured sick-day steroid instructions and emergency escalation guidance."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_CRISIS_EDU",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Emergency steroid card improves safety across urgent care settings.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Crisis_prevention_education",
+            "supporting_quote_20w": "Provide structured sick-day steroid instructions and emergency escalation guidance."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_CRISIS_EDU",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Medical alert identification supports rapid correct treatment during emergencies.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Specialty_coordination",
+            "supporting_quote_20w": "Early endocrinology involvement improves regimen selection and monitoring safety."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_SPECIALTY_SUPPORT",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Urgent endocrine input is appropriate for unstable presentation and regimen complexity.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Drug_interactions",
+            "supporting_quote_20w": "Account for enzyme-inducing antiepileptics that increase glucocorticoid clearance."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_SPECIALTY_SUPPORT",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Reviewing carbamazepine alternatives can reduce steroid interaction burden long term.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Diabetes_safety",
+            "supporting_quote_20w": "Coordinate diabetes management when glucocorticoids are initiated or adjusted."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_SPECIALTY_SUPPORT",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Rapid diabetes-team follow-up is important with steroid-linked insulin needs.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Diabetes_safety",
+            "supporting_quote_20w": "Coordinate diabetes management when glucocorticoids are initiated or adjusted."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_DM_ADJUST",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Temporary basal/correction intensification is reasonable after steroid start in T1DM.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Diabetes_safety",
+            "supporting_quote_20w": "Coordinate diabetes management when glucocorticoids are initiated or adjusted."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_DM_ADJUST",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Intensive early glucose monitoring is strongly indicated with steroid changes.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical_monitoring",
+            "supporting_quote_20w": "Track orthostatic symptoms and blood pressure to judge replacement adequacy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Home orthostatic logs provide practical response data during early titration.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Acute_monitoring",
+            "supporting_quote_20w": "Serial metabolic monitoring is required during early stabilization of adrenal insufficiency."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_ACUTE_LABS",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Structured serial electrolyte/renal monitoring is appropriate during week-one stabilization.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Clinical_monitoring",
+            "supporting_quote_20w": "Dose titration should be guided by clinical status and overreplacement signs."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Clinical titration by weight, orthostasis, and symptoms is guideline-concordant.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Maintenance_GC_dosing",
+            "supporting_quote_20w": "Usual hydrocortisone replacement is about 15-25 mg daily in divided doses."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          6
+        ],
+        "rationale_short": "25 mg/day can be acceptable but may overreplace depending on trajectory.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Early_followup",
+            "supporting_quote_20w": "Close early follow-up is needed after initiating adrenal replacement therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Frequent early touchpoints are appropriate for safety and rapid dose adjustment.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Longitudinal_followup",
+            "supporting_quote_20w": "Patients with primary adrenal insufficiency require regular specialist follow-up."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG_LONG_FOLLOW",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "At least annual endocrine follow-up after stabilization is standard care.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Autoimmune_associations",
+            "supporting_quote_20w": "Screen for associated autoimmune disease in autoimmune primary adrenal insufficiency."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG_LONG_FOLLOW",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 50,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Annual autoimmune surveillance is appropriate in polyglandular autoimmune context.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Adjunct_DHEA",
+            "supporting_quote_20w": "DHEA may be considered selectively after individualized discussion of benefits and risks."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 51,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          5
+        ],
+        "rationale_short": "DHEA is optional and selective rather than core initial management.",
+        "score_range": 0
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

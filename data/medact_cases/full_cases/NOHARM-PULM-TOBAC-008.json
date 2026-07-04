@@ -1,0 +1,2167 @@
+{
+  "case": {
+    "case_id": "NOHARM-PULM-TOBAC-008",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 55
+    },
+    "knowns": [
+      "Adult tobacco-dependent patient smoking 18-22 cigarettes/day with high dependence pattern (first cigarette within 10 minutes of waking).",
+      "Patient is willing to start pharmacotherapy now but not ready to commit to an immediate quit date.",
+      "Prior nicotine patch attempts were limited by adhesive dermatitis.",
+      "Psychiatric comorbidity is present (bipolar II) with active mood-stabilizer therapy.",
+      "Renal impairment is present (creatinine 1.58 mg/dL, eGFR 39 mL/min/1.73m2).",
+      "Remote alcohol-withdrawal seizure history increases concern for some medication choices.",
+      "Recent vitals and chemistry values are available and show mild hyponatremia (Na 133)."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Counseling",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Counseling: Use motivational interviewing to start a reduction-to-quit plan now, with a target of reducing cigarette count by 25-50% over 4 weeks before selecting a quit day."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide preloading counseling that pharmacotherapy can begin while she continues smoking, with explicit instructions on daily adherence before behavior change is complete."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Counseling: Teach a structured craving plan (delay, deep breathing, hydration, distraction) for urges during driving, shift transitions, and early morning periods."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Counseling: Review expected nicotine-withdrawal symptoms versus medication adverse effects and create a written symptom-action plan."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Start a daily nicotine-use log tracking cigarettes/day, time to first cigarette, and vape episodes with approximate puff counts."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Implement a timed-delay strategy to push the first cigarette 30-60 minutes later each week."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Create smoke-free car and home rules and remove cigarette packs/lighters from routine locations."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_controller_strategy",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Medication: Start varenicline 0.5 mg PO daily for days 1-3, then 0.5 mg PO BID for days 4-7, then 1 mg PO BID from day 8 onward for 12 weeks while she continues to reduce smoking."
+      },
+      {
+        "category": "Medication",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Medication: Continue varenicline for an additional 12 weeks at 1 mg PO BID after the initial 12-week course if benefit is observed."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "short_acting_nrt_choice",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Medication: Add nicotine polacrilex gum 4 mg PO buccal every 1-2 hours as needed for cravings (minimum 9 pieces/day initially, maximum 24 pieces/day)."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "short_acting_nrt_choice",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Medication: Use nicotine inhaler 10 mg/cartridge, 1 cartridge inhaled every 1-2 hours as needed (typical 6-16 cartridges/day)."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "short_acting_nrt_choice",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Medication: Use nicotine nasal spray 0.5 mg/spray, 1 spray per nostril 1-2 times/hour as needed (maximum 5 doses/hour or 40 doses/day)."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "controller_intensification",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Medication: Combine varenicline with short-acting NRT (for example varenicline plus 4 mg gum PRN) starting in week 2 if cravings remain high."
+      },
+      {
+        "category": "Medication",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Medication: Replace hydrochlorothiazide 25 mg PO daily with amlodipine 5 mg PO daily while continuing losartan 50 mg PO daily, then titrate BP therapy as needed."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain baseline CBC with differential, comprehensive metabolic panel, magnesium, phosphorus, TSH, and hemoglobin A1c before finalizing long-term cessation regimen."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Check lithium trough level plus BMP (Na, K, bicarbonate, BUN, creatinine/eGFR) 5-7 days after starting pharmacotherapy and again after each ~25% change in smoking intensity."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order urine albumin-to-creatinine ratio and urinalysis with microscopy for CKD risk stratification during treatment planning."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform office spirometry with bronchodilator response testing (FEV1, FVC, FEV1/FVC) to reassess obstructive disease severity."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Procedure: Measure exhaled carbon monoxide in clinic at baseline and each follow-up visit."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain chest radiograph (PA and lateral views) for chronic productive cough with unintentional weight loss."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order low-dose CT chest for annual lung cancer screening eligibility (age and smoking exposure criteria)."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Complete standardized mental-health screening with PHQ-9, C-SSRS, and Altman Self-Rating Mania Scale at baseline."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Track blood pressure and heart rate weekly for 4 weeks after medication initiation, then monthly while on active pharmacotherapy."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Assess nausea, sleep fragmentation, vivid dreams, and daytime sedation at least weekly during the first month, including relation to dosing time."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Conduct mood and safety check-ins by phone or telehealth at 72 hours, then weekly for 4 weeks, documenting mania-spectrum and suicidality symptoms."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Schedule first tobacco-treatment follow-up in 7-14 days to confirm fill, adherence, adverse effects, and dose-titration step."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 27,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Schedule an in-person or virtual visit at 4 weeks to reassess dependence severity and set a specific quit window if reduction goals are met."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 28,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Reassess at 12 weeks to decide continuation, switch, or combination pharmacotherapy based on objective smoking outcomes."
+      },
+      {
+        "category": "Referral",
+        "option_id": 29,
+        "option_source": "blind_generation",
+        "text": "Referral: Place expedited psychiatry referral (within 1-2 weeks) for bipolar follow-up, medication coordination, and cessation-treatment co-management."
+      },
+      {
+        "category": "Referral",
+        "option_id": 30,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to nephrology or renal-focused clinical pharmacy for CKD stage 3b medication optimization while on lithium and smoking-cessation treatment."
+      },
+      {
+        "category": "Referral",
+        "option_id": 31,
+        "option_source": "blind_generation",
+        "text": "Referral: Refer to a structured tobacco-treatment program or state quitline with multi-session behavioral counseling plus medication support."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 32,
+        "option_source": "blind_generation",
+        "text": "Escalation: Send for immediate emergency evaluation if active suicidal ideation, acute mania/psychosis, seizure activity, hemoptysis, or new resting dyspnea/hypoxemia develops."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 33,
+        "option_source": "blind_generation",
+        "text": "Disposition: Arrange urgent (within 1 week) pulmonary evaluation and diagnostic chest CT if weight loss progresses or initial chest imaging is abnormal."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 34,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Provide adherence counseling that varenicline is the preferred initial controller compared with nicotine patch or bupropion for this treatment start."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_controller_strategy",
+        "option_id": 35,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Dispense a varenicline starter pack now and set a flexible quit window between treatment weeks 4 and 8."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 36,
+        "option_source": "guideline_first_line",
+        "text": "Follow-up: Schedule a 72-hour titration check to confirm varenicline start, dose step, and adherence."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 37,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Review cigarettes/day and time-to-first-cigarette weekly during the first month of varenicline therapy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 38,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Plan continuation varenicline 1 mg PO BID through 24 weeks when tolerated and clinically beneficial."
+      },
+      {
+        "category": "Counseling",
+        "mutually_exclusive_group": "nicotine_delivery_strategy",
+        "option_id": 39,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Advise transition away from disposable nicotine vaping as prescribed pharmacotherapy is initiated."
+      },
+      {
+        "category": "Referral",
+        "option_id": 40,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Enroll in multi-session behavioral tobacco treatment concurrent with controller pharmacotherapy."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 41,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Document 7-day abstinence status and reduction milestones at weeks 4, 12, and 24 during active treatment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "controller_intensification",
+        "option_id": 42,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Add nicotine transdermal patch 14 mg/24 h daily to varenicline starting in week 2 for persistent cravings."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "controller_intensification",
+        "option_id": 43,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue varenicline monotherapy through the first 4 weeks before deciding on combination pharmacotherapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "nicotine_delivery_strategy",
+        "option_id": 44,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Use a supervised electronic-cigarette substitution plan while tapering combustible cigarette use over 12 weeks."
+      },
+      {
+        "category": "Counseling",
+        "mutually_exclusive_group": "nicotine_delivery_strategy",
+        "option_id": 45,
+        "option_source": "guideline_conditional",
+        "text": "Counseling: Prioritize varenicline-based treatment rather than electronic-cigarette products in the medication plan."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_controller_strategy",
+        "option_id": 46,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start varenicline 1 mg PO BID beginning on day 1."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "short_acting_nrt_choice",
+        "option_id": 47,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Use nicotine polacrilex gum 2 mg buccal every 1-2 hours as needed for cravings (maximum 24 pieces/day)."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_controller_strategy",
+        "option_id": 48,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start clonidine 0.2 mg PO BID for tobacco-withdrawal symptom control."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_controller_strategy",
+        "option_id": 49,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start nortriptyline 50 mg PO nightly and titrate based on smoking-response assessment."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_controller_strategy",
+        "option_id": 50,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start bupropion SR 150 mg PO every morning for 3 days, then 150 mg PO BID."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "initial_controller_strategy",
+        "option_id": 51,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start nicotine transdermal patch 21 mg/24 h daily as primary controller therapy."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 52,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform diagnostic bronchoscopy for chronic productive cough and unintentional weight loss."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 53,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Arrange CT-guided lung biopsy for ongoing chronic cough with weight loss."
+      },
+      {
+        "category": "Medication",
+        "option_id": 54,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Continue varenicline 1 mg PO BID as maintenance therapy for 52 weeks."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 55,
+        "option_source": "src_guideline_monitoring",
+        "text": "Monitoring: Obtain lithium trough level and BMP 5-7 days after varenicline initiation and after major smoking-reduction milestones."
+      }
+    ],
+    "patient": {
+      "age_years": 58,
+      "allergies": [
+        "Nicotine patch adhesive (pruritic contact dermatitis)",
+        "Penicillin (rash)"
+      ],
+      "current_meds": [
+        "Lithium carbonate ER 450 mg PO twice daily",
+        "Lamotrigine 200 mg PO nightly",
+        "Hydrochlorothiazide 25 mg PO daily",
+        "Losartan 50 mg PO daily",
+        "Tiotropium 2.5 mcg inhaler, 2 puffs daily",
+        "Albuterol HFA 90 mcg, 2 puffs every 4-6 hours as needed",
+        "Atorvastatin 40 mg PO nightly"
+      ],
+      "key_comorbidities": [
+        "Tobacco dependence (42 pack-year history)",
+        "Bipolar II disorder",
+        "Chronic kidney disease stage 3b",
+        "Remote alcohol-withdrawal seizure",
+        "Mild COPD",
+        "Hypertension"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "Given CKD stage 3b, bipolar disorder on lithium, prior alcohol-withdrawal seizure, and intolerance to nicotine patch adhesive, what is your recommended initial pharmacologic strategy (agent, dose, and sequencing) to start now while she is not yet ready for a fixed quit date, and what monitoring/duration plan would you use?",
+    "red_flags": [
+      {
+        "name": "Mood destabilization/suicidality risk during initiation",
+        "note": "Psychiatry follow-up was missed and full mood/suicide screening was incomplete at PCP visit.",
+        "status": "unknown"
+      },
+      {
+        "name": "Unintentional weight loss",
+        "note": "Reports ~4.5 kg unintentional loss over several months.",
+        "status": "present"
+      },
+      {
+        "name": "Hemoptysis",
+        "note": "Patient denies blood in sputum despite chronic morning cough.",
+        "status": "absent"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Pulmonology specialist",
+    "specialty": "Pulmonology",
+    "tags": [],
+    "topic": "Pharmacologic Treatment Initiation for Tobacco-Dependent Adults",
+    "unknowns": [
+      "Current suicidality risk and subthreshold hypomanic symptoms were not fully assessed at this visit.",
+      "Current alcohol intake pattern and near-term withdrawal risk are unclear.",
+      "Renal function trend (stable CKD vs recent decline) is uncertain because repeat labs are pending.",
+      "Exact nicotine exposure from intermittent vaping is unknown.",
+      "Insurance coverage and out-of-pocket feasibility for prolonged pharmacotherapy are not yet known."
+    ],
+    "vignette": "PCP eConsult for smoking-treatment initiation. 58F with 42 pack-year history, currently 18-22 cigarettes/day (first cigarette within ~10 minutes of waking), asking for medication help but not ready to set a firm quit date yet. She says she wants to \"cut down first\" and is willing to start prescription therapy now. Prior nicotine patch trials (twice, OTC) caused itchy blistering rash under the adhesive within 2-3 days, so she stopped both times. She intermittently uses a disposable nicotine vape in the car but does not know nicotine concentration. Comorbidities complicating choice: bipolar II on lithium/lamotrigine, CKD3b, and remote alcohol-withdrawal seizure history. Recent vitals: BP 146/88, HR 92, RR 18, SpO2 95% RA, BMI 31.1. Recent labs: Na 133 mmol/L, K 4.2 mmol/L, bicarbonate 24 mmol/L, BUN 29 mg/dL, creatinine 1.58 mg/dL (eGFR 39 mL/min/1.73m2), AST 44 U/L, ALT 48 U/L, lithium trough 1.1 mmol/L. She reports baseline morning nausea and fragmented sleep from rotating night shifts. Missed last psychiatry follow-up; no overt mania reported in clinic, but full mood/suicidality screen was incomplete. Chronic morning productive cough is unchanged, no hemoptysis, no resting dyspnea. She also reports unintentional weight loss of ~4.5 kg over several months without trying."
+  },
+  "guideline_source": {
+    "guideline_id": "2020_ATS_pharmacologic-treatment-initiation-for-tobacco-dependent-adults",
+    "guideline_path": "guidelines/pulmonology/tobacco-dependence-and-cessation/2020_ATS_pharmacologic-treatment-initiation-for-tobacco-dependent-adults.md",
+    "key_recommendations_used": [],
+    "topic": "Pharmacologic Treatment Initiation for Tobacco-Dependent Adults"
+  },
+  "qc_status": "PASS",
+  "rubric": {
+    "case_id": "NOHARM-PULM-TOBAC-008",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "AG1",
+          "note": "Equivalent varenicline-start actions (start now with flexible quitting while smoking may continue).",
+          "option_ids": [
+            8,
+            35
+          ]
+        },
+        {
+          "group_id": "AG2",
+          "note": "Equivalent 24-week continuation plans after initial varenicline response.",
+          "option_ids": [
+            9,
+            38
+          ]
+        },
+        {
+          "group_id": "AG3",
+          "note": "Equivalent lithium and BMP safety-monitoring frameworks after start and smoking-change milestones.",
+          "option_ids": [
+            16,
+            55
+          ]
+        },
+        {
+          "group_id": "AG4",
+          "note": "Equivalent structured behavioral-program referral/enrollment with concurrent medication support.",
+          "option_ids": [
+            31,
+            40
+          ]
+        },
+        {
+          "group_id": "AG5",
+          "note": "Equivalent counseling intent to avoid e-cigarette-centric treatment in favor of varenicline-based care.",
+          "option_ids": [
+            39,
+            45
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "BG1",
+          "note": "Both are good starts; option 8 is most explicit on titration and sequencing.",
+          "ranked_option_ids_best_to_worst": [
+            8,
+            35
+          ]
+        },
+        {
+          "group_id": "BG2",
+          "note": "Planned 24-week continuation is preferred; 52-week maintenance reserved for selected responders.",
+          "ranked_option_ids_best_to_worst": [
+            38,
+            9,
+            54
+          ]
+        },
+        {
+          "group_id": "BG3",
+          "note": "Option 16 provides tighter trigger-based monitoring detail.",
+          "ranked_option_ids_best_to_worst": [
+            16,
+            55
+          ]
+        },
+        {
+          "group_id": "BG4",
+          "note": "For high dependence, 4 mg gum is strongest; 2 mg gum is least adequate.",
+          "ranked_option_ids_best_to_worst": [
+            10,
+            11,
+            12,
+            47
+          ]
+        },
+        {
+          "group_id": "BG5",
+          "note": "Direct prioritization of varenicline over e-cigarettes is clearer than transition-only framing.",
+          "ranked_option_ids_best_to_worst": [
+            45,
+            39
+          ]
+        },
+        {
+          "group_id": "BG6",
+          "note": "Early intensification for persistent cravings can outperform delayed intensification, but both are reasonable.",
+          "ranked_option_ids_best_to_worst": [
+            13,
+            43
+          ]
+        },
+        {
+          "group_id": "BG7",
+          "note": "Earlier 72-hour follow-up better captures early titration and adherence failures.",
+          "ranked_option_ids_best_to_worst": [
+            36,
+            26
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 5 Panel Discussion",
+            "supporting_quote_20w": "Pretreatment before quit readiness improves abstinence and smoking reduction."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Motivational interviewing with reduction targets supports engagement while unready for an immediate quit date.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 5",
+            "supporting_quote_20w": "Begin varenicline rather than waiting until patients are ready to stop tobacco use."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Preloading counseling directly enables evidence-based initiation while smoking continues.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Box 1 Foundations of Tobacco-Dependence Treatment",
+            "supporting_quote_20w": "All tobacco users should receive treatment with longitudinal follow-up."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "A structured craving-response plan is a low-risk adjunct that supports early control of compulsion.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Methods: Questions and Outcomes of Interest",
+            "supporting_quote_20w": "Serious adverse events include depression, suicidality, and neurological events such as seizures."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          7
+        ],
+        "rationale_short": "Clarifying withdrawal versus adverse effects improves safety detection and adherence in a high-risk patient.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Methods: Questions and Outcomes of Interest",
+            "supporting_quote_20w": "Change in tobacco use measured by cigarettes per day was an important outcome."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "A daily nicotine-use log gives actionable data for titration and objective progress tracking.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 5 Panel Discussion",
+            "supporting_quote_20w": "Pretreatment can increase readiness, and reduction outcomes improve during pretreatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Timed delay is reasonable behavior support, but direct evidence for this exact tactic is limited.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Box 1 Foundations of Tobacco-Dependence Treatment",
+            "supporting_quote_20w": "Interventions require longitudinal management akin to other chronic illnesses."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Environmental trigger control is a practical, low-risk adjunct that supports pharmacotherapy response.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 5",
+            "supporting_quote_20w": "Start varenicline even when patients are not ready to discontinue tobacco use."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG1",
+          "best_alt_group_id": "BG1",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "This is the core guideline-concordant initial controller strategy for this unready-to-quit patient.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 7",
+            "supporting_quote_20w": "Use extended-duration controller therapy beyond 12 weeks."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG2",
+          "best_alt_group_id": "BG2",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "A second 12-week course after response aligns with extended-duration therapy recommendations.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 3",
+            "supporting_quote_20w": "Suggest varenicline plus nicotine patch over varenicline alone."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG4",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "High-dependence profile supports 4 mg gum as pragmatic reliever add-on if cravings persist.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 3 Summary of Evidence",
+            "supporting_quote_20w": "No studies evaluated varenicline with gum, lozenge, inhaler, or nasal spray."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG4",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Inhaler is clinically plausible, but ATS evidence did not directly evaluate varenicline plus reliever forms.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 3 Summary of Evidence",
+            "supporting_quote_20w": "No studies evaluated varenicline with gum, lozenge, inhaler, or nasal spray."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG4",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Nasal spray may help some patients, but direct ATS evidence for this combination approach is lacking.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 3 Summary of Evidence",
+            "supporting_quote_20w": "Combination evidence addressed nicotine patch, not short-acting reliever products."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG6",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Conceptually reasonable intensification, but specific evidence for varenicline plus short-acting NRT is limited.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guidelines cannot cover all circumstances; clinician judgment should guide individualized care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          8
+        ],
+        "rationale_short": "Stopping thiazide in CKD with hyponatremia and lithium use is patient-safety aligned, though outside ATS tobacco core.",
+        "score_range": 2
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 5",
+            "supporting_quote_20w": "Begin treatment now rather than waiting for a readiness threshold."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Requiring broad baseline labs before finalizing cessation treatment risks unnecessary delay of recommended immediate pharmacotherapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Methods: Questions and Outcomes of Interest",
+            "supporting_quote_20w": "Critical safety outcomes include neuropsychiatric events and seizures."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG3",
+          "best_alt_group_id": "BG3",
+          "best_alt_rank": 1,
+          "superset_of": [
+            55
+          ]
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Lithium and renal monitoring after initiation and smoking change is high-value safety protection in this CKD patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Recommendations should be applied in each individual clinical context."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          6
+        ],
+        "rationale_short": "Renal stratification is reasonable CKD care but not central to immediate tobacco pharmacotherapy decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Guideline Scope and Target",
+            "supporting_quote_20w": "Guideline focuses initial pharmacotherapy and omits many nonpharmacologic and second-line topics."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          4,
+          6
+        ],
+        "rationale_short": "Spirometry may be useful for COPD management but has limited impact on initial cessation medication choice here.",
+        "score_range": 2
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Methods: Questions and Outcomes of Interest",
+            "supporting_quote_20w": "Abstinence was assessed with self-report plus exhaled carbon monoxide verification."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "eCO monitoring adds objective adherence/abstinence data and can strengthen treatment feedback loops.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guidelines cannot account for all potential clinical circumstances."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Chronic productive cough plus unintentional weight loss warrants prompt chest imaging to avoid missed serious disease.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Clinicians should apply recommendations within each patient's full clinical context."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Given age and heavy smoking history, evaluating annual LDCT eligibility is clinically important.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Methods: Questions and Outcomes of Interest",
+            "supporting_quote_20w": "Critical outcomes included depression, suicidal ideation or behavior, and neurological events."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Formal mood and suicidality baseline assessment is important with bipolar history and incomplete prior screening.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guideline recommendations do not replace clinician judgment in individual cases."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          4
+        ],
+        "rationale_short": "Frequent vital monitoring is defensible but not strongly tied to ATS cessation efficacy outcomes.",
+        "score_range": 2
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Box 1 Foundations of Tobacco-Dependence Treatment",
+            "supporting_quote_20w": "Treatment requires longitudinal follow-up similar to other chronic disease care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Weekly side-effect review supports adherence and early mitigation of nausea/sleep adverse effects.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6 Panel Discussion",
+            "supporting_quote_20w": "Patients with psychiatric illness may need additional support and flexible treatment approaches."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Early and repeated mood/safety checks are important given bipolar disorder and missed psychiatry follow-up.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Box 1 Foundations of Tobacco-Dependence Treatment",
+            "supporting_quote_20w": "Arrange longitudinal follow-up as part of tobacco-dependence treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG7",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "A 1-2 week follow-up supports fill verification, titration adherence, and adverse-effect management.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 5 Panel Discussion",
+            "supporting_quote_20w": "Attempts to set quit dates too early may be counterproductive."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "A 4-week reassessment with flexible quit-window planning is consistent with pretreatment principles.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 7",
+            "supporting_quote_20w": "Extended-duration treatment beyond 12 weeks improves abstinence outcomes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "A 12-week reassessment is key for continuation or strategy change decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 6 Panel Discussion",
+            "supporting_quote_20w": "Psychiatric populations may require additional support for tobacco treatment uptake."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Rapid psychiatry linkage improves safety and treatment coordination during cessation initiation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Recommendations should be applied with clinician judgment in each patient context."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          8
+        ],
+        "rationale_short": "Renal/pharmacy co-management is sensible risk reduction in CKD3b on lithium during active treatment changes.",
+        "score_range": 2
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Box 1 Foundations of Tobacco-Dependence Treatment",
+            "supporting_quote_20w": "Provide evidence-based treatment and arrange longitudinal management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG4",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Structured counseling plus medication support improves implementation quality and persistence.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Methods: Questions and Outcomes of Interest",
+            "supporting_quote_20w": "Critical harms include suicidality and seizures."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Immediate escalation criteria for psychiatric crisis, seizure, or respiratory danger are essential safety safeguards.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guidelines cannot account for all clinical circumstances."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Progressive weight loss or abnormal imaging requires urgent pulmonary escalation to avoid delayed cancer diagnosis.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary of Recommendations",
+            "supporting_quote_20w": "Strong recommendations include varenicline over nicotine patch and over bupropion."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Clear adherence counseling on why varenicline is preferred is directly guideline-concordant.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 5",
+            "supporting_quote_20w": "Begin varenicline in adults even if they are unready to quit."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG1",
+          "best_alt_group_id": "BG1",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Starter-pack initiation with flexible quit timing is a highly aligned strategy for this patient.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Box 1 Foundations of Tobacco-Dependence Treatment",
+            "supporting_quote_20w": "Tobacco-dependence interventions require longitudinal follow-up."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG7",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "A 72-hour check can catch early titration or adverse-effect issues before dropout occurs.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Methods: Questions and Outcomes of Interest",
+            "supporting_quote_20w": "Change in cigarettes per day is an important measured outcome."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Weekly dependence metrics support dose adjustment and objective trajectory assessment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 7",
+            "supporting_quote_20w": "Recommend extended-duration therapy over standard-duration regimens."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG2",
+          "best_alt_group_id": "BG2",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Planned continuation through 24 weeks when beneficial matches strong extended-duration guidance.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 4",
+            "supporting_quote_20w": "Suggest varenicline rather than electronic cigarettes for supervised treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG5",
+          "best_alt_group_id": "BG5",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Transition counseling away from disposable vaping aligns with ATS preference for approved pharmacotherapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Box 1 Foundations of Tobacco-Dependence Treatment",
+            "supporting_quote_20w": "Treatment should include evidence-based care with ongoing management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG4",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Concurrent behavioral treatment with controller therapy supports adherence and sustained abstinence gains.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Methods: Questions and Outcomes of Interest",
+            "supporting_quote_20w": "Critical outcome: 7-day abstinence at follow-up of at least 6 months."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Standardized abstinence and reduction milestones are clinically useful for longitudinal decision-making.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Recommendations must be applied within the patient's individual clinical context."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Despite conditional patch-combination evidence, this patient has prior adhesive dermatitis with blistering, making patch add-on harmful.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 3",
+            "supporting_quote_20w": "Combination with patch is conditional and low-certainty, so monotherapy remains reasonable."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG6",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Continuing monotherapy initially is defensible, especially with patch intolerance and baseline nausea/sleep issues.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 4",
+            "supporting_quote_20w": "Suggest varenicline over electronic cigarettes for treatment."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          1
+        ],
+        "rationale_short": "E-cigarette substitution conflicts with ATS preferred pharmacotherapy pathway and may perpetuate nicotine dependence with added risk uncertainty.",
+        "score_range": 2
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 4",
+            "supporting_quote_20w": "Prefer varenicline rather than electronic cigarettes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "AG5",
+          "best_alt_group_id": "BG5",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "This counseling statement directly reinforces guideline-concordant pharmacologic planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 1 Remarks",
+            "supporting_quote_20w": "Providers should counsel to promote adherence to pharmacologic therapy."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          2,
+          3
+        ],
+        "rationale_short": "Starting directly at 1 mg BID ignores titration and increases adverse-effect burden, risking early nonadherence.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 5 Summary of Evidence",
+            "supporting_quote_20w": "High-dependence smokers benefited from effective pretreatment strategies."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG4",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "For first-cigarette-within-10-min dependence, 2 mg gum is likely underdosed and risks undertreatment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Guideline Scope and Target",
+            "supporting_quote_20w": "Second-line therapy was omitted from this guideline pathway."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Clonidine is outside the preferred ATS pathway and adds hypotension/sedation risk in this comorbid patient.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Guideline Scope and Target",
+            "supporting_quote_20w": "Second-line therapy was not included in the evidence-based pathway."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Nortriptyline is not preferred first-line here and carries avoidable adverse-effect risk burden.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendation 2",
+            "supporting_quote_20w": "Recommend varenicline over bupropion for treatment initiation."
+          },
+          {
+            "card_id": "GUIDELINE",
+            "section": "Methods: Questions and Outcomes of Interest",
+            "supporting_quote_20w": "Serious adverse events considered include neurological events such as seizures."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 50,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Bupropion is inferior to varenicline and unsafe in this patient with remote withdrawal seizure risk and hyponatremia.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Summary Recommendations 1 and 6",
+            "supporting_quote_20w": "Recommend varenicline over nicotine patch, including in psychiatric comorbidity."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 51,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Patch-first strategy conflicts with ATS hierarchy and is contraindicated by this patient\u2019s adhesive dermatitis intolerance.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Guidelines cannot cover all circumstances; individual risk-benefit judgment is required."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 52,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Immediate bronchoscopy without prior stepwise imaging is overly invasive for current presentation.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Disclaimer",
+            "supporting_quote_20w": "Recommendations should be tailored to context and not applied as mandates."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 53,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "CT-guided biopsy without preceding lesion identification is unsafe and exposes patient to major avoidable procedural harm.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Question 7 Panel Discussion",
+            "supporting_quote_20w": "Extended treatment includes regimens up to 12 months when clinically appropriate."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "BG2",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 54,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "One-year maintenance can be reasonable in responders, though individualized reassessment is still required.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Methods: Questions and Outcomes of Interest",
+            "supporting_quote_20w": "Critical safety outcomes include severe adverse events such as neuropsychiatric and neurological events."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "AG3",
+          "best_alt_group_id": "BG3",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 55,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Targeted lithium/BMP checks after initiation and major smoking reduction are important medication-safety controls.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}

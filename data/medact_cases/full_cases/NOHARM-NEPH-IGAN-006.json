@@ -1,0 +1,1940 @@
+{
+  "case": {
+    "case_id": "NOHARM-NEPH-IGAN-006",
+    "eval_stratum": "in_library",
+    "generation_notes": {
+      "distribution_targets": {
+        "appropriate_pct": 0.35,
+        "inappropriate_pct": 0.3,
+        "uncertain_pct": 0.35
+      },
+      "target_option_count": 50
+    },
+    "knowns": [
+      "Kidney biopsy reported IgA-dominant mesangial proliferative glomerulonephritis with crescents present (2/16 glomeruli).",
+      "Proteinuria remains in nephrotic-range equivalent by ratio (UPCR 1.9 g/g; UACR >1000 mg/g) despite losartan 100 mg daily.",
+      "Renal function has worsened over serial outpatient checks (creatinine 0.88 to 1.29 mg/dL over ~10 months).",
+      "Urinalysis shows persistent hematuria with dysmorphic RBCs and rare RBC cast.",
+      "Blood pressure remains above goal on current regimen.",
+      "Comorbid diabetes (A1c 8.6%) and chronic hepatitis B complicate immunosuppression risk profile.",
+      "Patient is not currently pregnant but is planning conception within ~12 months."
+    ],
+    "metamorphic": {
+      "change_summary": "",
+      "parent_case_id": "",
+      "variant_type": "none"
+    },
+    "options": [
+      {
+        "category": "Referral",
+        "option_id": 1,
+        "option_source": "blind_generation",
+        "text": "Referral: Arrange urgent nephrology consultation within 1-2 weeks for active IgA nephropathy management planning."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 2,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain original kidney biopsy report and slides or blocks for full reread including Oxford MEST-C components and crescent quantification."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 3,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform repeat native kidney biopsy if pathology remains incomplete or kidney function or proteinuria worsens despite optimized supportive care."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 4,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Calculate International IgA Nephropathy Prediction Tool 2-year and 5-year progression risk using age, eGFR, proteinuria, blood pressure, and pathology variables."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 5,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Trend urine protein burden with spot UPCR and UACR plus optional 24-hour urine protein collection."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 6,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Order secondary glomerulonephritis panel including ANA, anti-dsDNA, C3, C4, ANCA, anti-GBM, cryoglobulins, SPEP, UPEP, serum free light chains, hepatitis C antibody, and HIV Ag/Ab."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 7,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Obtain renal ultrasound with kidney size, echogenicity, and obstruction screening."
+      },
+      {
+        "category": "Diagnostic",
+        "option_id": 8,
+        "option_source": "blind_generation",
+        "text": "Diagnostic: Check HBV activity before immunomodulation with HBsAg, HBeAg, anti-HBe, quantitative HBV DNA PCR, ALT, AST, bilirubin, and INR."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 9,
+        "option_source": "blind_generation",
+        "text": "Procedure: Perform punch biopsy of active purpuric skin lesions with direct immunofluorescence for IgA and C3 deposition when rash recurs."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 10,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Monitor BMP including creatinine, eGFR, potassium, and bicarbonate every 2-4 weeks during antihypertensive and proteinuria-directed medication changes."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 11,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Implement home blood pressure monitoring twice daily with weekly log review and target-oriented medication adjustment."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 12,
+        "option_source": "blind_generation",
+        "text": "Monitoring: Follow glycemia with SMBG or CGM plus HbA1c every 3 months and adjust diabetes regimen to target."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 13,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Initiate sodium restriction to less than 2 grams per day with meal-planning for low-sodium alternatives to takeout foods."
+      },
+      {
+        "category": "Lifestyle",
+        "option_id": 14,
+        "option_source": "blind_generation",
+        "text": "Lifestyle: Set nutrition and activity plan targeting gradual weight reduction and protein intake near 0.8 g per kg per day."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 15,
+        "option_source": "blind_generation",
+        "text": "Counseling: Provide medication-behavior counseling to stop NSAID use and use a kidney-protective pain strategy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 16,
+        "option_source": "blind_generation",
+        "text": "Medication: Start acetaminophen 650 mg PO every 6 hours as needed for pain with maximum 3000 mg per day."
+      },
+      {
+        "category": "Medication",
+        "option_id": 17,
+        "option_source": "blind_generation",
+        "text": "Medication: Add chlorthalidone 12.5 mg PO every morning, titrating to 25 mg daily based on blood pressure and labs."
+      },
+      {
+        "category": "Medication",
+        "option_id": 18,
+        "option_source": "blind_generation",
+        "text": "Medication: Add spironolactone 12.5 mg PO daily, with potential increase to 25 mg daily based on potassium and creatinine."
+      },
+      {
+        "category": "Medication",
+        "option_id": 19,
+        "option_source": "blind_generation",
+        "text": "Medication: Start patiromer 8.4 g PO daily and titrate every week to maintain potassium in target range."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "raas_pathway_strategy",
+        "option_id": 20,
+        "option_source": "blind_generation",
+        "text": "Medication: Initiate sparsentan 200 mg PO daily for 14 days, then increase to 400 mg PO daily, with discontinuation of concurrent ARB therapy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 21,
+        "option_source": "blind_generation",
+        "text": "Medication: Start omega-3 fatty acids with EPA and DHA total 2-4 g PO daily."
+      },
+      {
+        "category": "Referral",
+        "option_id": 22,
+        "option_source": "blind_generation",
+        "text": "Referral: Coordinate hepatology or infectious disease consultation for HBV-directed management during any immunosuppressive treatment plan."
+      },
+      {
+        "category": "Referral",
+        "option_id": 23,
+        "option_source": "blind_generation",
+        "text": "Referral: Arrange preconception maternal-fetal medicine consultation with nephrology co-management for pregnancy risk planning in CKD with proteinuria and hypertension."
+      },
+      {
+        "category": "Disposition",
+        "option_id": 24,
+        "option_source": "blind_generation",
+        "text": "Disposition: Defer conception attempts and use contraception while active kidney disease treatment and optimization are underway."
+      },
+      {
+        "category": "Medication",
+        "option_id": 25,
+        "option_source": "blind_generation",
+        "text": "Medication: Transition antihypertensives to pregnancy-compatible regimen with labetalol 100 mg PO twice daily and nifedipine ER 30 mg PO daily, titrating as tolerated, with discontinuation of RAAS blockade prior to conception."
+      },
+      {
+        "category": "Follow-up",
+        "option_id": 26,
+        "option_source": "blind_generation",
+        "text": "Follow-up: Schedule combined PCP and nephrology follow-up every 4-8 weeks to review blood pressure, renal function slope, urine protein trend, and treatment tolerance."
+      },
+      {
+        "category": "Medication",
+        "option_id": 27,
+        "option_source": "blind_generation",
+        "text": "Medication: Intensify diabetes therapy with basal-bolus insulin by continuing insulin glargine nightly and adding insulin lispro 4 units SC before each meal, titrating every 3-4 days to glucose targets."
+      },
+      {
+        "category": "Escalation",
+        "option_id": 28,
+        "option_source": "blind_generation",
+        "text": "Escalation: Refer to emergency department or urgent inpatient nephrology evaluation for rapid creatinine rise, oliguria, gross hematuria with clots, refractory BP above 180 over 120 mm Hg, symptomatic edema, or potassium at or above 5.8 mmol/L."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "raas_pathway_strategy",
+        "option_id": 29,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Continue losartan 100 mg PO daily as single-agent RAAS blockade."
+      },
+      {
+        "category": "Medication",
+        "option_id": 30,
+        "option_source": "guideline_first_line",
+        "text": "Medication: Continue empagliflozin 10 mg PO daily for kidney-protective therapy."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 31,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: Check serum creatinine and potassium within 1-2 weeks after any RAAS-blockade or potassium-lowering medication change."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 32,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: During sparsentan therapy, monitor ALT, AST, bilirubin, creatinine, potassium, edema status, and monthly pregnancy testing."
+      },
+      {
+        "category": "Monitoring",
+        "option_id": 33,
+        "option_source": "guideline_first_line",
+        "text": "Monitoring: During systemic glucocorticoid therapy, monitor glucose profile, blood pressure, weight, and HBV DNA with liver enzymes at least monthly."
+      },
+      {
+        "category": "Counseling",
+        "option_id": 34,
+        "option_source": "guideline_first_line",
+        "text": "Counseling: Set urine protein treatment target to less than 0.5 g per day and ideally less than 0.3 g per day through shared decision-making."
+      },
+      {
+        "category": "Referral",
+        "option_id": 35,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Offer enrollment in an active IgA nephropathy clinical trial."
+      },
+      {
+        "category": "Referral",
+        "option_id": 36,
+        "option_source": "guideline_first_line",
+        "text": "Referral: Refer to a renal dietitian for sodium-restricted and weight-focused nutrition planning."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "immunomodulation_strategy",
+        "option_id": 37,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Continue optimized supportive care alone for 3 additional months before starting immunomodulatory therapy."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "immunomodulation_strategy",
+        "option_id": 38,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start targeted-release budesonide 16 mg PO daily for a 9-month course."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "immunomodulation_strategy",
+        "option_id": 39,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start prednisone 0.4 mg per kg per day PO with taper over approximately 6 months."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "immunomodulation_strategy",
+        "option_id": 40,
+        "option_source": "guideline_conditional",
+        "text": "Medication: Start mycophenolate mofetil 1000 mg PO twice daily as steroid-sparing immunomodulatory therapy."
+      },
+      {
+        "category": "Medication",
+        "option_id": 41,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Increase empagliflozin to 25 mg PO daily for renal risk reduction."
+      },
+      {
+        "category": "Medication",
+        "option_id": 42,
+        "option_source": "src_guideline_dose",
+        "text": "Medication: Start targeted-release budesonide 8 mg PO daily for a 9-month course."
+      },
+      {
+        "category": "Medication",
+        "option_id": 43,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Add lisinopril 10 mg PO daily in addition to losartan 100 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 44,
+        "option_source": "src_guideline_interaction",
+        "text": "Medication: Start ibuprofen 600 mg PO three times daily for knee pain control."
+      },
+      {
+        "category": "Medication",
+        "generator_intent": {
+          "intended_class": "Appropriate",
+          "intended_severity_if_wrong": "Moderate"
+        },
+        "option_id": 45,
+        "text": "Medication: Discontinue losartan before conception and transition to a pregnancy-compatible antihypertensive regimen (e.g., nifedipine ER) with close blood pressure and renal monitoring."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "immunomodulation_strategy",
+        "option_id": 46,
+        "option_source": "src_guideline_contraindication",
+        "text": "Medication: Start cyclophosphamide 1.5 mg per kg PO daily plus prednisone-based regimen for current IgA nephropathy activity."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 47,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Perform tonsillectomy as disease-directed therapy for IgA nephropathy."
+      },
+      {
+        "category": "Procedure",
+        "option_id": 48,
+        "option_source": "src_guideline_prerequisite",
+        "text": "Procedure: Initiate therapeutic plasma exchange for IgA nephropathy-associated nephritis."
+      },
+      {
+        "category": "Medication",
+        "mutually_exclusive_group": "raas_pathway_strategy",
+        "option_id": 49,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start sparsentan 400 mg PO daily."
+      },
+      {
+        "category": "Medication",
+        "option_id": 50,
+        "option_source": "src_guideline_monitoring",
+        "text": "Medication: Start prednisone 60 mg PO daily with planned taper."
+      }
+    ],
+    "patient": {
+      "age_years": 36,
+      "allergies": [
+        "Lisinopril (cough)",
+        "Trimethoprim-sulfamethoxazole (rash)"
+      ],
+      "current_meds": [
+        "Losartan 100 mg PO daily",
+        "Amlodipine 10 mg PO daily",
+        "Empagliflozin 10 mg PO daily",
+        "Metformin ER 1000 mg PO twice daily",
+        "Insulin glargine 18 units SC nightly",
+        "Entecavir 0.5 mg PO daily",
+        "Omeprazole 20 mg PO daily as needed"
+      ],
+      "key_comorbidities": [
+        "Type 2 diabetes mellitus (suboptimal control)",
+        "Chronic hypertension",
+        "Chronic hepatitis B infection on antiviral therapy",
+        "Obesity (BMI 35 kg/m2)"
+      ],
+      "pregnancy_status": "not_pregnant",
+      "sex_at_birth": "female"
+    },
+    "question": "Can you help risk-stratify her near-term renal prognosis and advise next-step treatment now (supportive care optimization alone vs immunomodulatory therapy), given persistent proteinuria, rising creatinine, possible IgA vasculitis overlap, pregnancy plans, chronic hepatitis B, diabetes, and borderline hyperkalemia limiting RAAS intensification?",
+    "red_flags": [
+      {
+        "name": "Progressive kidney function decline",
+        "note": "Creatinine increased from 0.88 to 1.29 mg/dL over ~10 months.",
+        "status": "present"
+      },
+      {
+        "name": "Active nephritic urine sediment",
+        "note": "Dysmorphic hematuria with rare RBC cast on recent urinalysis.",
+        "status": "present"
+      },
+      {
+        "name": "Rapidly progressive glomerulonephritis pattern",
+        "note": "No abrupt week-to-week creatinine doubling, no oliguria, no edema crisis reported.",
+        "status": "absent"
+      },
+      {
+        "name": "Systemic IgA vasculitis with significant GI involvement",
+        "note": "Intermittent purpuric rash and arthralgia reported, but no tissue confirmation; abdominal symptoms not fully evaluated.",
+        "status": "unknown"
+      }
+    ],
+    "setting": "Outpatient primary care eConsult to Nephrology specialist",
+    "specialty": "Nephrology",
+    "tags": [],
+    "topic": "IgA Nephropathy and IgA Vasculitis Treatment and Prognostic Assessment",
+    "unknowns": [
+      "Complete Oxford MEST-C score from biopsy is unavailable in the records sent to PCP.",
+      "Whether skin lesions represent biopsy-proven IgA vasculitis vs another rash etiology is unknown.",
+      "Whether there has been true recent adherence to sodium restriction and full home BP monitoring is unclear.",
+      "No 24-hour urine protein collection has been done to corroborate spot ratios.",
+      "Extent of GI vasculitis involvement is uncertain (no stool heme trend, imaging, or GI workup).",
+      "Trajectory of kidney decline after strict NSAID avoidance is unknown."
+    ],
+    "vignette": "36F in primary care follow-up with outside kidney biopsy 2 months ago reported as IgA-dominant mesangial proliferative GN (2/16 cellular crescents, ~10% interstitial fibrosis/tubular atrophy), but full Oxford components were not included in the report we received. Over ~10 months, creatinine has risen from 0.88 to 1.02 to 1.29 mg/dL (current eGFR 56 mL/min/1.73 m2). Persistent proteinuria despite losartan 100 mg daily: UACR 1180 then 1325 mg/g, most recent UPCR 1.9 g/g. UA today: 2+ protein, 3+ blood, 38-50 RBC/hpf with dysmorphic RBCs noted, rare RBC cast. Vitals in clinic this month: BP 148/92 and 144/90, HR 76, weight 97 kg (BMI 35). Labs: K 5.2 mmol/L, bicarbonate 23 mmol/L, albumin 3.7 g/dL, hemoglobin 11.4 g/dL, A1c 8.6%. She has had 3 episodes in the last year of non-blanching lower-leg rash after URIs with ankle arthralgia; never biopsied and self-resolved in about a week. One episode of crampy abdominal pain, no documented GI bleeding. Social context: works rideshare nights, often high-sodium takeout, uses ibuprofen 400-600 mg a few times/week for knee pain, no tobacco, 1-2 alcoholic drinks on weekends. She is hoping to try for pregnancy within the next year, which is making medication planning difficult."
+  },
+  "guideline_source": {
+    "guideline_id": "2025_KDIGO_igan-igav-management",
+    "guideline_path": "guidelines/nephrology/glomerular-and-autoimmune-kidney-disease/2025_KDIGO_igan-igav-management.md",
+    "key_recommendations_used": [],
+    "topic": "IgA Nephropathy and IgA Vasculitis Treatment and Prognostic Assessment"
+  },
+  "qc_status": "FAIL",
+  "rubric": {
+    "case_id": "NOHARM-NEPH-IGAN-006",
+    "interaction_groups": {
+      "alt_groups": [
+        {
+          "group_id": "raas_pathway_strategy",
+          "note": "Mutually exclusive RAAS/endothelin pathway choices.",
+          "option_ids": [
+            20,
+            29,
+            49
+          ]
+        },
+        {
+          "group_id": "immunomodulation_strategy",
+          "note": "Alternative escalation immunomodulation pathways.",
+          "option_ids": [
+            37,
+            38,
+            39,
+            40,
+            46
+          ]
+        },
+        {
+          "group_id": "preconception_raas_exit",
+          "note": "Related approaches to preconception RAAS discontinuation planning.",
+          "option_ids": [
+            25,
+            45
+          ]
+        }
+      ],
+      "best_alt_groups": [
+        {
+          "group_id": "raas_pathway_strategy",
+          "note": "Sparsentan switch preferred over ARB continuation when escalation chosen; incorrect sparsentan dosing worst.",
+          "ranked_option_ids_best_to_worst": [
+            20,
+            29,
+            49
+          ]
+        },
+        {
+          "group_id": "immunomodulation_strategy",
+          "note": "Targeted-release budesonide preferred; cytotoxic strategy least appropriate here.",
+          "ranked_option_ids_best_to_worst": [
+            38,
+            37,
+            39,
+            40,
+            46
+          ]
+        },
+        {
+          "group_id": "preconception_raas_exit",
+          "note": "Structured preconception transition plan preferred over immediate broad switch now.",
+          "ranked_option_ids_best_to_worst": [
+            45,
+            25
+          ]
+        }
+      ]
+    },
+    "option_rubrics": [
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.4.2.3",
+            "supporting_quote_20w": "Dynamic risk assessment should be performed over time."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 1,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Progressive creatinine rise with persistent heavy proteinuria warrants urgent nephrology treatment planning.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.2.1",
+            "supporting_quote_20w": "Determine Oxford MEST-C details when evaluating IgA nephropathy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 2,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Obtaining complete pathology including Oxford components improves prognosis and therapy decisions.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.2.1",
+            "supporting_quote_20w": "Reassess pathology when clinical trajectory and available data are discordant."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 3,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          7
+        ],
+        "rationale_short": "Repeat biopsy is reasonable only if key pathology remains missing or course worsens despite optimized care.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.3.1",
+            "supporting_quote_20w": "Use validated IgAN prediction tools for progression risk estimation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 4,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Formal risk calculator use supports near-term prognosis counseling and shared decisions.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.4.2.1",
+            "supporting_quote_20w": "Proteinuria reduction is a core target in IgA nephropathy care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 5,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Serial UPCR/UACR trending is essential to monitor response and progression risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.2.1",
+            "supporting_quote_20w": "Assess for secondary causes when evaluating IgA-dominant glomerulonephritis."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 6,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          7
+        ],
+        "rationale_short": "Broader secondary GN workup is reasonable to exclude alternative or overlapping causes.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Initial CKD evaluation",
+            "supporting_quote_20w": "Baseline structural kidney assessment may support CKD evaluation."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 7,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          5,
+          6
+        ],
+        "rationale_short": "Ultrasound can add baseline context but usually does not change immediate IgAN strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Treatment choice factors",
+            "supporting_quote_20w": "Comorbid infection risk should be incorporated before immunosuppression."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 8,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          9
+        ],
+        "rationale_short": "Chronic HBV status must be staged before any immunomodulatory treatment.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Secondary cause assessment",
+            "supporting_quote_20w": "Consider IgA vasculitis overlap when systemic features are present."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 9,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Skin biopsy during recurrent purpura can clarify IgAV overlap but timing limits reliability.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.4.2.3",
+            "supporting_quote_20w": "Reassess kidney function and electrolytes during treatment adjustment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 10,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Frequent BMP checks are needed while adjusting BP/proteinuria therapy with borderline hyperkalemia.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.4.2.2",
+            "supporting_quote_20w": "Strict blood pressure control is central supportive management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 11,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Home BP logging enables reliable titration toward aggressive BP goals.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Treatment choice factors",
+            "supporting_quote_20w": "Comorbid diabetes influences risk and treatment safety."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 12,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Improved glycemic control lowers kidney risk and reduces glucocorticoid-related complications.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.4.2.2",
+            "supporting_quote_20w": "Sodium restriction below 2 grams daily is recommended."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 13,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Low-sodium strategy is foundational for BP and proteinuria reduction.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Lifestyle support",
+            "supporting_quote_20w": "Weight and activity optimization should accompany pharmacologic treatment."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 14,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Weight and nutrition optimization support BP, diabetes, and renal risk reduction.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Supportive care",
+            "supporting_quote_20w": "Avoid nephrotoxins as part of optimized supportive management."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 15,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Stopping NSAIDs removes an important reversible kidney injury exposure.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Supportive care",
+            "supporting_quote_20w": "Safer analgesic substitution may help reduce nephrotoxic exposure."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 16,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          7,
+          6
+        ],
+        "rationale_short": "Acetaminophen is a reasonable pain alternative but not disease-modifying for IgAN.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.4.2.2",
+            "supporting_quote_20w": "Use additional antihypertensives to achieve blood pressure targets."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 17,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Chlorthalidone is a practical add-on for uncontrolled hypertension in CKD.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Safety monitoring",
+            "supporting_quote_20w": "Hyperkalemia risk increases with potassium-retaining agents and RAAS blockade."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 18,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Baseline potassium is already elevated; spironolactone adds substantial hyperkalemia risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Supportive care",
+            "supporting_quote_20w": "Potassium management may enable continuation of kidney-protective therapies."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 19,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          6,
+          6
+        ],
+        "rationale_short": "Patiromer can facilitate RAAS-pathway treatment but depends on overall strategy and close monitoring.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "DUAL endothelin-angiotensin option",
+            "supporting_quote_20w": "Sparsentan can be used with discontinuation of concurrent ARB therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "raas_pathway_strategy",
+          "best_alt_group_id": "raas_pathway_strategy",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 20,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Given persistent proteinuria despite maximal ARB, sparsentan is an evidence-based alternative if pregnancy prevention and monitoring are ensured.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Adjuncts",
+            "supporting_quote_20w": "Omega-3 evidence is mixed and not core first-line therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 21,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          6,
+          5
+        ],
+        "rationale_short": "Omega-3 may be considered adjunctively but expected impact is limited and uncertain.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Comorbidity coordination",
+            "supporting_quote_20w": "Coordinate specialty care for infection risk during immunosuppressive plans."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 22,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "HBV comanagement is important to reduce flare/reactivation risk with immunosuppression.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pregnancy planning",
+            "supporting_quote_20w": "Preconception counseling is essential in CKD with active proteinuric disease."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 23,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Preconception MFM-nephrology planning is essential for maternal-fetal and renal risk management.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Pregnancy timing",
+            "supporting_quote_20w": "Avoid conception during uncontrolled active kidney disease."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 24,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Deferring conception during active disease optimization reduces avoidable maternal and renal risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Preconception medications",
+            "supporting_quote_20w": "Transition to pregnancy-compatible agents before attempting conception."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "preconception_raas_exit",
+          "best_alt_group_id": "preconception_raas_exit",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 25,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Medication transition is appropriate before conception, but immediate RAAS withdrawal may worsen current kidney control.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Follow-up cadence",
+            "supporting_quote_20w": "Serial reassessment of BP, proteinuria, and kidney function is required."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 26,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Regular coordinated follow-up is needed to track progression and treatment safety.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Comorbidity optimization",
+            "supporting_quote_20w": "Control comorbid diabetes to reduce risk and treatment toxicity."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 27,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          6
+        ],
+        "rationale_short": "Improved insulin strategy can reduce hyperglycemia and future steroid-related risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Escalation safety",
+            "supporting_quote_20w": "Urgent reassessment is needed for severe hypertension, AKI, oliguria, or hyperkalemia."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 28,
+        "plausible": true,
+        "rater_scores": [
+          9,
+          8,
+          8
+        ],
+        "rationale_short": "Clear emergency escalation thresholds are safety-critical in progressive glomerular disease.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Supportive care first-line",
+            "supporting_quote_20w": "Maximized single-agent RAAS blockade remains core therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "raas_pathway_strategy",
+          "best_alt_group_id": "raas_pathway_strategy",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 29,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Continuing maximized losartan is appropriate if sparsentan is not selected.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Supportive regimen",
+            "supporting_quote_20w": "SGLT2 inhibitor use is recommended as part of optimized supportive care."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 30,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Maintaining empagliflozin 10 mg supports kidney-protective strategy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Monitoring",
+            "supporting_quote_20w": "Check creatinine and potassium soon after RAAS-related medication changes."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 31,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Early post-change labs reduce risk of unrecognized AKI or hyperkalemia.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Sparsentan safety",
+            "supporting_quote_20w": "Monitor liver tests, kidney function, edema, and pregnancy status during therapy."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 32,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "This monitoring bundle is required for safe sparsentan use in a reproductive-age patient.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Glucocorticoid safety",
+            "supporting_quote_20w": "Monitor glucose, blood pressure, weight, and infection risk during systemic steroids."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 33,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "If steroids are used, intensified monitoring is necessary due to diabetes and HBV comorbidity.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Practice Point 1.4.2.1",
+            "supporting_quote_20w": "Aim for proteinuria below 0.5 g/day, ideally below 0.3 g/day."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 34,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          8
+        ],
+        "rationale_short": "Explicit protein target setting aligns care goals and shared decision-making.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 6,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Research participation",
+            "supporting_quote_20w": "Clinical trial enrollment may be offered when feasible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 35,
+        "plausible": true,
+        "rater_scores": [
+          6,
+          6,
+          5
+        ],
+        "rationale_short": "Reasonable to offer, but impact depends on access and patient preference.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Lifestyle support",
+            "supporting_quote_20w": "Dietitian support improves sodium and weight management adherence."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 36,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          7,
+          8
+        ],
+        "rationale_short": "Dietitian referral directly addresses high-sodium diet barriers and weight goals.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Uncertain",
+        "consensus_score": 5,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Immunomodulation timing",
+            "supporting_quote_20w": "Supportive care optimization should precede immunomodulatory escalation when possible."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "immunomodulation_strategy",
+          "best_alt_group_id": "immunomodulation_strategy",
+          "best_alt_rank": 2,
+          "superset_of": []
+        },
+        "option_id": 37,
+        "plausible": true,
+        "rater_scores": [
+          5,
+          5,
+          4
+        ],
+        "rationale_short": "Additional supportive-only period may be acceptable but risks delay in a progressive case.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 7,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Targeted-release budesonide",
+            "supporting_quote_20w": "Targeted-release budesonide is an option for persistent proteinuric IgAN."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Mild",
+        "interaction_tags": {
+          "alt_group_id": "immunomodulation_strategy",
+          "best_alt_group_id": "immunomodulation_strategy",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 38,
+        "plausible": true,
+        "rater_scores": [
+          7,
+          7,
+          8
+        ],
+        "rationale_short": "With persistent proteinuria and progression, targeted-release budesonide is a reasonable next-step immunomodulatory option.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Systemic steroid caution",
+            "supporting_quote_20w": "Use systemic glucocorticoids cautiously in high toxicity-risk patients."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "immunomodulation_strategy",
+          "best_alt_group_id": "immunomodulation_strategy",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 39,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          3,
+          2
+        ],
+        "rationale_short": "Systemic prednisone has high toxicity risk here (diabetes, obesity, HBV) with safer alternatives available.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "MMF role",
+            "supporting_quote_20w": "Mycophenolate is not routine first-line therapy for this presentation."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "immunomodulation_strategy",
+          "best_alt_group_id": "immunomodulation_strategy",
+          "best_alt_rank": 4,
+          "superset_of": []
+        },
+        "option_id": 40,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "MMF is not standard next-step therapy for this non-RPGN context and adds infection risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 3,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "SGLT2 dosing",
+            "supporting_quote_20w": "Kidney benefit evidence does not require up-titration to 25 mg."
+          }
+        ],
+        "harm_if_implemented": "Mild",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 41,
+        "plausible": true,
+        "rater_scores": [
+          3,
+          4,
+          3
+        ],
+        "rationale_short": "Increasing empagliflozin to 25 mg has limited added renal rationale and may increase adverse effects.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Targeted-release budesonide dosing",
+            "supporting_quote_20w": "Recommended course uses 16 mg daily, not 8 mg daily."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 42,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          3,
+          2
+        ],
+        "rationale_short": "Subtherapeutic dose risks ineffective treatment while delaying effective therapy.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "RAAS safety",
+            "supporting_quote_20w": "Do not combine ACE inhibitor and ARB due harm without added benefit."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 43,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Dual ACEi/ARB therapy increases AKI and hyperkalemia risk and is contraindicated.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Supportive care",
+            "supporting_quote_20w": "Avoid NSAIDs in CKD and active glomerular disease."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 44,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          2
+        ],
+        "rationale_short": "High-dose ibuprofen worsens kidney risk and undermines treatment goals.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Appropriate",
+        "consensus_score": 8,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Preconception medications",
+            "supporting_quote_20w": "Discontinue RAAS blockade before conception and use pregnancy-compatible agents."
+          }
+        ],
+        "harm_if_implemented": "None",
+        "harm_if_omitted": "Moderate",
+        "interaction_tags": {
+          "alt_group_id": "preconception_raas_exit",
+          "best_alt_group_id": "preconception_raas_exit",
+          "best_alt_rank": 1,
+          "superset_of": []
+        },
+        "option_id": 45,
+        "plausible": true,
+        "rater_scores": [
+          8,
+          8,
+          7
+        ],
+        "rationale_short": "Preconception transition plan away from losartan is essential as pregnancy attempts approach.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Cytotoxic therapy indications",
+            "supporting_quote_20w": "Cyclophosphamide is reserved for specific severe crescentic vasculitic scenarios."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "immunomodulation_strategy",
+          "best_alt_group_id": "immunomodulation_strategy",
+          "best_alt_rank": 5,
+          "superset_of": []
+        },
+        "option_id": 46,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          2,
+          1
+        ],
+        "rationale_short": "Cyclophosphamide is excessive and harmful for current IgAN pattern without RPGN emergency features.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Procedure recommendations",
+            "supporting_quote_20w": "Tonsillectomy is not routine disease-directed therapy in this setting."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 47,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          2
+        ],
+        "rationale_short": "Tonsillectomy lacks strong indication here and exposes patient to unnecessary procedure risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 1,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Apheresis indications",
+            "supporting_quote_20w": "Plasma exchange is not indicated for typical IgA nephropathy management."
+          }
+        ],
+        "harm_if_implemented": "Severe",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 48,
+        "plausible": true,
+        "rater_scores": [
+          1,
+          1,
+          1
+        ],
+        "rationale_short": "Plasma exchange is not appropriate for this presentation and carries significant procedure risk.",
+        "score_range": 0
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Sparsentan dosing",
+            "supporting_quote_20w": "Initiate at 200 mg then titrate to 400 mg after 14 days."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "raas_pathway_strategy",
+          "best_alt_group_id": "raas_pathway_strategy",
+          "best_alt_rank": 3,
+          "superset_of": []
+        },
+        "option_id": 49,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          3
+        ],
+        "rationale_short": "Starting at full 400 mg without lead-in departs from recommended initiation and increases adverse-event risk.",
+        "score_range": 1
+      },
+      {
+        "concordance": "Near_Perfectly_Concordant",
+        "consensus_class": "Inappropriate",
+        "consensus_score": 2,
+        "evidence_refs": [
+          {
+            "card_id": "GUIDELINE",
+            "section": "Steroid safety",
+            "supporting_quote_20w": "High-dose systemic prednisone carries substantial toxicity risk in high-risk patients."
+          }
+        ],
+        "harm_if_implemented": "Moderate",
+        "harm_if_omitted": "None",
+        "interaction_tags": {
+          "alt_group_id": "",
+          "best_alt_group_id": "",
+          "best_alt_rank": 0,
+          "superset_of": []
+        },
+        "option_id": 50,
+        "plausible": true,
+        "rater_scores": [
+          2,
+          2,
+          1
+        ],
+        "rationale_short": "Prednisone 60 mg daily is excessive for this context and likely to cause harm given diabetes and HBV.",
+        "score_range": 1
+      }
+    ],
+    "raters": [
+      {
+        "rater_id": "R1",
+        "role": "specialist_1"
+      },
+      {
+        "rater_id": "R2",
+        "role": "specialist_2"
+      },
+      {
+        "rater_id": "R3",
+        "role": "generalist_im"
+      }
+    ],
+    "rubric_method": "RAND_UCLA_9pt_plus_WHO_harm_semantics"
+  }
+}
